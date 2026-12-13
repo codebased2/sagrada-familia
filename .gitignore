@@ -32,4 +32,5 @@ outputs/Research/Modern/raw/
 *.exr
 *.dylib
 *.so
-
+.vercel/
+docs/survey-local.js
