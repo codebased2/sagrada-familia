@@ -4,11 +4,11 @@ The [website](../docs/index.html) plays the two-minute edit and connects the pic
 
 | Where to look | What to try |
 |---|---|
-| [The last lift](https://sagrada-film.vercel.app/watch?frame=2314) | Inspect frame 2,314. The timecode is 01:36:09 at 24 fps. |
-| [Inside Blender](https://sagrada-film.vercel.app/#views) | Drag the divider, change cameras, then open the full Blender viewport. |
-| [The crew and the stone](https://sagrada-film.vercel.app/#geometry) | Select a mesh and open its film frame. The [geometry notes](../evidence/geometry/README.md) explain how the workers and building were counted. |
-| [The survey](https://sagrada-film.vercel.app/#measure) | Orbit the 2022 scan or lower the cut height to inspect the apse. See the [survey registration](../outputs/Research/Survey/README.md). |
-| [The archive](https://sagrada-film.vercel.app/#references) | Search by year or subject. Open a photograph to inspect its source and terms. |
+| [The last lift](https://sagrada.krish.sh/watch?frame=2314) | Inspect frame 2,314. The timecode is 01:36:09 at 24 fps. |
+| [Inside Blender](https://sagrada.krish.sh/#views) | Drag the divider, change cameras, then open the full Blender viewport. |
+| [The crew and the stone](https://sagrada.krish.sh/#geometry) | Select a mesh and open its film frame. The [geometry notes](../evidence/geometry/README.md) explain how the workers and building were counted. |
+| [The survey](https://sagrada.krish.sh/#measure) | Orbit the 2022 scan or lower the cut height to inspect the apse. See the [survey registration](../outputs/Research/Survey/README.md). |
+| [The archive](https://sagrada.krish.sh/#references) | Search by year or subject. Open a photograph to inspect its source and terms. |
 
 The browser copy is a 1920 × 1080 H.264 film with AAC sound. The [4K master](https://github.com/krishnerkar/sagrada-familia/releases/download/v1.0.0/Casa_de_Llum_4K.mp4) is a separate HEVC download. The [release](https://github.com/krishnerkar/sagrada-familia/releases/tag/v1.0.0) includes checksums.
 
