@@ -6,6 +6,12 @@
 
 Download [The_apse.blend](The_apse.blend?raw=true) and open it in **Blender 4.5 LTS**. It is a small, self-contained study of the shot at 00:16:15. Use **Numpad 0** to toggle camera view. Orbit to inspect the scaffolding, buttresses and the seven chapels. No plug-ins, downloads or script execution are needed once the file is open.
 
+## Inspect the riggers
+
+[Download The_last_lift_crew.blend](https://raw.githubusercontent.com/krishnerkar/sagrada-familia/main/blender/The_last_lift_crew.blend) · 12.8 MB · [Frame 2314](https://sagrada.krish.sh/watch?frame=2314) · [Mesh counts, sources and checks](../evidence/geometry/README.md)
+
+These 15 workers are frozen in their poses at **01:36:09** and spaced apart for inspection. Worker 02 shows the wireframe. In the Outliner, right-click a worker’s collection, choose **Select Objects**, then press **Numpad /** to isolate the figure. Press **Numpad /** again to return. Each collection has a body, a head, a helmet and a lanyard. This separate study includes only the posed meshes and needs no external files.
+
 ## Edit the two-minute film
 
 [Download the Blender edit with its media](https://github.com/krishnerkar/sagrada-familia/releases/download/v1.0.0/Casa_de_Llum_Edit.zip) · 1.68 GB. Unzip the package before opening `Casa_de_Llum.blend`. Keep its `work` folder alongside it. The small [timeline file](Casa_de_Llum.blend) in this directory is also available on its own for inspection, but needs that media to play.

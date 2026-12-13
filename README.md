@@ -18,7 +18,7 @@ At [**01:36:09**](https://sagrada.krish.sh/watch?frame=2314), the upper section 
 |:---|:---|
 | [![The last lift in the finished film](docs/assets/12-film.jpg)](docs/assets/12-film.jpg) | [![The last lift in the original Blender scene](docs/assets/12-viewport.webp)](docs/assets/12-viewport.webp) |
 
-Explore [the 15 riggers and the basilica](evidence/geometry/README.md) or [open the interactive mesh views](https://sagrada.krish.sh/#geometry).
+[Open all 15 riggers in Blender](https://raw.githubusercontent.com/krishnerkar/sagrada-familia/main/blender/The_last_lift_crew.blend) · [Mesh counts and sources](evidence/geometry/README.md) · [Inspect the people and the basilica](https://sagrada.krish.sh/#geometry)
 
 Follow [the section geometry](work/src/creu.py), [the scaffold and crew animation](work/src/pontX.py), [the camera record](work/qa/mirada/DX13.158-cam.json) and [the Cycles exposure](work/render/CX13/frames.jsonl#L17). [Download this camera study](https://github.com/krishnerkar/sagrada-familia/releases/download/blender-studies/The_last_lift.blend).
 
