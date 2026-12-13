@@ -1,8 +1,10 @@
 # Nativity façade surface study
 
+The public archive contains camera data, source registers and the procedure below. Filenames in code formatting identify inputs and intermediate files from the production working directory. The original images and textures are available separately under their respective terms.
+
 ## Using the material
 
-Apply the eight [detail maps](detail) to the existing Nativity survey in material order. Each is 4096 × 4096, greyscale and indexed exactly like the original **RealityCapture** UV data. Keep the original diffuse map, weathering and lighting in place.
+Apply the eight detail maps (`detail`) to the existing Nativity survey in material order. Each is 4096 × 4096, greyscale and indexed exactly like the original **RealityCapture** UV data. Keep the original diffuse map, weathering and lighting in place.
 
 * For material index `i` use `detail/detail{i:02d}.png` with **Non-Color** data, the existing UV channel and linear interpolation. No coordinates depend on the shot camera.
 * Sample normalized red `d` and multiply the toned linear RGB albedo by `1 + gain * (d - 128/255)`. Start around 1.1–1.35. This leaves unsupported neutral texels unchanged. A scalar multiply-add with gain 1.35 and offset 0.3223529412 gives the same factor.
@@ -10,15 +12,15 @@ Apply the eight [detail maps](detail) to the existing Nativity survey in materia
 * Confidence is already applied. The eight 1024 × 1024 `supportNN.png` files summarize coverage for inspection. They include black outside the UV shells and should stay out of the material.
 * Include the [photographer, model and survey credits](CREDITS.md). The [exact sixteen projection sources](detail_sources.csv) comprise CC BY and CC0 photographs. The five ShareAlike comparison inputs and all institutional study previews are excluded from the maps.
 
-The original survey ends at **38.06 m**. These maps carry no new stone above that height. Sparse projected areas, exposed edges, merged heads, missing carved openings and the irregular back of the model still need the host film’s geometry. The [landing comparison](proof/landing.png) shows the untrimmed 2017 mesh alone. The left half uses the 1024² base images, the right adds the new data. No production lighting, historical filtering or surrounding architecture appears in either half.
+The original survey ends at **38.06 m**. These maps carry no new stone above that height. Sparse projected areas, exposed edges, merged heads, missing carved openings and the irregular back of the model still need the host film’s geometry. The landing comparison (`proof/landing.png`) shows the untrimmed 2017 mesh alone. The left half uses the 1024² base images, the right adds the new data. No production lighting, historical filtering or surrounding architecture appears in either half.
 
-For new work on **ICGC belfries at 38–50 m**, use the [separate upper projection helper](upper/README.md). This corrected coordinate system applies only to that geometry.
+For new work on **ICGC belfries at 38–50 m**, use the [separate upper projection helper](upper/methods.md). This corrected coordinate system applies only to that geometry.
 
 ## Files and paths
 
 Paths inside the data tables start at the parent directory of this file’s folder, `work/qa/pedra`. Existing original files below `outputs/Research/Modern/raw` remain in place. [Sources](sources.csv) records the exact variant and actual dimensions for each fetched Commons image, including the study thumbnails. [Institutional study images](archives.csv) gives the archive, page and rights status for every other acquired JPEG. Distinct variants can share a Commons page ID.
 
-[cameras.csv](cameras.csv) lists the lens fits and validation figures. [cameras.json](cameras.json) holds their full-precision matrices, unrounded parameters, source path, and SHA-1 of the exact indicated bytes. Each [camera file](cameras) is a compressed NumPy archive with these fields and the per-face and per-vertex data below. Load with `np.load(path, allow_pickle=False)`.
+[cameras.csv](cameras.csv) lists the lens fits and validation figures. [cameras.json](cameras.json) holds their full-precision matrices, unrounded parameters, source path, and SHA-1 of the exact indicated bytes. Each camera file (`cameras`) is a compressed NumPy archive with these fields and the per-face and per-vertex data below. Load with `np.load(path, allow_pickle=False)`.
 
 The index order comes from `work/guests/natal/world.npy` and `survey.npz`. The arrays contain 493,608 vertices and 499,999 triangles. Keep the same order when subsetting or duplicating the survey. Obtain per-loop camera UVs using `vertex_uv[f[pick].ravel()]`. These camera UVs are auxiliary data for further projection. The eight baked maps already use the original survey UVs.
 
@@ -75,7 +77,7 @@ Fit residuals in the camera table are measured in pixels of the local file. The 
 
 [Comparison figures](comparison.csv) measure the new material against five photographs withheld from the detail bake. These photos were calibrated against the base survey to place the test cameras. Local RMS-normalized log-luminance correlations use two pairs of Gaussian scales in pixels, 0.65/2.3 and 1.5/5.0. Mid-band agreement rose in all five cases. Fine-band agreement rose in three. It fell from 0.510 to 0.494 in W151714573 and from 0.121 to 0.120 in W27381079. The tests use well-supported interior pixels. They measure agreement of the surface pattern under these lenses. A separate viewing judgement is needed for the film.
 
-[Coverage](coverage.csv) counts screen samples by height in six separate views. Support thresholds are 46 and 120 out of 255. The approximate frame 0396 camera on the untrimmed mesh has 84.14% and 76.21% coverage respectively across the central 32 m from Z 6 to 37.8 m and X > 34.22. See [landing measurements](proof/landing.json). Weak points include the right flank, the lowest doors, back-facing overhangs and the holes behind the Coronation.
+[Coverage](coverage.csv) counts screen samples by height in six separate views. Support thresholds are 46 and 120 out of 255. The approximate frame 0396 camera on the untrimmed mesh has 84.14% and 76.21% coverage respectively across the central 32 m from Z 6 to 37.8 m and X > 34.22. See landing measurements (`proof/landing.json`). Weak points include the right flank, the lowest doors, back-facing overhangs and the holes behind the Coronation.
 
 ### Reproducing the outputs
 
@@ -93,4 +95,4 @@ TMPDIR="$PWD/tmp" CLANG_MODULE_CACHE_PATH="$PWD/tmp" clang -O3 -ffast-math -dyna
 ../../env/bin/python catalog.py
 ```
 
-The [period guide](period/README.md) describes optional historical exclusions on the same mesh. The [screening notes](screening.md) refer to the earlier NadalI images and FirstLight, before this work was applied.
+The period guide (`period/README.md`) describes optional historical exclusions on the same mesh. The screening notes (`screening.md`) refer to the earlier NadalI images and FirstLight, before this work was applied.

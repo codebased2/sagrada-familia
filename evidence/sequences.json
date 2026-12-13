@@ -1,0 +1,234 @@
+[
+  {
+    "key": "DP01",
+    "title": "The first stone",
+    "start": 1,
+    "count": 98,
+    "period": "1882",
+    "scenes": [
+      "01_Lloses"
+    ],
+    "source": "feixes",
+    "note": "An ashlar, the hemp rig and a bed of lime establish the scale of the build.",
+    "tc": "00:00:00"
+  },
+  {
+    "key": "DP02",
+    "title": "The crypt",
+    "start": 99,
+    "count": 83,
+    "period": "1883–1884",
+    "scenes": [
+      "PeoE"
+    ],
+    "source": "crypt",
+    "note": "The trench curves around the ambulatory and its seven chapels.",
+    "tc": "00:04:02"
+  },
+  {
+    "key": "DC02",
+    "title": "The vaults",
+    "start": 182,
+    "count": 114,
+    "period": "1884–1889",
+    "scenes": [
+      "TerrersE"
+    ],
+    "source": "crypt",
+    "note": "The vaults span the space above the crypt as the temporary supports change.",
+    "tc": "00:07:13"
+  },
+  {
+    "key": "DA03",
+    "title": "The apse",
+    "start": 296,
+    "count": 146,
+    "period": "1889–1893",
+    "scenes": [
+      "MargesE"
+    ],
+    "source": "marges",
+    "note": "The apse rises over allotments and narrow lanes on the edge of the Eixample.",
+    "tc": "00:12:07"
+  },
+  {
+    "key": "DR04",
+    "title": "The Nativity façade",
+    "start": 442,
+    "count": 145,
+    "period": "1893–1910",
+    "scenes": [
+      "CarroU",
+      "BogieU",
+      "RoserR"
+    ],
+    "source": "llarg",
+    "note": "The camera follows a stone cart up to the scaffolding on the Nativity side.",
+    "tc": "00:18:09"
+  },
+  {
+    "key": "DT05",
+    "title": "Four bells",
+    "start": 587,
+    "count": 218,
+    "period": "1910–1934",
+    "scenes": [
+      "RoserR",
+      "RoserU"
+    ],
+    "source": "bell",
+    "note": "Paired sections from the survey define the changing radii of the hollow bell towers.",
+    "tc": "00:24:10"
+  },
+  {
+    "key": "DG06",
+    "title": "The workshop",
+    "start": 805,
+    "count": 94,
+    "period": "1936",
+    "scenes": [
+      "TaulerG"
+    ],
+    "source": "tauler",
+    "note": "The camera leaves the skyline for a tabletop of fractured plaster and charred paper.",
+    "tc": "00:33:12"
+  },
+  {
+    "key": "DV07",
+    "title": "The Passion façade",
+    "start": 899,
+    "count": 235,
+    "period": "1954–1977",
+    "scenes": [
+      "PassioP"
+    ],
+    "source": "travessa",
+    "note": "Timber shores carry the centre of the west portal while the permanent structure takes shape.",
+    "tc": "00:37:10"
+  },
+  {
+    "key": "DN08",
+    "title": "The nave rises",
+    "start": 1134,
+    "count": 294,
+    "period": "1978–2009",
+    "scenes": [
+      "NausT",
+      "PasseresS",
+      "DauratG"
+    ],
+    "source": "naus",
+    "note": "The five naves and crossing take shape around elevated walkways.",
+    "tc": "00:47:05"
+  },
+  {
+    "key": "DD09",
+    "title": "The dedication",
+    "start": 1428,
+    "count": 147,
+    "period": "2010",
+    "scenes": [
+      "09_Dedicacio"
+    ],
+    "source": "dedicacio",
+    "note": "The lens follows the branching columns down from the vaults into the nave.",
+    "tc": "00:59:11"
+  },
+  {
+    "key": "DM10",
+    "title": "Stained glass",
+    "start": 1575,
+    "count": 145,
+    "period": "2014",
+    "scenes": [
+      "10_Vitralls",
+      "RosassaN"
+    ],
+    "source": "rosassa",
+    "note": "A change of light across the glass carries the eye toward the exterior.",
+    "tc": "01:05:14"
+  },
+  {
+    "key": "DS11",
+    "title": "The star of Mary",
+    "start": 1720,
+    "count": 292,
+    "period": "2016–2021",
+    "scenes": [
+      "SerenaM"
+    ],
+    "source": "ascensor",
+    "note": "The camera pulls back from the panel as the star is raised above Mary’s tower.",
+    "tc": "01:11:15"
+  },
+  {
+    "key": "DL11",
+    "title": "The lion of Mark",
+    "start": 2012,
+    "count": 74,
+    "period": "2022",
+    "scenes": [
+      "MarbreU"
+    ],
+    "source": "matinada_marc",
+    "note": "Morning light picks up the carved lion above the city.",
+    "tc": "01:23:19"
+  },
+  {
+    "key": "DW12",
+    "title": "Hand to stone",
+    "start": 2086,
+    "count": 71,
+    "period": "2024",
+    "scenes": [
+      "CotaM"
+    ],
+    "source": "cota",
+    "note": "A close view of work high on the central tower brings back the scale of the first stone.",
+    "tc": "01:26:21"
+  },
+  {
+    "key": "DX13",
+    "title": "Seven lifts",
+    "start": 2157,
+    "count": 218,
+    "period": "2025–2026",
+    "scenes": [
+      "CreuV",
+      "CreuW",
+      "CreuX"
+    ],
+    "source": "pontX",
+    "note": "The final lift brings the cross, guide lines, scaffold decks and crew into one moving shot.",
+    "tc": "01:29:20"
+  },
+  {
+    "key": "DE13",
+    "title": "The celebration",
+    "start": 2375,
+    "count": 114,
+    "period": "2026",
+    "scenes": [
+      "EstanyR"
+    ],
+    "source": "estany",
+    "note": "The view moves to the pond in Plaça de Gaudí for the June celebration.",
+    "tc": "01:38:22"
+  },
+  {
+    "key": "DH14",
+    "title": "A vision of completion",
+    "start": 2489,
+    "count": 392,
+    "period": "Epilogue",
+    "scenes": [
+      "14_Gloria",
+      "CaliuQ",
+      "RamblesQ",
+      "RamblesU"
+    ],
+    "source": "gloria",
+    "note": "The projected Glory façade and the finished skyline are an interpretation. No date is assigned.",
+    "tc": "01:43:16"
+  }
+]
