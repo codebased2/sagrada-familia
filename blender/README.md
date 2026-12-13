@@ -8,7 +8,7 @@ Download [The_apse.blend](The_apse.blend?raw=true) and open it in **Blender 4.5 
 
 ## Edit the two-minute film
 
-The [film release](https://github.com/krishnerkar/sagrada-familia/releases/tag/v1.0.0) holds the edit with its media. Unzip the package before opening `Casa_de_Llum.blend`. Keep its `work` folder alongside it. The small [timeline file](Casa_de_Llum.blend) in this directory is also available on its own for inspection, but needs that media to play.
+[Download the Blender edit with its media](https://github.com/krishnerkar/sagrada-familia/releases/download/v1.0.0/Casa_de_Llum_Edit.zip) · 1.68 GB. Unzip the package before opening `Casa_de_Llum.blend`. Keep its `work` folder alongside it. The small [timeline file](Casa_de_Llum.blend) in this directory is also available on its own for inspection, but needs that media to play.
 
 | Channel | Material |
 |---:|:---|
@@ -18,9 +18,7 @@ The [film release](https://github.com/krishnerkar/sagrada-familia/releases/tag/v
 
 Press **Shift + Left Arrow** to start at frame 1, **Space** to play and **Page Up / Down** to move between cuts. The timeline opens at the apse. The [cue sheet](../work/finish/cuesJ.json) and [frame index](../work/frame-index.csv) map each cut to its set. Keep the [music and asset credits](../CREDITS.md) with the work.
 
-## Camera studies
-
-The linked scenes are available now. Further angles are being added to the same release.
+## 19 camera studies
 
 These untextured files preserve the camera and static mesh geometry sampled from the production sets. Each file has a single frame, with the original edit and animation times in the scene’s custom properties. The camera is the one used for the shot. The visible environment, lighting, people, textures, effects and moving rigs belong to the production sets and finished film. The scene names below identify those source sets.
 
@@ -32,7 +30,7 @@ These untextured files preserve the camera and static mesh geometry sampled from
 
 An ashlar, the hemp rig and a bed of lime establish the scale of the build.
 
-* **The first stone** · `00:02:01` · 01_Lloses · 12 objects
+* [The first stone · 66.3 MB](https://github.com/krishnerkar/sagrada-familia/releases/download/blender-studies/The_first_stone.blend) · `00:02:01` · 01_Lloses · 12 objects
 
 [Scene script](../work/src/feixes.py) · [Cut record](../work/finish/Llevant/DP01.cut.json)
 
@@ -82,7 +80,7 @@ The camera follows a stone cart up to the scaffolding on the Nativity side.
 
 Paired sections from the survey define the changing radii of the hollow bell towers.
 
-* **The bell towers** · `00:32:06` · RoserU · 2,682 objects
+* [The bell towers · 75.4 MB](https://github.com/krishnerkar/sagrada-familia/releases/download/blender-studies/The_bell_towers.blend) · `00:32:06` · RoserU · 2,682 objects
 
 [Scene script](../work/src/bell.py) · [Cut record](../work/finish/Llevant/DT05.cut.json)
 
@@ -102,7 +100,7 @@ The camera leaves the skyline for a tabletop of fractured plaster and charred pa
 
 Timber shores carry the centre of the west portal while the permanent structure takes shape.
 
-* **The Passion façade** · `00:42:07` · PassioP · 734 objects
+* [The Passion façade · 114.2 MB](https://github.com/krishnerkar/sagrada-familia/releases/download/blender-studies/The_Passion_facade.blend) · `00:42:07` · PassioP · 734 objects
 
 [Scene script](../work/src/travessa.py) · [Cut record](../work/finish/Llevant/DV07.cut.json)
 
@@ -112,7 +110,7 @@ Timber shores carry the centre of the west portal while the permanent structure 
 
 The five naves and crossing take shape around elevated walkways.
 
-* **Open to the sky** · `00:58:05` · NausT · 2,643 objects
+* [Open to the sky · 146.8 MB](https://github.com/krishnerkar/sagrada-familia/releases/download/blender-studies/Open_to_the_sky.blend) · `00:58:05` · NausT · 2,643 objects
 
 [Scene script](../work/src/naus.py) · [Cut record](../work/finish/Llevant/DN08.cut.json)
 
@@ -122,7 +120,7 @@ The five naves and crossing take shape around elevated walkways.
 
 The lens follows the branching columns down from the vaults into the nave.
 
-* **Looking up** · `00:59:17` · 09_Dedicacio · 321 objects
+* [Looking up · 82.2 MB](https://github.com/krishnerkar/sagrada-familia/releases/download/blender-studies/Looking_up.blend) · `00:59:17` · 09_Dedicacio · 321 objects
 * [The nave · 82.0 MB](https://github.com/krishnerkar/sagrada-familia/releases/download/blender-studies/The_nave.blend) · `01:04:20` · 09_Dedicacio · 62 objects
 
 [Scene script](../work/src/dedicacio.py) · [Cut record](../work/finish/Llevant/DD09.cut.json)
@@ -133,7 +131,7 @@ The lens follows the branching columns down from the vaults into the nave.
 
 A change of light across the glass carries the eye toward the exterior.
 
-* **Stained glass** · `01:08:14` · RosassaN · 62 objects
+* [Stained glass · 82.0 MB](https://github.com/krishnerkar/sagrada-familia/releases/download/blender-studies/Stained_glass.blend) · `01:08:14` · RosassaN · 62 objects
 
 [Scene script](../work/src/rosassa.py) · [Cut record](../work/finish/Llevant/DM10.cut.json)
 
@@ -143,7 +141,7 @@ A change of light across the glass carries the eye toward the exterior.
 
 The camera pulls back from the panel as the star is raised above Mary’s tower.
 
-* **The star** · `01:19:08` · SerenaM · 1,614 objects
+* [The star · 161.6 MB](https://github.com/krishnerkar/sagrada-familia/releases/download/blender-studies/The_star.blend) · `01:19:08` · SerenaM · 1,614 objects
 
 [Scene script](../work/src/ascensor.py) · [Cut record](../work/finish/Llevant/DS11.cut.json)
 
@@ -153,7 +151,7 @@ The camera pulls back from the panel as the star is raised above Mary’s tower.
 
 Morning light picks up the carved lion above the city.
 
-* **The lion of Mark** · `01:25:08` · MarbreU · 1,973 objects
+* [The lion of Mark · 185.8 MB](https://github.com/krishnerkar/sagrada-familia/releases/download/blender-studies/The_lion_of_Mark.blend) · `01:25:08` · MarbreU · 1,973 objects
 
 [Scene script](../work/src/matinada_marc.py) · [Cut record](../work/finish/Llevant/DL11.cut.json)
 
@@ -163,7 +161,7 @@ Morning light picks up the carved lion above the city.
 
 A close view of work high on the central tower brings back the scale of the first stone.
 
-* **Hand to stone** · `01:28:08` · CotaM · 2,057 objects
+* [Hand to stone · 223.0 MB](https://github.com/krishnerkar/sagrada-familia/releases/download/blender-studies/Hand_to_stone.blend) · `01:28:08` · CotaM · 2,057 objects
 
 [Scene script](../work/src/cota.py) · [Cut record](../work/finish/Llevant/DW12.cut.json)
 
@@ -183,7 +181,7 @@ The final lift brings the cross, guide lines, scaffold decks and crew into one m
 
 The view moves to the pond in Plaça de Gaudí for the June celebration.
 
-* **Fire over the pond** · `01:43:09` · EstanyR · 2,146 objects
+* [Fire over the pond · 182.1 MB](https://github.com/krishnerkar/sagrada-familia/releases/download/blender-studies/Fire_over_the_pond.blend) · `01:43:09` · EstanyR · 2,146 objects
 
 [Scene script](../work/src/estany.py) · [Cut record](../work/finish/Llevant/DE13.cut.json)
 
@@ -194,7 +192,7 @@ The view moves to the pond in Plaça de Gaudí for the June celebration.
 The projected Glory façade and the finished skyline are an interpretation. No date is assigned.
 
 * [Barcelona at night · 245.2 MB](https://github.com/krishnerkar/sagrada-familia/releases/download/blender-studies/Barcelona_at_night.blend) · `01:52:13` · RamblesU · 2,548 objects
-* **First light** · `01:56:23` · 14_Gloria · 2,548 objects
+* [First light · 245.3 MB](https://github.com/krishnerkar/sagrada-familia/releases/download/blender-studies/First_light.blend) · `01:56:23` · 14_Gloria · 2,548 objects
 
 [Scene script](../work/src/gloria.py) · [Cut record](../work/finish/Llevant/DH14.cut.json)
 

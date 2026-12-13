@@ -4,7 +4,7 @@
 
 **144 years of construction in two minutes.** A stone settles into a bed of lime. Beyond the worksite, fields give way to the blocks of Barcelona’s Eixample. By the time the final section of the cross swings into place, the city fills the horizon.
 
-[**Watch the film**](https://drive.google.com/file/d/1bCx9wBAwwn1btqdrE0ou9vik3wVD8w1W/view) &nbsp; · &nbsp; [**Open a Blender scene**](https://raw.githubusercontent.com/krishnerkar/sagrada-familia/main/blender/The_apse.blend) &nbsp; · &nbsp; [**12 camera pairs**](evidence/cameras.md) &nbsp; · &nbsp; [**Downloads**](https://github.com/krishnerkar/sagrada-familia/releases)
+[**Watch the film**](https://drive.google.com/file/d/1bCx9wBAwwn1btqdrE0ou9vik3wVD8w1W/view) &nbsp; · &nbsp; [**Download 4K**](https://github.com/krishnerkar/sagrada-familia/releases/download/v1.0.0/Casa_de_Llum_4K.mp4) &nbsp; · &nbsp; [**Open a Blender scene**](https://raw.githubusercontent.com/krishnerkar/sagrada-familia/main/blender/The_apse.blend) &nbsp; · &nbsp; [**12 camera pairs**](evidence/cameras.md) &nbsp; · &nbsp; [**Downloads**](https://github.com/krishnerkar/sagrada-familia/releases)
 
 *Blender 4.5 LTS · Cycles · 3840 × 2160 · 24 fps · 17 sequences · 2,880 frames*
 
@@ -29,7 +29,7 @@ Follow [the section geometry](work/src/creu.py), [the scaffold and crew animatio
 | [![The city around the basilica at first light](docs/assets/05-film.jpg)](work/src/eixample.py) | [![The June celebration reflected in the pond](docs/assets/02-film.jpg)](work/src/estany.py) |
 | **[The Eixample](work/src/eixample.py)** · The changing neighbourhood | **[Across the water](work/src/estany.py)** · A view from Plaça de Gaudí |
 
-- **[Blender files](blender/README.md)** — Start with the 17 MB apse study, or explore the camera studies and the editable timeline with its media.
+- **[Blender files](blender/README.md)** — Explore 19 camera studies, starting with the 17 MB apse. [Download the Blender edit with its media](https://github.com/krishnerkar/sagrada-familia/releases/download/v1.0.0/Casa_de_Llum_Edit.zip) to work with the full two-minute timeline.
 - **[Production code](work/README.md)** — A shot-by-shot route through the geometry, construction, character movement, Cycles lighting, compositing and sound.
 - **[Evidence](evidence/README.md)** — Matched views, source catalogues, measured sections, camera registrations, render records and file hashes.
 - **[The changing worksite](outputs/Research/History/visual-evidence.md)** — Photographs, surveys and design drawings, with notes on conflicting dates.
