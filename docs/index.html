@@ -96,7 +96,11 @@
       <button data-detail="1"><img loading="lazy" src="assets/crew.webp" width="1580" height="990" alt="Three of the fifteen workers, isolated in Blender"><strong>The platform crew</strong><span>15 people · 779,201 triangles</span></button>
       <button data-detail="2"><img loading="lazy" src="assets/basilica.webp" width="1580" height="1015" alt="The basilica isolated from the rest of Barcelona in Blender"><strong>The basilica</strong><span>9,280,470 faces · 15,641,914 triangles</span></button>
     </div>
-    <p class="credit">Select a mesh to see the corresponding film frame. The basilica count covers the building alone in the imagined night finale. <a href="https://github.com/krishnerkar/sagrada-familia/tree/main/evidence/geometry" target="_blank" rel="noopener">Mesh breakdown and credits</a></p>
+    <div class="crewLinks">
+      <button id="crew" data-orbit aria-haspopup="dialog" aria-controls="turntable"><svg viewBox="0 0 24 24" aria-hidden="true" class="icon"><path d="M12 1.8 21 7v10l-9 5.2L3 17V7zM3 7l9 5 9-5m-9 5v10.2"/></svg> Inspect in 3D</button>
+      <a href="https://raw.githubusercontent.com/krishnerkar/sagrada-familia/main/blender/The_last_lift_crew.blend" class="out" target="_blank" rel="noopener">Download crew · .blend <svg aria-hidden="true" class="icon"><use href="#i-down"/></svg></a>
+    </div>
+    <p class="credit">Select a screenshot to see its film frame. The night shot count covers the basilica alone. <a href="https://github.com/krishnerkar/sagrada-familia/tree/main/evidence/geometry" target="_blank" rel="noopener">Mesh breakdown and credits</a></p>
   </section>
  </section>
   <section class="chapter" id="timeline"><div class="intro"><h2>The film</h2><p>Start at any of the 17 shots. Pause and open frame details to find the Blender scene and render record, or share that exact moment.</p></div><div id="chapters"></div><button id="allCuts" class="more" aria-expanded="false">Show all 17 shots <svg class="icon " aria-hidden="true"><use href="#i-chevron"/></svg></button></section>
@@ -152,5 +156,37 @@
   <div class="mediaCredit"><p>Music &nbsp; <a href="https://www.scottbuckley.com.au/library/the-miracle-of-flight/" target="_blank" rel="noopener">The Miracle of Flight</a> by <a href="https://www.scottbuckley.com.au/" target="_blank" rel="noopener">Scott Buckley</a> · Edited and mixed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></p><a href="https://github.com/krishnerkar/sagrada-familia/releases/download/v1.0.0/Casa_de_Llum_4K.mp4" class="out " target="_blank" rel="noopener">4K master<svg class="icon " aria-hidden="true"><use href="#i-up"/></svg></a></div>
 </div></dialog>
 <dialog id="viewer" aria-label="image viewer"><button class="dismiss" aria-label="Close image viewer"><svg class="icon " aria-hidden="true"><use href="#i-close"/></svg></button><div class="focus"><img id="big" alt=""><div class="summary"><h3 id="itemName"></h3><p id="itemNote"></p><p id="author"></p><div class="itemLinks"><a id="sourceLink" class="out" target="_blank" rel="noopener"></a><div class="arrows"><button id="itemBack" aria-label="Previous image"><svg class="icon flip" aria-hidden="true"><use href="#i-next"/></svg></button><button id="itemNext" aria-label="Next image"><svg class="icon " aria-hidden="true"><use href="#i-next"/></svg></button></div></div></div></div></dialog>
+<dialog id="turntable" aria-labelledby="riggerName">
+ <button class="dismiss" aria-label="Close 3D view"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+ <div class="turnLayout">
+  <div class="turnTitle">
+   <h3 id="riggerName">Worker 02</h3>
+   <p id="riggerStats" aria-live="polite"></p>
+  </div>
+  <div class="modelStage">
+   <canvas id="rigger" tabindex="0" aria-label="3D model of a rigger. Drag or use the arrow keys to rotate. Use plus and minus to zoom, Home to reset."></canvas>
+   <img id="riggerStill" alt="Wireframe of the platform crew in Blender" hidden>
+   <div id="riggerMessage" role="status">Loading mesh…</div>
+   <div class="arrows" aria-label="Other workers">
+    <button id="personBack" aria-label="Previous worker"><svg class="icon" aria-hidden="true" style="transform:rotate(180deg)"><use href="#i-next"/></svg></button>
+    <button id="personNext" aria-label="Next worker"><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+   </div>
+  </div>
+  <div class="turnBottom">
+   <div class="turnActions">
+    <div class="turnModes" role="group" aria-label="Surface">
+     <button id="solid" aria-pressed="true">Solid</button>
+     <button id="wires" aria-pressed="false">Wireframe</button>
+    </div>
+    <div class="turnZoom">
+     <button id="less" aria-label="Zoom out">−</button>
+     <button id="moreZoom" aria-label="Zoom in">+</button>
+     <button id="resetWorker">Reset</button>
+    </div>
+   </div>
+   <div class="turnNotes"><span id="crewHelp">Drag to orbit · Pinch or scroll to zoom</span><a href="https://raw.githubusercontent.com/krishnerkar/sagrada-familia/main/blender/The_last_lift_crew.blend" class="out" target="_blank" rel="noopener">15 workers · .blend <svg aria-hidden="true" class="icon"><use href="#i-down"/></svg></a></div>
+  </div>
+ </div>
+</dialog>
 </body>
 </html>

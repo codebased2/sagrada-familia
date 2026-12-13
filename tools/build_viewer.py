@@ -71,6 +71,7 @@ def catalog():
         require(rows[cut["start"]+cut["count"]-2]["Sequence"] == cut["key"], cut["key"])
     for name in ["screening.mp4", "cover.jpg", "night.jpg", "night-mobile.webp",
                  "crew.webp", "basilica.webp", "worker.webp",
+                 "worker-01.glb", "worker-02.glb", "worker-18.glb",
                  *(f"plate-{i:02d}.webp" for i in range(1, 5))]:
         asset(name)
     # The line number is the one-based line of the actual exposure, including

@@ -174,3 +174,79 @@ dialog.closing,dialog.closing::backdrop{opacity:0;transition:opacity .17s ease-i
 @media(min-width:900px){
   .transport #now{max-width:54%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 }
+/* A separate, full-size view of the three poses from the platform. */
+.crewLinks,.crewLinks button,.turnActions,.turnModes,.turnZoom,.turnNotes{display:flex;align-items:center}
+.crewLinks{gap:8px 28px;flex-wrap:wrap;margin-top:clamp(18px,2.5vw,36px);font-size:clamp(15px,1.2vw,20px)}
+.crewLinks button,.crewLinks a{min-height:44px;gap:8px}
+.crewLinks button .icon{width:1.2em;height:1.2em;stroke-width:1.55}
+.crewLinks a{color:var(--muted)}
+#geometry .credit{margin-top:8px}
+.frameLink + .frameLink{margin-left:20px}
+@media(hover:hover){
+  .crewLinks :is(button,a):hover,.turnNotes a:hover,.turnActions button:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+}
+#turntable{background:radial-gradient(ellipse at 50% 42%,#282a2d 0,#17181b 43%,#0c0d0f 86%);overflow:hidden}
+.turnLayout{--pad:clamp(22px,3.2vw,62px);width:100%;height:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding:max(20px,env(safe-area-inset-top)) var(--pad) max(14px,env(safe-area-inset-bottom))}
+.turnTitle{padding-right:55px;z-index:1;pointer-events:none}
+.turnTitle h3{font-weight:500;letter-spacing:-.05em;font-size:clamp(26px,2.6vw,46px);line-height:1.1}
+.turnTitle p,.turnNotes{font-size:clamp(13px,1.05vw,17px);font-variant-numeric:tabular-nums;color:var(--muted);line-height:1.4}
+.turnTitle p{min-height:1.4em;margin-top:6px}
+.modelStage{position:relative;min-height:0;isolation:isolate;margin-inline:calc(-1 * var(--pad))}
+#rigger,#riggerStill{width:100%;height:100%;display:block;position:absolute;inset:0;touch-action:none;object-fit:contain;outline-offset:-4px}
+#rigger{cursor:grab;user-select:none;-webkit-user-select:none}
+#rigger:active{cursor:grabbing}
+#riggerMessage{position:absolute;inset:42% 0 auto;width:fit-content;max-width:85%;margin:auto;padding:10px 16px;background:#0b0c0ef0;font-size:15px;line-height:1.4;pointer-events:none}
+.modelStage .arrows{position:absolute;inset:50% var(--pad) auto;transform:translateY(-50%);justify-content:space-between;pointer-events:none}
+.modelStage .arrows button{pointer-events:auto;background-color:#101113af;border-color:#ffffff70}
+.turnActions,.turnNotes{justify-content:space-between;gap:14px}
+.turnActions{border-bottom:1px solid var(--line);padding-bottom:10px}
+.turnNotes{padding-top:8px}
+.turnNotes a{color:var(--ink);min-height:38px;flex-shrink:0}
+.turnModes{gap:24px}
+.turnActions button{font-size:clamp(15px,1.12vw,19px);min-height:44px;color:var(--muted)}
+.turnModes [aria-pressed=true]{color:var(--ink);box-shadow:inset 0 -1px currentColor}
+.turnZoom button{min-width:44px;color:var(--ink);font-size:23px}
+#resetWorker{margin-left:10px;font-size:clamp(14px,1.05vw,18px);color:var(--muted)}
+#turntable.unavailable :is(.turnActions,.arrows,#crewHelp){display:none}
+#turntable.unavailable .turnNotes{justify-content:flex-end}
+@media(max-width:650px){
+ .crewLinks{gap:0 20px;font-size:14px}
+ .crewLinks button,.crewLinks a{gap:5px}
+ .turnLayout{--pad:18px}
+ .turnNotes{gap:12px}
+ .turnNotes span{max-width:20ch}
+ .turnModes{gap:15px}
+ #resetWorker{margin-left:3px}
+ .turnZoom button{min-width:38px}
+ .turnTitle p{font-size:12px}
+ .modelStage .arrows{inset-inline:12px}
+ .turnActions{padding-bottom:6px}
+ .frameLink + .frameLink{margin-left:14px}
+}
+@media(max-width:370px){
+ .crewLinks{display:block}
+ .turnLayout{--pad:14px}
+ .turnModes{gap:10px}
+ .turnZoom button{min-width:34px}
+ .turnActions{gap:8px}
+ .frameLink{font-size:14px}
+}
+@media(max-height:520px) and (orientation:landscape){
+ .turnLayout{--pad:max(18px,env(safe-area-inset-left));grid-template-rows:auto minmax(0,1fr);grid-template-columns:minmax(215px,29%) 1fr;column-gap:10px;padding-block:15px}
+ .turnTitle{grid-area:1 / 1;padding-right:0}
+ .turnTitle h3{font-size:24px}
+ .turnTitle p{font-size:12px}
+ .modelStage{grid-area:1 / 2 / 3 / 3;margin:0}
+ .modelStage .arrows{inset-inline:0}
+ .turnBottom{grid-area:2 / 1;align-self:end}
+ .turnActions,.turnNotes{align-items:flex-start;flex-direction:column;gap:4px}
+ .turnActions{padding-bottom:5px}
+ .turnNotes{padding-top:8px}
+ .turnNotes span{font-size:12px}
+ .turnNotes a{min-height:33px}
+ .turnZoom{margin-left:-8px}
+}
+@media(max-height:350px){
+ #crewHelp{display:none}
+ .turnNotes{padding-top:1px}
+}

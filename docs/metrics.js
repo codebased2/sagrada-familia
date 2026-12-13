@@ -31,6 +31,9 @@
       headers:{'Content-Type':'application/json'}, body:JSON.stringify({event})
     }).catch(()=>{});
   }
+  function trackCrewLink(){if(location.hash==='#crew')record('mesh');}
+  window.addEventListener('hashchange',trackCrewLink);
+  trackCrewLink();
   const movie=document.getElementById('film');
   movie.addEventListener('playing',()=>record('film_start'));
   movie.addEventListener('ended',()=>{
@@ -46,12 +49,12 @@
     const button=e.target.closest('button');
     if(button?.closest('#survey')) record('survey');
     if(button?.matches('.plate')) record('archive');
-    if(button?.matches('[data-detail]')) record('mesh');
+    if(button?.matches('[data-detail],[data-orbit]')) record('mesh');
     const link=e.target.closest('a[href]');
     if(!link) return;
     if(link.hostname==='x.com') {
       record(link.closest('.tweet')?'x_preview':link.closest('header')?'x_poster':'x_credit');
-    } else if(link.hostname==='github.com') {
+    } else if(link.hostname==='github.com' || link.hostname==='raw.githubusercontent.com') {
       const name=link.pathname.split('/').pop();
       const files={'Casa_de_Llum_4K.mp4':'download_4k','Casa_de_Llum_X.mp4':'download_hd',
         'Casa_de_Llum_Edit.zip':'download_edit','Film_and_Blender_12_pairs.zip':'download_pairs'};

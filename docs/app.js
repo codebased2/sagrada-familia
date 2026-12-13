@@ -134,8 +134,14 @@ if ($('printName')) arrows('print',step=>{
 
 const frameLink = el('button','','frameLink');
 frameLink.hidden = true;
-$('author').after(frameLink);
+const orbitLink = el('button','Inspect in 3D','frameLink');
+orbitLink.hidden = true;
+orbitLink.dataset.orbit = '';
+orbitLink.setAttribute('aria-haspopup','dialog');
+orbitLink.setAttribute('aria-controls','turntable');
+$('author').after(frameLink,orbitLink);
 function openImage(file, title, note, credit, link, label, step, frame = null) {
+  orbitLink.hidden = !$('turntable') || (file!=='worker.webp' && file!=='crew.webp');
   frameLink.hidden = !frame;
   if (frame) {
     frameLink.replaceChildren(icon('play'),document.createTextNode('See frame '+frame.toLocaleString('en-US')));
@@ -175,6 +181,42 @@ function detail(n) {
   openImage(file+'.webp',name,desc,info,repo+'/tree/main/evidence/geometry','Mesh counts',step=>detail(n+step),file==='basilica'?2702:2314);
 }
 all('[data-detail]').forEach(b=>{ b.onclick=()=>detail(Number(b.dataset.detail)); });
+
+// Load the actual posed geometry only when someone requests the inspection view.
+const riggers = $('turntable');
+let rigView;
+async function showRiggers() {
+  if (!riggers || riggers.open) return;
+  reveal(riggers);
+  try {
+    const module = await import('./crew.js');
+    if (!riggers.open) return;
+    rigView ??= module.createView(riggers);
+    rigView.open();
+  } catch {
+    $('riggerMessage').textContent='3D is unavailable here. Download the Blender file below.';
+    $('riggerStill').src='assets/worker.webp';
+    $('riggerStill').hidden=false;
+    $('rigger').hidden=true;
+    riggers.classList.add('unavailable');
+  }
+}
+if (riggers) {
+  all('[data-orbit]').forEach(button=>button.onclick=showRiggers);
+  riggers.addEventListener('close',()=>{
+    rigView?.close();
+    if(location.hash==='#crew') {
+      history.replaceState(history.state,'','#geometry');
+      $('geometry').scrollIntoView({behavior:'instant'});
+    }
+  });
+  function crewRoute(){
+    if (location.hash==='#crew' && location.pathname!=='/watch') showRiggers();
+    else if(riggers.open) leave(riggers);
+  }
+  window.addEventListener('hashchange',crewRoute);
+  crewRoute();
+}
 
 // The film. Edit frame 1 is the first exposure at 00:00:00.
 const movie=$('film'), theatre=$('theatre');
@@ -305,6 +347,7 @@ document.addEventListener('keydown',event=>{
   }
   const step=event.key==='ArrowLeft'?-1:event.key==='ArrowRight'?1:0;
   if(!step)return;
+  if(riggers?.open) return;
   if(theatre.open)byFrame(step);
   else if($('viewer').open)imageStep(step);
   else if(event.target.closest('.comparison'))changePair(current+step);

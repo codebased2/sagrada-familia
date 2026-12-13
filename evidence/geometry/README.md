@@ -4,7 +4,7 @@
 
 ## The last lift · 01:36:09
 
-[**Download the 15 workers in Blender**](https://raw.githubusercontent.com/krishnerkar/sagrada-familia/main/blender/The_last_lift_crew.blend) · 12.8 MB · [See this frame in the film](https://sagrada.krish.sh/watch?frame=2314)
+[**Rotate three workers in 3D**](https://sagrada.krish.sh/#crew) · [**Download the 15 workers in Blender**](https://raw.githubusercontent.com/krishnerkar/sagrada-familia/main/blender/The_last_lift_crew.blend) · 12.8 MB · [See this frame in the film](https://sagrada.krish.sh/watch?frame=2314)
 
 [![The upper section of the cross in its slings, frame 2314](../../docs/assets/12-film.jpg)](../../work/qa/mirada/DX13.158-cam.json)
 
@@ -18,11 +18,14 @@ The [motion transfer](../../work/guests/retarget.py) uses takes from the [Carneg
 
 These are Blender viewport screenshots. The poses were frozen at frame 2314 of the edit, then separated and turned for inspection. The three workers are numbers 01, 02 and 18. The [extraction script](../../tools/extract_crew.py) keeps the evaluated vertices and faces of each body, portrait, helmet and lanyard. The Blender download contains those 60 meshes, with no textures, rig or motion files. Each worker has a separate collection. Worker 02 opens with wireframe visible.
 
+The [interactive view](https://sagrada.krish.sh/#crew) reads [worker 01](../../docs/assets/worker-01.glb), [worker 02](../../docs/assets/worker-02.glb) and [worker 18](../../docs/assets/worker-18.glb). Drag to turn a figure. Pinch or scroll to zoom. **Wireframe** shows the original polygon edges. On a keyboard, use the arrow keys to turn, **W** to switch surfaces and **Home** to reset.
+
 To check the [per-mesh counts](counts.json) from the root of this repository with Blender 4.5 LTS, run
 
 ```sh
 blender --background --factory-startup --disable-autoexec --python-exit-code 1 \
-  blender/The_last_lift_crew.blend --python tools/check_blend.py
+  blender/The_last_lift_crew.blend --python tools/check_blend.py \
+  --python tools/pack_workers.py -- --check
 ```
 
 | Geometry in CreuX | Vertices | Faces | Triangles |
