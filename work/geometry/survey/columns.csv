@@ -1,0 +1,5 @@
+area,count_in_area,stone,base_vertices,inscribed_diameter_m,shaft_m,foot_m,interval_1_m,interval_2_m,interval_3_m,derived_rotation_degrees_per_metre,source_url
+Aisles,8,Montjuïc sandstone,6,1.05,10.5,0.6,6,3.0,1.5,2.5,https://publicacions.iec.cat/repository/pdf/00000331/00000093.pdf#page=29
+Central nave,8,Granite,8,1.4,14.0,0.8,8,4.0,2.0,1.40625,https://publicacions.iec.cat/repository/pdf/00000331/00000093.pdf#page=29
+Outer crossing,8,Basalt,10,1.75,17.5,1.0,10,5.0,2.5,0.9,https://publicacions.iec.cat/repository/pdf/00000331/00000093.pdf#page=29
+Centre of crossing,4,Porphyry,12,2.1,21.0,1.2,12,6.0,3.0,0.625,https://publicacions.iec.cat/repository/pdf/00000331/00000093.pdf#page=29

@@ -1,0 +1,40 @@
+{
+  "size": [
+    2560,
+    1382
+  ],
+  "camera": "09   Dedicaci\u00f3   \u2022   2010",
+  "cameraFrame": [
+    [
+      4082.00390625,
+      174.99755859375
+    ],
+    [
+      4082.00244140625,
+      2389.0010375976562
+    ],
+    [
+      145.999267578125,
+      2389.001152038574
+    ],
+    [
+      145.99827575683594,
+      174.998046875
+    ]
+  ],
+  "shot": {
+    "Edit frame": "1557",
+    "MM SS FF": "01:04:20",
+    "Calendar": "2010",
+    "Sequence": "DD09",
+    "Sequence frame": "130",
+    "Film roll": "DD09",
+    "Roll frame": "130",
+    "Scene": "09_Dedicacio",
+    "Animation frame": "923.84534",
+    "Shutter": "0.2125",
+    "Sample limit": "52",
+    "Other exposure": ""
+  },
+  "meshStats": "Scene Collection | 09   Dedicaci\u00f3   \u2022   2010 | Verts:4,466,481 | Faces:4,730,092 | Tris:7,269,420 | Objects:1/585 | Duration: 00:03+17 (Frame 80/89) | Memory: 1.5 GiB | 4.5.17"
+}

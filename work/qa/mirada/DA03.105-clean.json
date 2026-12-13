@@ -1,0 +1,40 @@
+{
+  "size": [
+    2560,
+    1382
+  ],
+  "camera": "03   Les set capelles   \u2022   1890 \u2014 1893",
+  "cameraFrame": [
+    [
+      4081.97705078125,
+      175.014892578125
+    ],
+    [
+      4081.995361328125,
+      2388.981315612793
+    ],
+    [
+      146.08299255371094,
+      2388.9787673950195
+    ],
+    [
+      146.05029296875,
+      175.030029296875
+    ]
+  ],
+  "shot": {
+    "Edit frame": "400",
+    "MM SS FF": "00:16:15",
+    "Calendar": "1892",
+    "Sequence": "DA03",
+    "Sequence frame": "105",
+    "Film roll": "EA03",
+    "Roll frame": "105",
+    "Scene": "MargesE",
+    "Animation frame": "251.01404",
+    "Shutter": "0.1873",
+    "Sample limit": "52",
+    "Other exposure": ""
+  },
+  "meshStats": "Scene Collection | 03   Les set capelles   \u2022   1890 \u2014 1893 | Verts:8,964,111 | Faces:7,859,667 | Tris:12,203,937 | Objects:1/4,686 | Duration: 00:03+12 (Frame 66/84) | Memory: 3.76 GiB | 4.5.17"
+}

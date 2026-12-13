@@ -1,0 +1,14 @@
+{
+  "width": 3840,
+  "height": 2160,
+  "pix_fmt": "yuv420p10le",
+  "avg_frame_rate": "24/1",
+  "duration": "2.958333",
+  "nb_read_frames": "71",
+  "sha256": "9904d04b7975677d560e6808c98cd731edcf4175962bf5218f50610988e45382",
+  "first": 1,
+  "last": 71,
+  "scene": "DW12",
+  "original_start": 2085,
+  "face": "F"
+}

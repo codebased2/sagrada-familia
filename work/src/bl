@@ -1,0 +1,6 @@
+#!/bin/zsh
+set -e
+cd "$0:A:h:h"
+threads=${CASA_THREADS:-12}
+if [[ "${CASA_COMPUTE:-x}" == 'cpu' ]]; then threads=${CASA_THREADS:-7}; fi
+exec ./apps/blender --background --factory-startup --disable-autoexec -t "$threads" --python-exit-code 1 --python "$PWD/src/$1.py" -- "${@:2}"

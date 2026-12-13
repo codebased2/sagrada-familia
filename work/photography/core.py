@@ -1,0 +1,11 @@
+from shell import *
+def relief(name,box,note):patch(132049685,name,box,note,811,1220)
+relief('Charity / central portal',[(140,960),(718,980),(587,178),(236,145)],'Single CC0 source for the two lower central doors through the Annunciation. Exclude modern leafy transoms in historical scenes.')
+relief('Charity / inner relief',[(158,846),(687,862),(584,248),(245,220)],'Star, two groups of geometric stone tracery and performers. Extends to the heads of the two arches.')
+relief('Charity / red green foliage',[(222,954),(316,954),(318,857),(240,861)],'Left leafy transom in green bronze with red patches. Exclude until 2014.')
+relief('Charity / right foliage',[(380,963),(442,964),(443,867),(383,858)],'Right leafy transom in green bronze. Exclude until 2014.')
+relief('Charity / shepherds',[(476,972),(689,977),(649,843),(467,845)],'Lower right shepherd figures above the pale ledge.')
+relief('Palm / right shaft',[(714,1017),(747,1013),(739,730),(698,727)],'Twisted palm-trunk shaft between Charity and Faith. The capital and turtle are separate.')
+relief('Palm / left shaft',[(107,835),(142,839),(141,657),(103,655)],'Twisted palm-trunk shaft between Hope and Charity, above the modern pole.')
+relief('Charity / tracery',[(237,770),(456,773),(416,461),(275,451)],'Paired blue clerestory tracery behind musicians.')
+if __name__=='__main__':export()

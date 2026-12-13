@@ -1,0 +1,4332 @@
+[
+ {
+  "track": "choir",
+  "frame": 3.9939,
+  "dur": 4.22852,
+  "gain": -35.0,
+  "peak": -25.2,
+  "source": "Solo_Contrabass__BKCtbss_SusNV_E0_v1_rr1.wav",
+  "pitch": 26,
+  "ratio": 0.890889
+ },
+ {
+  "track": "felt",
+  "frame": 10.5487,
+  "dur": 3.01483,
+  "gain": -38.25,
+  "peak": -31.06,
+  "source": "Harp__KSHarp_B3_mf.wav",
+  "pitch": 57,
+  "ratio": 0.896944
+ },
+ {
+  "track": "felt",
+  "frame": 33.1143,
+  "dur": 2.71687,
+  "gain": -40.01,
+  "peak": -33.01,
+  "source": "Harp__KSHarp_F4_mf.wav",
+  "pitch": 64,
+  "ratio": 0.944245
+ },
+ {
+  "track": "felt",
+  "frame": 52.9785,
+  "dur": 3.58669,
+  "gain": -28.6,
+  "peak": -21.1,
+  "source": "Upright_Piano__Player_dyn1_rr1_014.wav",
+  "pitch": 50,
+  "ratio": 1.059503
+ },
+ {
+  "track": "felt",
+  "frame": 53.6477,
+  "dur": 3.30833,
+  "gain": -34.143,
+  "peak": -26.68,
+  "source": "Upright_Piano__Player_dyn1_rr1_018.wav",
+  "pitch": 57,
+  "ratio": 1.00005
+ },
+ {
+  "track": "drums",
+  "frame": 53.6425,
+  "dur": 1.74998,
+  "gain": -31.61,
+  "peak": -23.84,
+  "source": "BDrumNewhit_v2_rr1_Sum.wav__BDrumNewhit_v2_rr1_Sum.wav",
+  "pitch": null,
+  "ratio": 0.768438
+ },
+ {
+  "track": "choir",
+  "frame": 52.2424,
+  "dur": 3.53063,
+  "gain": -35.479,
+  "peak": -31.62,
+  "source": "Solo_Contrabass__BKCtbss_SusNV_D1_v1_rr1.wav",
+  "pitch": 38,
+  "ratio": 0.999345
+ },
+ {
+  "track": "choir",
+  "frame": 53.3232,
+  "dur": 3.82933,
+  "gain": -34.001,
+  "peak": -24.63,
+  "source": "Cello_Section__susvib_B1_v1_1.wav",
+  "pitch": 45,
+  "ratio": 0.89269
+ },
+ {
+  "track": "choir",
+  "frame": 53.4539,
+  "dur": 3.95502,
+  "gain": -36.209,
+  "peak": -27.45,
+  "source": "Viola_Section__ViolaEns_susvib_E2_v1_1.wav",
+  "pitch": 52,
+  "ratio": 0.999947
+ },
+ {
+  "track": "choir",
+  "frame": 102.519,
+  "dur": 3.75267,
+  "gain": -40.219,
+  "peak": -31.02,
+  "source": "Viola_Section__ViolaEns_susvib_E2_v1_1.wav",
+  "pitch": 53,
+  "ratio": 1.056638
+ },
+ {
+  "track": "choir",
+  "frame": 103.2504,
+  "dur": 3.95617,
+  "gain": -39.632,
+  "peak": -27.63,
+  "source": "Violin_Section__VlnEns_susVib_F#3_v1.wav",
+  "pitch": 64,
+  "ratio": 0.891877
+ },
+ {
+  "track": "choir",
+  "frame": 136.3818,
+  "dur": 2.98842,
+  "gain": -35.072,
+  "peak": -28.17,
+  "source": "Solo_Contrabass__BKCtbss_SusNV_A#0_v1_rr1.wav",
+  "pitch": 34,
+  "ratio": 1.004531
+ },
+ {
+  "track": "choir",
+  "frame": 137.4522,
+  "dur": 3.07075,
+  "gain": -33.485,
+  "peak": -22.79,
+  "source": "Cello_Section__susvib_E1_v1_1.wav",
+  "pitch": 41,
+  "ratio": 1.061704
+ },
+ {
+  "track": "choir",
+  "frame": 137.1258,
+  "dur": 3.10842,
+  "gain": -36.847,
+  "peak": -27.02,
+  "source": "Viola_Section__ViolaEns_susvib_D2_v1_1.wav",
+  "pitch": 50,
+  "ratio": 0.999628
+ },
+ {
+  "track": "choir",
+  "frame": 137.1234,
+  "dur": 3.46506,
+  "gain": -35.689,
+  "peak": -24.85,
+  "source": "Violin_Section__VlnEns_susVib_F#3_v1.wav",
+  "pitch": 65,
+  "ratio": 0.944579
+ },
+ {
+  "track": "felt",
+  "frame": 70.8769,
+  "dur": 2.60717,
+  "gain": -32.3,
+  "peak": -23.32,
+  "source": "Harp__KSHarp_D4_mf.wav",
+  "pitch": 62,
+  "ratio": 1.00684
+ },
+ {
+  "track": "felt",
+  "frame": 87.7794,
+  "dur": 2.28238,
+  "gain": -33.3,
+  "peak": -22.85,
+  "source": "Harp__KSHarp_A4_mf.wav",
+  "pitch": 69,
+  "ratio": 1.005559
+ },
+ {
+  "track": "felt",
+  "frame": 112.9392,
+  "dur": 2.28223,
+  "gain": -32.9,
+  "peak": -25.47,
+  "source": "Harp__KSHarp_E5_mf.wav",
+  "pitch": 76,
+  "ratio": 1.004334
+ },
+ {
+  "track": "felt",
+  "frame": 120.7263,
+  "dur": 2.66004,
+  "gain": -31.2,
+  "peak": -23.83,
+  "source": "Harp__KSHarp_E5_mf.wav",
+  "pitch": 77,
+  "ratio": 1.064055
+ },
+ {
+  "track": "felt",
+  "frame": 146.221,
+  "dur": 2.0989,
+  "gain": -33.5,
+  "peak": -26.07,
+  "source": "Harp__KSHarp_E5_mf.wav",
+  "pitch": 76,
+  "ratio": 1.004334
+ },
+ {
+  "track": "felt",
+  "frame": 170.9321,
+  "dur": 2.23515,
+  "gain": -34.3,
+  "peak": -26.95,
+  "source": "Harp__KSHarp_E5_mf.wav",
+  "pitch": 74,
+  "ratio": 0.89476
+ },
+ {
+  "track": "wood",
+  "frame": 70.7742,
+  "dur": 0.71477,
+  "gain": -37.704,
+  "peak": -27.41,
+  "source": "Cello_Section__spic_E1_v1_RR1.wav",
+  "pitch": 38,
+  "ratio": 0.886358
+ },
+ {
+  "track": "felt",
+  "frame": 71.5567,
+  "dur": 1.04446,
+  "gain": -44.814,
+  "peak": -33.44,
+  "source": "Harp__KSHarp_E3_mf.wav",
+  "pitch": 50,
+  "ratio": 0.893775
+ },
+ {
+  "track": "felt",
+  "frame": 79.6819,
+  "dur": 1.33881,
+  "gain": -44.278,
+  "peak": -36.54,
+  "source": "Harp__KSHarp_B3_mf.wav",
+  "pitch": 57,
+  "ratio": 0.89738
+ },
+ {
+  "track": "felt",
+  "frame": 87.5781,
+  "dur": 1.05908,
+  "gain": -41.832,
+  "peak": -33.19,
+  "source": "Upright_Piano__Player_dyn1_rr1_020.wav",
+  "pitch": 62,
+  "ratio": 1.056032
+ },
+ {
+  "track": "wood",
+  "frame": 96.3117,
+  "dur": 0.71015,
+  "gain": -35.669,
+  "peak": -26.56,
+  "source": "Cello_Section__spic_B1_v1_RR1.wav",
+  "pitch": 45,
+  "ratio": 0.899143
+ },
+ {
+  "track": "felt",
+  "frame": 112.4652,
+  "dur": 1.31585,
+  "gain": -40.802,
+  "peak": -31.44,
+  "source": "Harp__KSHarp_F4_mf.wav",
+  "pitch": 64,
+  "ratio": 0.944264
+ },
+ {
+  "track": "wood",
+  "frame": 120.6488,
+  "dur": 0.70923,
+  "gain": -38.049,
+  "peak": -28.96,
+  "source": "Cello_Section__spic_D2_v1_RR1.wav",
+  "pitch": 50,
+  "ratio": 1.001518
+ },
+ {
+  "track": "felt",
+  "frame": 129.385,
+  "dur": 1.05529,
+  "gain": -41.461,
+  "peak": -35.75,
+  "source": "Upright_Piano__Player_dyn1_rr1_024.wav",
+  "pitch": 69,
+  "ratio": 1.001712
+ },
+ {
+  "track": "wood",
+  "frame": 137.1525,
+  "dur": 0.71019,
+  "gain": -33.555,
+  "peak": -24.96,
+  "source": "Cello_Section__spic_C1_v1_RR1.wav",
+  "pitch": 34,
+  "ratio": 0.894743
+ },
+ {
+  "track": "felt",
+  "frame": 137.4701,
+  "dur": 1.02012,
+  "gain": -40.665,
+  "peak": -33.78,
+  "source": "Harp__KSHarp_A2_mf.wav",
+  "pitch": 46,
+  "ratio": 1.063626
+ },
+ {
+  "track": "felt",
+  "frame": 145.2413,
+  "dur": 1.35198,
+  "gain": -41.893,
+  "peak": -30.44,
+  "source": "Harp__KSHarp_E3_mf.wav",
+  "pitch": 53,
+  "ratio": 1.064822
+ },
+ {
+  "track": "felt",
+  "frame": 153.4351,
+  "dur": 1.05529,
+  "gain": -41.66,
+  "peak": -33.92,
+  "source": "Upright_Piano__Player_dyn1_rr1_018.wav",
+  "pitch": 57,
+  "ratio": 1.000636
+ },
+ {
+  "track": "wood",
+  "frame": 162.2148,
+  "dur": 0.7126,
+  "gain": -35.564,
+  "peak": -26.01,
+  "source": "Cello_Section__spic_E1_v1_RR1.wav",
+  "pitch": 41,
+  "ratio": 1.055368
+ },
+ {
+  "track": "felt",
+  "frame": 169.973,
+  "dur": 1.32698,
+  "gain": -41.72,
+  "peak": -31.13,
+  "source": "Harp__KSHarp_D4_mf.wav",
+  "pitch": 62,
+  "ratio": 1.007425
+ },
+ {
+  "track": "felt",
+  "frame": 178.345,
+  "dur": 1.31515,
+  "gain": -39.885,
+  "peak": -30.51,
+  "source": "Harp__KSHarp_F4_mf.wav",
+  "pitch": 65,
+  "ratio": 1.000548
+ },
+ {
+  "track": "wood",
+  "frame": 186.2889,
+  "dur": 0.70921,
+  "gain": -35.912,
+  "peak": -26.82,
+  "source": "Cello_Section__spic_D2_v1_RR1.wav",
+  "pitch": 50,
+  "ratio": 1.002815
+ },
+ {
+  "track": "felt",
+  "frame": 195.0768,
+  "dur": 1.05529,
+  "gain": -40.505,
+  "peak": -34.8,
+  "source": "Upright_Piano__Player_dyn1_rr1_024.wav",
+  "pitch": 69,
+  "ratio": 0.999277
+ },
+ {
+  "track": "choir",
+  "frame": 202.9821,
+  "dur": 2.78487,
+  "gain": -34.478,
+  "peak": -26.12,
+  "source": "Solo_Contrabass__BKCtbss_SusNV_G0_v1_rr1.wav",
+  "pitch": 31,
+  "ratio": 1.001819
+ },
+ {
+  "track": "choir",
+  "frame": 203.3756,
+  "dur": 3.00677,
+  "gain": -32.826,
+  "peak": -23.65,
+  "source": "Cello_Section__susvib_G1_v1_1.wav",
+  "pitch": 43,
+  "ratio": 1.000442
+ },
+ {
+  "track": "choir",
+  "frame": 203.1087,
+  "dur": 2.98098,
+  "gain": -36.091,
+  "peak": -25.59,
+  "source": "Viola_Section__ViolaEns_susvib_B2_v1_1.wav",
+  "pitch": 58,
+  "ratio": 0.944114
+ },
+ {
+  "track": "choir",
+  "frame": 204.3912,
+  "dur": 3.14217,
+  "gain": -35.277,
+  "peak": -24.55,
+  "source": "Violin_Section__VlnEns_susVib_D3_v1.wav",
+  "pitch": 62,
+  "ratio": 0.999735
+ },
+ {
+  "track": "choir",
+  "frame": 204.0496,
+  "dur": 2.89033,
+  "gain": -38.644,
+  "peak": -27.4,
+  "source": "Violin_Section__VlnEns_susVib_A3_v2.wav",
+  "pitch": 69,
+  "ratio": 1.001798
+ },
+ {
+  "track": "choir",
+  "frame": 254.1884,
+  "dur": 3.10069,
+  "gain": -33.359,
+  "peak": -26.69,
+  "source": "Solo_Contrabass__BKCtbss_SusNV_A#0_v1_rr1.wav",
+  "pitch": 33,
+  "ratio": 0.944939
+ },
+ {
+  "track": "choir",
+  "frame": 254.7366,
+  "dur": 3.33552,
+  "gain": -32.062,
+  "peak": -22.15,
+  "source": "Cello_Section__susvib_B1_v1_1.wav",
+  "pitch": 45,
+  "ratio": 0.892664
+ },
+ {
+  "track": "choir",
+  "frame": 254.9227,
+  "dur": 3.33856,
+  "gain": -35.037,
+  "peak": -25.07,
+  "source": "Viola_Section__ViolaEns_susvib_G2_v1_1.wav",
+  "pitch": 55,
+  "ratio": 1.00219
+ },
+ {
+  "track": "choir",
+  "frame": 255.0987,
+  "dur": 3.64077,
+  "gain": -34.85,
+  "peak": -23.87,
+  "source": "Violin_Section__VlnEns_susVib_F#3_v1.wav",
+  "pitch": 64,
+  "ratio": 0.891248
+ },
+ {
+  "track": "choir",
+  "frame": 255.6322,
+  "dur": 3.12621,
+  "gain": -38.454,
+  "peak": -27.31,
+  "source": "Violin_Section__VlnEns_susVib_A3_v2.wav",
+  "pitch": 69,
+  "ratio": 0.999473
+ },
+ {
+  "track": "choir",
+  "frame": 166.9405,
+  "dur": 2.35406,
+  "gain": -32.6,
+  "peak": -21.52,
+  "source": "Cello_Section__susvib_F2_v1_1.wav",
+  "pitch": 53,
+  "ratio": 1.000537
+ },
+ {
+  "track": "choir",
+  "frame": 202.0148,
+  "dur": 2.06948,
+  "gain": -32.166,
+  "peak": -23.11,
+  "source": "Cello_Section__susvib_A2_v1_1.wav",
+  "pitch": 58,
+  "ratio": 1.060357
+ },
+ {
+  "track": "choir",
+  "frame": 233.1808,
+  "dur": 1.54185,
+  "gain": -32.0,
+  "peak": -22.38,
+  "source": "Cello_Section__susvib_A2_v1_1.wav",
+  "pitch": 57,
+  "ratio": 1.000844
+ },
+ {
+  "track": "choir",
+  "frame": 250.8643,
+  "dur": 1.82602,
+  "gain": -32.7,
+  "peak": -22.53,
+  "source": "Cello_Section__susvib_F2_v1_1.wav",
+  "pitch": 52,
+  "ratio": 0.944381
+ },
+ {
+  "track": "choir",
+  "frame": 276.0337,
+  "dur": 2.7419,
+  "gain": -32.49,
+  "peak": -21.37,
+  "source": "Cello_Section__susvib_D2_v1_1.wav",
+  "pitch": 50,
+  "ratio": 0.998009
+ },
+ {
+  "track": "wood",
+  "frame": 202.8831,
+  "dur": 0.7225,
+  "gain": -35.204,
+  "peak": -26.33,
+  "source": "Cello_Section__spic_C1_v1_RR1.wav",
+  "pitch": 31,
+  "ratio": 0.752634
+ },
+ {
+  "track": "felt",
+  "frame": 203.6232,
+  "dur": 1.04179,
+  "gain": -42.314,
+  "peak": -35.74,
+  "source": "Harp__KSHarp_A2_mf.wav",
+  "pitch": 43,
+  "ratio": 0.894399
+ },
+ {
+  "track": "felt",
+  "frame": 211.641,
+  "dur": 1.39042,
+  "gain": -42.463,
+  "peak": -32.51,
+  "source": "Harp__KSHarp_G3_mf.wav",
+  "pitch": 55,
+  "ratio": 1.00706
+ },
+ {
+  "track": "felt",
+  "frame": 219.5617,
+  "dur": 1.07129,
+  "gain": -38.777,
+  "peak": -30.93,
+  "source": "Upright_Piano__Player_dyn1_rr1_018.wav",
+  "pitch": 58,
+  "ratio": 1.059789
+ },
+ {
+  "track": "wood",
+  "frame": 228.4923,
+  "dur": 0.72379,
+  "gain": -33.221,
+  "peak": -24.92,
+  "source": "Cello_Section__spic_G1_v1_RR1.wav",
+  "pitch": 43,
+  "ratio": 1.006173
+ },
+ {
+  "track": "felt",
+  "frame": 245.3747,
+  "dur": 1.34671,
+  "gain": -40.011,
+  "peak": -28.16,
+  "source": "Harp__KSHarp_D4_mf.wav",
+  "pitch": 62,
+  "ratio": 1.007709
+ },
+ {
+  "track": "wood",
+  "frame": 253.3894,
+  "dur": 0.71981,
+  "gain": -35.528,
+  "peak": -26.44,
+  "source": "Cello_Section__spic_D2_v1_RR1.wav",
+  "pitch": 50,
+  "ratio": 1.005957
+ },
+ {
+  "track": "felt",
+  "frame": 261.6771,
+  "dur": 1.07129,
+  "gain": -40.811,
+  "peak": -34.11,
+  "source": "Upright_Piano__Player_dyn1_rr1_018.wav",
+  "pitch": 58,
+  "ratio": 1.058743
+ },
+ {
+  "track": "drums",
+  "frame": 186.3404,
+  "dur": 1.75,
+  "gain": -35.0,
+  "peak": -26.57,
+  "source": "BDrumNewhit_v2_rr1_Sum.wav__BDrumNewhit_v2_rr1_Sum.wav",
+  "pitch": null,
+  "ratio": 0.876606
+ },
+ {
+  "track": "wood",
+  "frame": 270.0544,
+  "dur": 0.68948,
+  "gain": -32.298,
+  "peak": -23.66,
+  "source": "Cello_Section__spic_C1_v1_RR1.wav",
+  "pitch": 33,
+  "ratio": 0.843569
+ },
+ {
+  "track": "felt",
+  "frame": 270.613,
+  "dur": 0.9916,
+  "gain": -39.408,
+  "peak": -32.73,
+  "source": "Harp__KSHarp_A2_mf.wav",
+  "pitch": 45,
+  "ratio": 1.003929
+ },
+ {
+  "track": "felt",
+  "frame": 278.4993,
+  "dur": 1.31546,
+  "gain": -39.971,
+  "peak": -28.57,
+  "source": "Harp__KSHarp_E3_mf.wav",
+  "pitch": 52,
+  "ratio": 1.003762
+ },
+ {
+  "track": "felt",
+  "frame": 286.0935,
+  "dur": 1.02333,
+  "gain": -37.69,
+  "peak": -29.95,
+  "source": "Upright_Piano__Player_dyn1_rr1_018.wav",
+  "pitch": 57,
+  "ratio": 1.00036
+ },
+ {
+  "track": "wood",
+  "frame": 294.3704,
+  "dur": 0.6889,
+  "gain": -31.704,
+  "peak": -22.6,
+  "source": "Cello_Section__spic_B1_v1_RR1.wav",
+  "pitch": 45,
+  "ratio": 0.897792
+ },
+ {
+  "track": "felt",
+  "frame": 302.1678,
+  "dur": 1.33146,
+  "gain": -38.738,
+  "peak": -29.38,
+  "source": "Harp__KSHarp_G3_mf.wav",
+  "pitch": 55,
+  "ratio": 1.002853
+ },
+ {
+  "track": "felt",
+  "frame": 310.4327,
+  "dur": 1.27638,
+  "gain": -36.629,
+  "peak": -27.27,
+  "source": "Harp__KSHarp_F4_mf.wav",
+  "pitch": 64,
+  "ratio": 0.942933
+ },
+ {
+  "track": "wood",
+  "frame": 317.7656,
+  "dur": 0.68844,
+  "gain": -33.098,
+  "peak": -24.06,
+  "source": "Cello_Section__spic_D2_v1_RR1.wav",
+  "pitch": 49,
+  "ratio": 0.94628
+ },
+ {
+  "track": "felt",
+  "frame": 326.1668,
+  "dur": 1.02333,
+  "gain": -37.099,
+  "peak": -31.4,
+  "source": "Upright_Piano__Player_dyn1_rr1_024.wav",
+  "pitch": 69,
+  "ratio": 0.998409
+ },
+ {
+  "track": "felt",
+  "frame": 318.3562,
+  "dur": 1.69775,
+  "gain": -36.78,
+  "peak": -28.45,
+  "source": "Upright_Piano__Player_dyn1_rr1_020.wav",
+  "pitch": 61,
+  "ratio": 0.999108
+ },
+ {
+  "track": "choir",
+  "frame": 321.4752,
+  "dur": 3.20652,
+  "gain": -32.222,
+  "peak": -27.54,
+  "source": "Solo_Contrabass__BKCtbss_SusNV_D1_v1_rr1.wav",
+  "pitch": 38,
+  "ratio": 0.998318
+ },
+ {
+  "track": "choir",
+  "frame": 321.3687,
+  "dur": 3.42627,
+  "gain": -30.773,
+  "peak": -20.73,
+  "source": "Cello_Section__susvib_D2_v1_1.wav",
+  "pitch": 50,
+  "ratio": 0.999758
+ },
+ {
+  "track": "choir",
+  "frame": 321.273,
+  "dur": 3.4205,
+  "gain": -33.621,
+  "peak": -22.71,
+  "source": "Viola_Section__ViolaEns_susvib_B2_v1_1.wav",
+  "pitch": 57,
+  "ratio": 0.893843
+ },
+ {
+  "track": "choir",
+  "frame": 321.8667,
+  "dur": 3.4399,
+  "gain": -32.394,
+  "peak": -18.55,
+  "source": "Violin_Section__VlnEns_susVib_F#3_v2.wav",
+  "pitch": 65,
+  "ratio": 0.94291
+ },
+ {
+  "track": "choir",
+  "frame": 321.9127,
+  "dur": 3.64631,
+  "gain": -36.805,
+  "peak": -24.78,
+  "source": "Violin_Section__VlnEns_susVib_E4_v1.wav",
+  "pitch": 76,
+  "ratio": 0.998384
+ },
+ {
+  "track": "choir",
+  "frame": 389.8932,
+  "dur": 2.74508,
+  "gain": -32.308,
+  "peak": -25.66,
+  "source": "Solo_Contrabass__BKCtbss_SusNV_A#0_v1_rr1.wav",
+  "pitch": 34,
+  "ratio": 1.001064
+ },
+ {
+  "track": "choir",
+  "frame": 390.5719,
+  "dur": 2.82154,
+  "gain": -30.387,
+  "peak": -19.72,
+  "source": "Cello_Section__susvib_E1_v1_1.wav",
+  "pitch": 41,
+  "ratio": 1.059208
+ },
+ {
+  "track": "choir",
+  "frame": 390.8487,
+  "dur": 2.91965,
+  "gain": -34.094,
+  "peak": -24.3,
+  "source": "Viola_Section__ViolaEns_susvib_B2_v1_1.wav",
+  "pitch": 57,
+  "ratio": 0.890423
+ },
+ {
+  "track": "choir",
+  "frame": 390.1986,
+  "dur": 3.13658,
+  "gain": -33.568,
+  "peak": -22.5,
+  "source": "Violin_Section__VlnEns_susVib_D3_v1.wav",
+  "pitch": 62,
+  "ratio": 1.000446
+ },
+ {
+  "track": "choir",
+  "frame": 391.8578,
+  "dur": 2.74,
+  "gain": -36.805,
+  "peak": -25.31,
+  "source": "Violin_Section__VlnEns_susVib_E4_v2.wav",
+  "pitch": 74,
+  "ratio": 0.89296
+ },
+ {
+  "track": "choir",
+  "frame": 448.2325,
+  "dur": 2.51719,
+  "gain": -31.75,
+  "peak": -23.89,
+  "source": "Solo_Contrabass__BKCtbss_SusNV_F#0_v1_rr1.wav",
+  "pitch": 29,
+  "ratio": 0.940086
+ },
+ {
+  "track": "choir",
+  "frame": 448.6064,
+  "dur": 2.69396,
+  "gain": -30.808,
+  "peak": -20.91,
+  "source": "Cello_Section__susvib_B1_v1_1.wav",
+  "pitch": 48,
+  "ratio": 1.063633
+ },
+ {
+  "track": "choir",
+  "frame": 448.6065,
+  "dur": 2.66048,
+  "gain": -33.833,
+  "peak": -24.2,
+  "source": "Viola_Section__ViolaEns_susvib_B2_v1_1.wav",
+  "pitch": 57,
+  "ratio": 0.892046
+ },
+ {
+  "track": "choir",
+  "frame": 448.6864,
+  "dur": 3.0195,
+  "gain": -32.89,
+  "peak": -23.4,
+  "source": "Violin_Section__VlnEns_susVib_F#3_v1.wav",
+  "pitch": 65,
+  "ratio": 0.943463
+ },
+ {
+  "track": "choir",
+  "frame": 449.1366,
+  "dur": 2.48402,
+  "gain": -36.373,
+  "peak": -26.42,
+  "source": "Violin_Section__VlnEns_susVib_C4_v2.wav",
+  "pitch": 72,
+  "ratio": 0.998175
+ },
+ {
+  "track": "wood",
+  "frame": 333.9831,
+  "dur": 0.68285,
+  "gain": -31.731,
+  "peak": -21.45,
+  "source": "Cello_Section__spic_E1_v1_RR1.wav",
+  "pitch": 38,
+  "ratio": 0.889836
+ },
+ {
+  "track": "felt",
+  "frame": 334.5792,
+  "dur": 0.99865,
+  "gain": -38.841,
+  "peak": -27.46,
+  "source": "Harp__KSHarp_E3_mf.wav",
+  "pitch": 50,
+  "ratio": 0.893775
+ },
+ {
+  "track": "felt",
+  "frame": 342.1938,
+  "dur": 1.27956,
+  "gain": -39.64,
+  "peak": -31.91,
+  "source": "Harp__KSHarp_B3_mf.wav",
+  "pitch": 57,
+  "ratio": 0.897801
+ },
+ {
+  "track": "felt",
+  "frame": 349.488,
+  "dur": 1.01133,
+  "gain": -37.36,
+  "peak": -31.37,
+  "source": "Upright_Piano__Player_dyn1_rr1_022.wav",
+  "pitch": 65,
+  "ratio": 0.998729
+ },
+ {
+  "track": "wood",
+  "frame": 357.9745,
+  "dur": 0.67829,
+  "gain": -31.027,
+  "peak": -21.93,
+  "source": "Cello_Section__spic_B1_v1_RR1.wav",
+  "pitch": 45,
+  "ratio": 0.896161
+ },
+ {
+  "track": "felt",
+  "frame": 365.4046,
+  "dur": 1.26383,
+  "gain": -38.136,
+  "peak": -26.08,
+  "source": "Harp__KSHarp_A4_mf.wav",
+  "pitch": 69,
+  "ratio": 1.003801
+ },
+ {
+  "track": "felt",
+  "frame": 373.8125,
+  "dur": 1.26777,
+  "gain": -37.511,
+  "peak": -27.62,
+  "source": "Harp__KSHarp_E5_mf.wav",
+  "pitch": 76,
+  "ratio": 1.005712
+ },
+ {
+  "track": "wood",
+  "frame": 381.1969,
+  "dur": 0.67735,
+  "gain": -33.678,
+  "peak": -24.58,
+  "source": "Cello_Section__spic_D2_v1_RR1.wav",
+  "pitch": 50,
+  "ratio": 1.001512
+ },
+ {
+  "track": "felt",
+  "frame": 389.9325,
+  "dur": 1.00733,
+  "gain": -36.915,
+  "peak": -25.32,
+  "source": "Upright_Piano__Player_dyn1_rr1_028.wav",
+  "pitch": 77,
+  "ratio": 0.997961
+ },
+ {
+  "track": "wood",
+  "frame": 396.8317,
+  "dur": 0.63581,
+  "gain": -32.198,
+  "peak": -23.61,
+  "source": "Cello_Section__spic_C1_v1_RR1.wav",
+  "pitch": 34,
+  "ratio": 0.894766
+ },
+ {
+  "track": "felt",
+  "frame": 397.565,
+  "dur": 0.91325,
+  "gain": -39.308,
+  "peak": -32.42,
+  "source": "Harp__KSHarp_A2_mf.wav",
+  "pitch": 46,
+  "ratio": 1.063626
+ },
+ {
+  "track": "felt",
+  "frame": 404.6611,
+  "dur": 1.21369,
+  "gain": -39.723,
+  "peak": -28.28,
+  "source": "Harp__KSHarp_E3_mf.wav",
+  "pitch": 53,
+  "ratio": 1.06634
+ },
+ {
+  "track": "felt",
+  "frame": 412.0888,
+  "dur": 0.94717,
+  "gain": -38.163,
+  "peak": -29.54,
+  "source": "Upright_Piano__Player_dyn1_rr1_020.wav",
+  "pitch": 62,
+  "ratio": 1.057714
+ },
+ {
+  "track": "wood",
+  "frame": 419.7229,
+  "dur": 0.63821,
+  "gain": -31.943,
+  "peak": -22.4,
+  "source": "Cello_Section__spic_E1_v1_RR1.wav",
+  "pitch": 41,
+  "ratio": 1.057192
+ },
+ {
+  "track": "felt",
+  "frame": 426.7099,
+  "dur": 1.18485,
+  "gain": -39.104,
+  "peak": -27.05,
+  "source": "Harp__KSHarp_A4_mf.wav",
+  "pitch": 69,
+  "ratio": 1.003853
+ },
+ {
+  "track": "felt",
+  "frame": 434.0049,
+  "dur": 1.17694,
+  "gain": -37.607,
+  "peak": -28.23,
+  "source": "Harp__KSHarp_F4_mf.wav",
+  "pitch": 65,
+  "ratio": 0.99974
+ },
+ {
+  "track": "wood",
+  "frame": 441.1811,
+  "dur": 0.63485,
+  "gain": -34.766,
+  "peak": -25.68,
+  "source": "Cello_Section__spic_D2_v1_RR1.wav",
+  "pitch": 50,
+  "ratio": 1.000558
+ },
+ {
+  "track": "felt",
+  "frame": 448.84,
+  "dur": 0.94717,
+  "gain": -37.825,
+  "peak": -31.24,
+  "source": "Upright_Piano__Player_dyn1_rr1_026.wav",
+  "pitch": 74,
+  "ratio": 1.057223
+ },
+ {
+  "track": "wood",
+  "frame": 456.0684,
+  "dur": 0.61756,
+  "gain": -31.826,
+  "peak": -22.87,
+  "source": "Cello_Section__spic_C1_v1_RR1.wav",
+  "pitch": 29,
+  "ratio": 0.669057
+ },
+ {
+  "track": "felt",
+  "frame": 456.5591,
+  "dur": 0.88073,
+  "gain": -38.936,
+  "peak": -29.02,
+  "source": "Harp__KSHarp_F2_mf.wav",
+  "pitch": 41,
+  "ratio": 1.004571
+ },
+ {
+  "track": "felt",
+  "frame": 463.5004,
+  "dur": 1.16115,
+  "gain": -40.701,
+  "peak": -32.97,
+  "source": "Harp__KSHarp_B3_mf.wav",
+  "pitch": 57,
+  "ratio": 0.896058
+ },
+ {
+  "track": "felt",
+  "frame": 470.4418,
+  "dur": 0.9154,
+  "gain": -37.883,
+  "peak": -31.89,
+  "source": "Upright_Piano__Player_dyn1_rr1_022.wav",
+  "pitch": 65,
+  "ratio": 0.998545
+ },
+ {
+  "track": "wood",
+  "frame": 477.7806,
+  "dur": 0.61694,
+  "gain": -32.078,
+  "peak": -22.55,
+  "source": "Cello_Section__spic_E1_v1_RR1.wav",
+  "pitch": 41,
+  "ratio": 1.060102
+ },
+ {
+  "track": "felt",
+  "frame": 484.2748,
+  "dur": 1.14531,
+  "gain": -40.13,
+  "peak": -28.07,
+  "source": "Harp__KSHarp_A4_mf.wav",
+  "pitch": 69,
+  "ratio": 1.006899
+ },
+ {
+  "track": "felt",
+  "frame": 492.4378,
+  "dur": 1.14927,
+  "gain": -38.492,
+  "peak": -26.05,
+  "source": "Harp__KSHarp_C5_mf.wav",
+  "pitch": 72,
+  "ratio": 1.006875
+ },
+ {
+  "track": "wood",
+  "frame": 498.4293,
+  "dur": 0.61313,
+  "gain": -34.704,
+  "peak": -24.84,
+  "source": "Cello_Section__spic_B1_v1_RR1.wav",
+  "pitch": 48,
+  "ratio": 1.066512
+ },
+ {
+  "track": "felt",
+  "frame": 506.1927,
+  "dur": 0.9114,
+  "gain": -39.139,
+  "peak": -27.67,
+  "source": "Upright_Piano__Player_dyn1_rr1_028.wav",
+  "pitch": 76,
+  "ratio": 0.942347
+ },
+ {
+  "track": "choir",
+  "frame": 312.6217,
+  "dur": 2.06969,
+  "gain": -33.546,
+  "peak": -24.36,
+  "source": "Violin_Section__VlnEns_susVib_A3_v2.wav",
+  "pitch": 69,
+  "ratio": 1.001586
+ },
+ {
+  "track": "choir",
+  "frame": 342.7646,
+  "dur": 1.82665,
+  "gain": -31.846,
+  "peak": -21.07,
+  "source": "Violin_Section__VlnEns_susVib_E4_v2.wav",
+  "pitch": 74,
+  "ratio": 0.892566
+ },
+ {
+  "track": "choir",
+  "frame": 367.4894,
+  "dur": 1.76752,
+  "gain": -32.236,
+  "peak": -21.22,
+  "source": "Violin_Section__VlnEns_susVib_E4_v2.wav",
+  "pitch": 76,
+  "ratio": 1.001871
+ },
+ {
+  "track": "choir",
+  "frame": 384.8431,
+  "dur": 1.92619,
+  "gain": -31.246,
+  "peak": -20.98,
+  "source": "Violin_Section__VlnEns_susVib_E4_v2.wav",
+  "pitch": 77,
+  "ratio": 1.061446
+ },
+ {
+  "track": "choir",
+  "frame": 416.8576,
+  "dur": 2.30919,
+  "gain": -32.846,
+  "peak": -22.45,
+  "source": "Violin_Section__VlnEns_susVib_E4_v2.wav",
+  "pitch": 76,
+  "ratio": 1.001871
+ },
+ {
+  "track": "choir",
+  "frame": 447.0191,
+  "dur": 2.44983,
+  "gain": -33.446,
+  "peak": -23.17,
+  "source": "Violin_Section__VlnEns_susVib_C4_v2.wav",
+  "pitch": 72,
+  "ratio": 0.999323
+ },
+ {
+  "track": "choir",
+  "frame": 481.794,
+  "dur": 2.19469,
+  "gain": -34.046,
+  "peak": -24.98,
+  "source": "Violin_Section__VlnEns_susVib_A3_v2.wav",
+  "pitch": 69,
+  "ratio": 1.001586
+ },
+ {
+  "track": "felt",
+  "frame": 334.0431,
+  "dur": 3.12877,
+  "gain": -31.411,
+  "peak": -25.53,
+  "source": "Upright_Piano__Player_dyn1_rr1_014.wav",
+  "pitch": 50,
+  "ratio": 1.059503
+ },
+ {
+  "track": "felt",
+  "frame": 349.995,
+  "dur": 2.33333,
+  "gain": -32.411,
+  "peak": -24.83,
+  "source": "Upright_Piano__Player_dyn1_rr1_018.wav",
+  "pitch": 57,
+  "ratio": 1.00005
+ },
+ {
+  "track": "felt",
+  "frame": 372.9547,
+  "dur": 3.12923,
+  "gain": -31.211,
+  "peak": -25.36,
+  "source": "Upright_Piano__Player_dyn1_rr1_022.wav",
+  "pitch": 64,
+  "ratio": 0.943551
+ },
+ {
+  "track": "felt",
+  "frame": 381.0224,
+  "dur": 2.67067,
+  "gain": -29.411,
+  "peak": -23.58,
+  "source": "Upright_Piano__Player_dyn1_rr1_022.wav",
+  "pitch": 65,
+  "ratio": 0.999657
+ },
+ {
+  "track": "felt",
+  "frame": 410.9296,
+  "dur": 2.12923,
+  "gain": -32.411,
+  "peak": -26.56,
+  "source": "Upright_Piano__Player_dyn1_rr1_022.wav",
+  "pitch": 64,
+  "ratio": 0.943551
+ },
+ {
+  "track": "felt",
+  "frame": 439.1498,
+  "dur": 2.3371,
+  "gain": -31.411,
+  "peak": -22.94,
+  "source": "Upright_Piano__Player_dyn1_rr1_020.wav",
+  "pitch": 62,
+  "ratio": 1.058518
+ },
+ {
+  "track": "felt",
+  "frame": 468.9236,
+  "dur": 1.75423,
+  "gain": -30.111,
+  "peak": -21.74,
+  "source": "Upright_Piano__Player_dyn1_rr1_020.wav",
+  "pitch": 60,
+  "ratio": 0.943033
+ },
+ {
+  "track": "felt",
+  "frame": 492.9817,
+  "dur": 1.58333,
+  "gain": -30.411,
+  "peak": -22.83,
+  "source": "Upright_Piano__Player_dyn1_rr1_018.wav",
+  "pitch": 57,
+  "ratio": 1.00005
+ },
+ {
+  "track": "felt",
+  "frame": 507.1516,
+  "dur": 1.37898,
+  "gain": -34.111,
+  "peak": -25.33,
+  "source": "Upright_Piano__Player_dyn1_rr1_016.wav",
+  "pitch": 53,
+  "ratio": 1.000713
+ },
+ {
+  "track": "drums",
+  "frame": 326.0985,
+  "dur": 1.63273,
+  "gain": -30.9,
+  "peak": -21.94,
+  "source": "BDrumNewhit_v2_rr1_Sum.wav__BDrumNewhit_v2_rr1_Sum.wav",
+  "pitch": null,
+  "ratio": 0.977632
+ },
+ {
+  "track": "drums",
+  "frame": 373.9641,
+  "dur": 1.58098,
+  "gain": -33.9,
+  "peak": -24.8,
+  "source": "BDrumNewhit_v2_rr1_Sum.wav__BDrumNewhit_v2_rr1_Sum.wav",
+  "pitch": null,
+  "ratio": 1.009637
+ },
+ {
+  "track": "drums",
+  "frame": 397.0336,
+  "dur": 1.63967,
+  "gain": -32.13,
+  "peak": -23.19,
+  "source": "BDrumNewhit_v2_rr1_Sum.wav__BDrumNewhit_v2_rr1_Sum.wav",
+  "pitch": null,
+  "ratio": 0.973503
+ },
+ {
+  "track": "drums",
+  "frame": 440.0562,
+  "dur": 1.49581,
+  "gain": -32.9,
+  "peak": -23.55,
+  "source": "BDrumNewhit_v2_rr1_Sum.wav__BDrumNewhit_v2_rr1_Sum.wav",
+  "pitch": null,
+  "ratio": 1.067118
+ },
+ {
+  "track": "drums",
+  "frame": 470.9359,
+  "dur": 1.705,
+  "gain": -32.3,
+  "peak": -23.55,
+  "source": "BDrumNewhit_v2_rr1_Sum.wav__BDrumNewhit_v2_rr1_Sum.wav",
+  "pitch": null,
+  "ratio": 0.936192
+ },
+ {
+  "track": "drums",
+  "frame": 509.006,
+  "dur": 1.57821,
+  "gain": -29.2,
+  "peak": -20.09,
+  "source": "BDrumNewhit_v2_rr1_Sum.wav__BDrumNewhit_v2_rr1_Sum.wav",
+  "pitch": null,
+  "ratio": 1.011413
+ },
+ {
+  "track": "drums",
+  "frame": 218.946,
+  "dur": 1.0,
+  "gain": -46.0,
+  "peak": -34.14,
+  "source": "Anvil_Hit1_v1_Sum.wav__Anvil_Hit1_v1_Sum.wav",
+  "pitch": null,
+  "ratio": 0.664343
+ },
+ {
+  "track": "drums",
+  "frame": 247.9024,
+  "dur": 1.0,
+  "gain": -44.0,
+  "peak": -32.27,
+  "source": "Anvil_Hit1_v1_Sum.wav__Anvil_Hit1_v1_Sum.wav",
+  "pitch": null,
+  "ratio": 0.657493
+ },
+ {
+  "track": "drums",
+  "frame": 325.97,
+  "dur": 1.0,
+  "gain": -42.0,
+  "peak": -30.3,
+  "source": "Anvil_Hit1_v1_Sum.wav__Anvil_Hit1_v1_Sum.wav",
+  "pitch": null,
+  "ratio": 0.656873
+ },
+ {
+  "track": "drums",
+  "frame": 396.9391,
+  "dur": 1.0,
+  "gain": -40.0,
+  "peak": -28.32,
+  "source": "Anvil_Hit1_v1_Sum.wav__Anvil_Hit1_v1_Sum.wav",
+  "pitch": null,
+  "ratio": 0.622436
+ },
+ {
+  "track": "drums",
+  "frame": 456.003,
+  "dur": 1.0,
+  "gain": -39.0,
+  "peak": -27.45,
+  "source": "Anvil_Hit1_v1_Sum.wav__Anvil_Hit1_v1_Sum.wav",
+  "pitch": null,
+  "ratio": 0.59319
+ },
+ {
+  "track": "drums",
+  "frame": 457.4746,
+  "dur": 5.20898,
+  "gain": -38.34,
+  "peak": -26.99,
+  "source": "susCymb1-cresc-Median_v1.wav__susCymb1-cresc-Median_v1.wav",
+  "pitch": null,
+  "ratio": 1.0
+ },
+ {
+  "track": "chime",
+  "frame": 477.0761,
+  "dur": 3.375,
+  "gain": -32.973,
+  "peak": -21.39,
+  "source": "TB_hit_C4_v4_rr1.wav__TB_hit_C4_v4_rr1.wav",
+  "pitch": 69,
+  "ratio": 0.839191
+ },
+ {
+  "track": "chime",
+  "frame": 505.0172,
+  "dur": 1.625,
+  "gain": -32.34,
+  "peak": -22.32,
+  "source": "TB_hit_C4_v4_rr1.wav__TB_hit_C4_v4_rr1.wav",
+  "pitch": 62,
+  "ratio": 0.560093
+ },
+ {
+  "track": "choir",
+  "frame": 491.6973,
+  "dur": 1.74158,
+  "gain": -35.297,
+  "peak": -25.63,
+  "source": "Solo_Contrabass__BKCtbss_SusNV_C1_v1_rr1.wav",
+  "pitch": 36,
+  "ratio": 0.998782
+ },
+ {
+  "track": "choir",
+  "frame": 491.8516,
+  "dur": 1.96215,
+  "gain": -33.633,
+  "peak": -24.14,
+  "source": "Cello_Section__susvib_G1_v1_1.wav",
+  "pitch": 43,
+  "ratio": 0.999357
+ },
+ {
+  "track": "choir",
+  "frame": 492.6035,
+  "dur": 1.99827,
+  "gain": -36.97,
+  "peak": -30.23,
+  "source": "Viola_Section__ViolaEns_susvib_G2_v1_1.wav",
+  "pitch": 55,
+  "ratio": 1.002865
+ },
+ {
+  "track": "choir",
+  "frame": 492.7737,
+  "dur": 2.25873,
+  "gain": -35.512,
+  "peak": -23.87,
+  "source": "Violin_Section__VlnEns_susVib_F#3_v1.wav",
+  "pitch": 64,
+  "ratio": 0.888477
+ },
+ {
+  "track": "drums",
+  "frame": 510.0955,
+  "dur": 2.33996,
+  "gain": -39.91,
+  "peak": -33.05,
+  "source": "gongHit_p.wav__gongHit_p.wav",
+  "pitch": null,
+  "ratio": 0.602904
+ },
+ {
+  "track": "felt",
+  "frame": 562.834,
+  "dur": 3.22123,
+  "gain": -35.84,
+  "peak": -29.78,
+  "source": "Upright_Piano__Player_dyn1_rr1_014.wav",
+  "pitch": 50,
+  "ratio": 1.059503
+ },
+ {
+  "track": "felt",
+  "frame": 576.1461,
+  "dur": 2.57456,
+  "gain": -31.61,
+  "peak": -24.13,
+  "source": "Upright_Piano__Player_dyn1_rr1_018.wav",
+  "pitch": 57,
+  "ratio": 1.00005
+ },
+ {
+  "track": "felt",
+  "frame": 592.0466,
+  "dur": 2.42462,
+  "gain": -34.232,
+  "peak": -28.29,
+  "source": "Harp__KSHarp_F4_mf.wav",
+  "pitch": 64,
+  "ratio": 0.944245
+ },
+ {
+  "track": "choir",
+  "frame": 568.5408,
+  "dur": 2.88729,
+  "gain": -34.364,
+  "peak": -29.17,
+  "source": "Solo_Contrabass__BKCtbss_SusNV_D1_v1_rr1.wav",
+  "pitch": 38,
+  "ratio": 1.001895
+ },
+ {
+  "track": "choir",
+  "frame": 568.7832,
+  "dur": 3.17821,
+  "gain": -33.132,
+  "peak": -22.32,
+  "source": "Cello_Section__susvib_B1_v1_1.wav",
+  "pitch": 45,
+  "ratio": 0.890449
+ },
+ {
+  "track": "choir",
+  "frame": 568.5087,
+  "dur": 3.07581,
+  "gain": -35.978,
+  "peak": -25.31,
+  "source": "Viola_Section__ViolaEns_susvib_B2_v1_1.wav",
+  "pitch": 57,
+  "ratio": 0.891627
+ },
+ {
+  "track": "choir",
+  "frame": 568.7266,
+  "dur": 3.46069,
+  "gain": -35.153,
+  "peak": -23.9,
+  "source": "Violin_Section__VlnEns_susVib_F#3_v1.wav",
+  "pitch": 64,
+  "ratio": 0.892379
+ },
+ {
+  "track": "choir",
+  "frame": 630.661,
+  "dur": 2.92385,
+  "gain": -33.366,
+  "peak": -22.18,
+  "source": "Solo_Contrabass__BKCtbss_SusNV_C1_v1_rr1.wav",
+  "pitch": 36,
+  "ratio": 1.000804
+ },
+ {
+  "track": "choir",
+  "frame": 631.5069,
+  "dur": 3.07256,
+  "gain": -32.477,
+  "peak": -23.17,
+  "source": "Cello_Section__susvib_G1_v1_1.wav",
+  "pitch": 43,
+  "ratio": 1.001377
+ },
+ {
+  "track": "choir",
+  "frame": 631.6596,
+  "dur": 3.31315,
+  "gain": -34.989,
+  "peak": -23.22,
+  "source": "Viola_Section__ViolaEns_susvib_E2_v1_1.wav",
+  "pitch": 52,
+  "ratio": 1.000342
+ },
+ {
+  "track": "choir",
+  "frame": 632.0286,
+  "dur": 3.19679,
+  "gain": -34.161,
+  "peak": -20.39,
+  "source": "Violin_Section__VlnEns_susVib_B2_v1.wav",
+  "pitch": 60,
+  "ratio": 1.059489
+ },
+ {
+  "track": "choir",
+  "frame": 632.4991,
+  "dur": 3.02933,
+  "gain": -38.417,
+  "peak": -25.86,
+  "source": "Violin_Section__VlnEns_susVib_F#3_v2.wav",
+  "pitch": 67,
+  "ratio": 1.056097
+ },
+ {
+  "track": "wood",
+  "frame": 576.021,
+  "dur": 0.69352,
+  "gain": -35.552,
+  "peak": -25.27,
+  "source": "Cello_Section__spic_E1_v1_RR1.wav",
+  "pitch": 38,
+  "ratio": 0.886842
+ },
+ {
+  "track": "felt",
+  "frame": 576.6195,
+  "dur": 1.01392,
+  "gain": -42.662,
+  "peak": -31.28,
+  "source": "Harp__KSHarp_E3_mf.wav",
+  "pitch": 50,
+  "ratio": 0.893775
+ },
+ {
+  "track": "felt",
+  "frame": 584.4886,
+  "dur": 1.29929,
+  "gain": -42.83,
+  "peak": -35.1,
+  "source": "Harp__KSHarp_B3_mf.wav",
+  "pitch": 57,
+  "ratio": 0.897812
+ },
+ {
+  "track": "felt",
+  "frame": 591.8824,
+  "dur": 1.0271,
+  "gain": -39.717,
+  "peak": -31.09,
+  "source": "Upright_Piano__Player_dyn1_rr1_020.wav",
+  "pitch": 62,
+  "ratio": 1.059526
+ },
+ {
+  "track": "wood",
+  "frame": 600.4158,
+  "dur": 0.68892,
+  "gain": -34.124,
+  "peak": -25.03,
+  "source": "Cello_Section__spic_B1_v1_RR1.wav",
+  "pitch": 45,
+  "ratio": 0.896549
+ },
+ {
+  "track": "felt",
+  "frame": 608.0157,
+  "dur": 1.27565,
+  "gain": -40.376,
+  "peak": -32.26,
+  "source": "Harp__KSHarp_F4_mf.wav",
+  "pitch": 65,
+  "ratio": 1.000236
+ },
+ {
+  "track": "felt",
+  "frame": 616.4199,
+  "dur": 1.27633,
+  "gain": -38.565,
+  "peak": -29.2,
+  "source": "Harp__KSHarp_F4_mf.wav",
+  "pitch": 64,
+  "ratio": 0.946378
+ },
+ {
+  "track": "wood",
+  "frame": 624.2087,
+  "dur": 0.69196,
+  "gain": -34.598,
+  "peak": -24.21,
+  "source": "Cello_Section__spic_F2_v1_RR1.wav",
+  "pitch": 53,
+  "ratio": 1.002565
+ },
+ {
+  "track": "felt",
+  "frame": 632.6662,
+  "dur": 1.02331,
+  "gain": -38.832,
+  "peak": -33.13,
+  "source": "Upright_Piano__Player_dyn1_rr1_024.wav",
+  "pitch": 69,
+  "ratio": 0.999108
+ },
+ {
+  "track": "wood",
+  "frame": 640.2241,
+  "dur": 0.68794,
+  "gain": -33.547,
+  "peak": -24.74,
+  "source": "Cello_Section__spic_C1_v1_RR1.wav",
+  "pitch": 36,
+  "ratio": 1.006052
+ },
+ {
+  "track": "felt",
+  "frame": 640.7023,
+  "dur": 0.95573,
+  "gain": -40.657,
+  "peak": -32.76,
+  "source": "Harp__KSHarp_C3_mf.wav",
+  "pitch": 48,
+  "ratio": 1.001462
+ },
+ {
+  "track": "felt",
+  "frame": 648.0948,
+  "dur": 1.33144,
+  "gain": -40.841,
+  "peak": -30.88,
+  "source": "Harp__KSHarp_G3_mf.wav",
+  "pitch": 55,
+  "ratio": 1.003271
+ },
+ {
+  "track": "felt",
+  "frame": 655.7633,
+  "dur": 1.02756,
+  "gain": -38.453,
+  "peak": -32.45,
+  "source": "Upright_Piano__Player_dyn1_rr1_022.wav",
+  "pitch": 64,
+  "ratio": 0.943744
+ },
+ {
+  "track": "wood",
+  "frame": 663.7655,
+  "dur": 0.69198,
+  "gain": -33.742,
+  "peak": -25.45,
+  "source": "Cello_Section__spic_G1_v1_RR1.wav",
+  "pitch": 43,
+  "ratio": 1.001711
+ },
+ {
+  "track": "felt",
+  "frame": 671.714,
+  "dur": 1.28604,
+  "gain": -39.253,
+  "peak": -27.56,
+  "source": "Harp__KSHarp_A4_mf.wav",
+  "pitch": 67,
+  "ratio": 0.893087
+ },
+ {
+  "track": "felt",
+  "frame": 680.3738,
+  "dur": 1.28754,
+  "gain": -36.757,
+  "peak": -24.32,
+  "source": "Harp__KSHarp_C5_mf.wav",
+  "pitch": 72,
+  "ratio": 1.004713
+ },
+ {
+  "track": "wood",
+  "frame": 687.7232,
+  "dur": 0.69269,
+  "gain": -33.571,
+  "peak": -23.37,
+  "source": "Cello_Section__spic_F2_v1_RR1.wav",
+  "pitch": 52,
+  "ratio": 0.9454
+ },
+ {
+  "track": "felt",
+  "frame": 696.2895,
+  "dur": 1.02331,
+  "gain": -38.671,
+  "peak": -27.2,
+  "source": "Upright_Piano__Player_dyn1_rr1_028.wav",
+  "pitch": 76,
+  "ratio": 0.943222
+ },
+ {
+  "track": "drums",
+  "frame": 607.0019,
+  "dur": 1.75,
+  "gain": -32.81,
+  "peak": -24.23,
+  "source": "BDrumNewhit_v2_rr1_Sum.wav__BDrumNewhit_v2_rr1_Sum.wav",
+  "pitch": null,
+  "ratio": 0.903127
+ },
+ {
+  "track": "drums",
+  "frame": 640.0309,
+  "dur": 1.75,
+  "gain": -32.348,
+  "peak": -23.77,
+  "source": "BDrumNewhit_v2_rr1_Sum.wav__BDrumNewhit_v2_rr1_Sum.wav",
+  "pitch": null,
+  "ratio": 0.903127
+ },
+ {
+  "track": "drums",
+  "frame": 670.2255,
+  "dur": 1.75,
+  "gain": -31.928,
+  "peak": -23.35,
+  "source": "BDrumNewhit_v2_rr1_Sum.wav__BDrumNewhit_v2_rr1_Sum.wav",
+  "pitch": null,
+  "ratio": 0.903127
+ },
+ {
+  "track": "drums",
+  "frame": 704.0359,
+  "dur": 1.75,
+  "gain": -31.452,
+  "peak": -22.88,
+  "source": "BDrumNewhit_v2_rr1_Sum.wav__BDrumNewhit_v2_rr1_Sum.wav",
+  "pitch": null,
+  "ratio": 0.903127
+ },
+ {
+  "track": "drums",
+  "frame": 738.0271,
+  "dur": 1.75,
+  "gain": -30.976,
+  "peak": -22.4,
+  "source": "BDrumNewhit_v2_rr1_Sum.wav__BDrumNewhit_v2_rr1_Sum.wav",
+  "pitch": null,
+  "ratio": 0.903127
+ },
+ {
+  "track": "drums",
+  "frame": 767.9703,
+  "dur": 1.75,
+  "gain": -30.556,
+  "peak": -21.98,
+  "source": "BDrumNewhit_v2_rr1_Sum.wav__BDrumNewhit_v2_rr1_Sum.wav",
+  "pitch": null,
+  "ratio": 0.903127
+ },
+ {
+  "track": "choir",
+  "frame": 696.314,
+  "dur": 2.16165,
+  "gain": -32.742,
+  "peak": -26.27,
+  "source": "Solo_Contrabass__BKCtbss_SusNV_A#0_v1_rr1.wav",
+  "pitch": 34,
+  "ratio": 0.999107
+ },
+ {
+  "track": "choir",
+  "frame": 696.7538,
+  "dur": 2.21158,
+  "gain": -31.368,
+  "peak": -19.73,
+  "source": "Cello_Section__susvib_E1_v1_1.wav",
+  "pitch": 41,
+  "ratio": 1.059584
+ },
+ {
+  "track": "choir",
+  "frame": 696.5189,
+  "dur": 2.2896,
+  "gain": -33.987,
+  "peak": -23.58,
+  "source": "Viola_Section__ViolaEns_susvib_D2_v1_1.wav",
+  "pitch": 50,
+  "ratio": 1.0048
+ },
+ {
+  "track": "choir",
+  "frame": 696.6102,
+  "dur": 2.33394,
+  "gain": -33.117,
+  "peak": -19.04,
+  "source": "Violin_Section__VlnEns_susVib_F#3_v2.wav",
+  "pitch": 65,
+  "ratio": 0.944081
+ },
+ {
+  "track": "choir",
+  "frame": 697.1418,
+  "dur": 2.40869,
+  "gain": -37.225,
+  "peak": -26.4,
+  "source": "Violin_Section__VlnEns_susVib_C4_v1.wav",
+  "pitch": 74,
+  "ratio": 1.121264
+ },
+ {
+  "track": "choir",
+  "frame": 736.0812,
+  "dur": 1.92833,
+  "gain": -31.502,
+  "peak": -22.25,
+  "source": "Solo_Contrabass__BKCtbss_SusNV_C1_v1_rr1.wav",
+  "pitch": 36,
+  "ratio": 0.99889
+ },
+ {
+  "track": "choir",
+  "frame": 737.0478,
+  "dur": 2.12198,
+  "gain": -30.54,
+  "peak": -20.38,
+  "source": "Cello_Section__susvib_G1_v1_1.wav",
+  "pitch": 43,
+  "ratio": 1.00127
+ },
+ {
+  "track": "choir",
+  "frame": 736.8846,
+  "dur": 2.34079,
+  "gain": -32.175,
+  "peak": -22.4,
+  "source": "Viola_Section__ViolaEns_susvib_E2_v1_1.wav",
+  "pitch": 52,
+  "ratio": 0.999203
+ },
+ {
+  "track": "choir",
+  "frame": 736.9442,
+  "dur": 2.36892,
+  "gain": -32.412,
+  "peak": -21.44,
+  "source": "Violin_Section__VlnEns_susVib_F#3_v1.wav",
+  "pitch": 67,
+  "ratio": 1.059333
+ },
+ {
+  "track": "choir",
+  "frame": 736.5206,
+  "dur": 2.01748,
+  "gain": -36.646,
+  "peak": -24.13,
+  "source": "Violin_Section__VlnEns_susVib_E4_v2.wav",
+  "pitch": 76,
+  "ratio": 1.000433
+ },
+ {
+  "track": "choir",
+  "frame": 770.7551,
+  "dur": 2.00237,
+  "gain": -31.026,
+  "peak": -26.57,
+  "source": "Solo_Contrabass__BKCtbss_SusNV_D1_v1_rr1.wav",
+  "pitch": 38,
+  "ratio": 1.0012
+ },
+ {
+  "track": "choir",
+  "frame": 772.0158,
+  "dur": 2.28383,
+  "gain": -29.256,
+  "peak": -18.4,
+  "source": "Cello_Section__susvib_B1_v1_1.wav",
+  "pitch": 45,
+  "ratio": 0.891119
+ },
+ {
+  "track": "choir",
+  "frame": 771.3158,
+  "dur": 2.44033,
+  "gain": -32.659,
+  "peak": -24.83,
+  "source": "Viola_Section__ViolaEns_susvib_E2_v1_1.wav",
+  "pitch": 53,
+  "ratio": 1.059655
+ },
+ {
+  "track": "choir",
+  "frame": 771.7282,
+  "dur": 2.16913,
+  "gain": -31.395,
+  "peak": -21.11,
+  "source": "Violin_Section__VlnEns_susVib_A3_v2.wav",
+  "pitch": 69,
+  "ratio": 1.001287
+ },
+ {
+  "track": "choir",
+  "frame": 772.483,
+  "dur": 2.378,
+  "gain": -35.466,
+  "peak": -26.6,
+  "source": "Violin_Section__VlnEns_susVib_E4_v1.wav",
+  "pitch": 77,
+  "ratio": 1.05846
+ },
+ {
+  "track": "wood",
+  "frame": 703.833,
+  "dur": 0.60392,
+  "gain": -31.168,
+  "peak": -22.59,
+  "source": "Cello_Section__spic_C1_v1_RR1.wav",
+  "pitch": 34,
+  "ratio": 0.896309
+ },
+ {
+  "track": "felt",
+  "frame": 704.4237,
+  "dur": 0.86746,
+  "gain": -38.278,
+  "peak": -31.39,
+  "source": "Harp__KSHarp_A2_mf.wav",
+  "pitch": 46,
+  "ratio": 1.063626
+ },
+ {
+  "track": "felt",
+  "frame": 711.6242,
+  "dur": 1.14131,
+  "gain": -39.994,
+  "peak": -32.26,
+  "source": "Harp__KSHarp_B3_mf.wav",
+  "pitch": 57,
+  "ratio": 0.898414
+ },
+ {
+  "track": "felt",
+  "frame": 717.9984,
+  "dur": 0.89919,
+  "gain": -36.907,
+  "peak": -28.28,
+  "source": "Upright_Piano__Player_dyn1_rr1_020.wav",
+  "pitch": 62,
+  "ratio": 1.059166
+ },
+ {
+  "track": "wood",
+  "frame": 725.2953,
+  "dur": 0.60631,
+  "gain": -30.837,
+  "peak": -21.31,
+  "source": "Cello_Section__spic_E1_v1_RR1.wav",
+  "pitch": 41,
+  "ratio": 1.059499
+ },
+ {
+  "track": "felt",
+  "frame": 732.3112,
+  "dur": 1.11771,
+  "gain": -39.103,
+  "peak": -30.99,
+  "source": "Harp__KSHarp_F4_mf.wav",
+  "pitch": 65,
+  "ratio": 0.999002
+ },
+ {
+  "track": "felt",
+  "frame": 739.1537,
+  "dur": 1.12554,
+  "gain": -36.093,
+  "peak": -22.77,
+  "source": "Harp__KSHarp_A4_mf.wav",
+  "pitch": 69,
+  "ratio": 1.007431
+ },
+ {
+  "track": "wood",
+  "frame": 746.1846,
+  "dur": 0.60298,
+  "gain": -32.801,
+  "peak": -23.69,
+  "source": "Cello_Section__spic_D2_v1_RR1.wav",
+  "pitch": 50,
+  "ratio": 1.001663
+ },
+ {
+  "track": "felt",
+  "frame": 753.499,
+  "dur": 0.89919,
+  "gain": -36.683,
+  "peak": -30.1,
+  "source": "Upright_Piano__Player_dyn1_rr1_026.wav",
+  "pitch": 74,
+  "ratio": 1.057011
+ },
+ {
+  "track": "wood",
+  "frame": 760.0507,
+  "dur": 0.54981,
+  "gain": -31.487,
+  "peak": -22.69,
+  "source": "Cello_Section__spic_C1_v1_RR1.wav",
+  "pitch": 36,
+  "ratio": 1.006785
+ },
+ {
+  "track": "felt",
+  "frame": 760.4957,
+  "dur": 0.75729,
+  "gain": -38.597,
+  "peak": -30.7,
+  "source": "Harp__KSHarp_C3_mf.wav",
+  "pitch": 48,
+  "ratio": 1.001462
+ },
+ {
+  "track": "felt",
+  "frame": 766.7063,
+  "dur": 1.07446,
+  "gain": -38.902,
+  "peak": -28.95,
+  "source": "Harp__KSHarp_G3_mf.wav",
+  "pitch": 55,
+  "ratio": 1.007534
+ },
+ {
+  "track": "felt",
+  "frame": 772.5729,
+  "dur": 0.81969,
+  "gain": -36.759,
+  "peak": -28.23,
+  "source": "Upright_Piano__Player_dyn1_rr1_020.wav",
+  "pitch": 60,
+  "ratio": 0.943968
+ },
+ {
+  "track": "wood",
+  "frame": 779.1053,
+  "dur": 0.55383,
+  "gain": -30.997,
+  "peak": -22.71,
+  "source": "Cello_Section__spic_G1_v1_RR1.wav",
+  "pitch": 43,
+  "ratio": 1.002272
+ },
+ {
+  "track": "felt",
+  "frame": 785.5994,
+  "dur": 1.01971,
+  "gain": -36.834,
+  "peak": -28.74,
+  "source": "Harp__KSHarp_F4_mf.wav",
+  "pitch": 64,
+  "ratio": 0.942987
+ },
+ {
+  "track": "felt",
+  "frame": 791.9485,
+  "dur": 1.02929,
+  "gain": -36.881,
+  "peak": -23.92,
+  "source": "Harp__KSHarp_A4_mf.wav",
+  "pitch": 67,
+  "ratio": 0.895909
+ },
+ {
+  "track": "wood",
+  "frame": 798.2369,
+  "dur": 0.55383,
+  "gain": -32.068,
+  "peak": -21.69,
+  "source": "Cello_Section__spic_F2_v1_RR1.wav",
+  "pitch": 53,
+  "ratio": 1.001751
+ },
+ {
+  "track": "felt",
+  "frame": 804.7861,
+  "dur": 0.81969,
+  "gain": -36.25,
+  "peak": -29.73,
+  "source": "Upright_Piano__Player_dyn1_rr1_026.wav",
+  "pitch": 72,
+  "ratio": 0.94365
+ },
+ {
+  "track": "felt",
+  "frame": 810.8368,
+  "dur": 1.02287,
+  "gain": -34.345,
+  "peak": -26.56,
+  "source": "Harp__KSHarp_B3_mf.wav",
+  "pitch": 57,
+  "ratio": 0.897864
+ },
+ {
+  "track": "felt",
+  "frame": 817.6233,
+  "dur": 1.01108,
+  "gain": -41.084,
+  "peak": -29.89,
+  "source": "Harp__KSHarp_D4_mf.wav",
+  "pitch": 62,
+  "ratio": 1.006482
+ },
+ {
+  "track": "felt",
+  "frame": 823.9753,
+  "dur": 0.80348,
+  "gain": -41.037,
+  "peak": -35.05,
+  "source": "Upright_Piano__Player_dyn1_rr1_022.wav",
+  "pitch": 65,
+  "ratio": 0.999587
+ },
+ {
+  "track": "felt",
+  "frame": 830.0677,
+  "dur": 0.79948,
+  "gain": -38.565,
+  "peak": -33.52,
+  "source": "Upright_Piano__Player_dyn1_rr1_024.wav",
+  "pitch": 69,
+  "ratio": 0.998898
+ },
+ {
+  "track": "choir",
+  "frame": 607.245,
+  "dur": 1.76302,
+  "gain": -32.412,
+  "peak": -22.56,
+  "source": "Violin_Section__VlnEns_susVib_D3_v2.wav",
+  "pitch": 62,
+  "ratio": 0.999468
+ },
+ {
+  "track": "choir",
+  "frame": 629.9186,
+  "dur": 2.23635,
+  "gain": -32.012,
+  "peak": -22.32,
+  "source": "Violin_Section__VlnEns_susVib_A3_v2.wav",
+  "pitch": 69,
+  "ratio": 1.001586
+ },
+ {
+  "track": "choir",
+  "frame": 659.6292,
+  "dur": 2.32483,
+  "gain": -32.412,
+  "peak": -22.53,
+  "source": "Violin_Section__VlnEns_susVib_C4_v2.wav",
+  "pitch": 72,
+  "ratio": 0.999323
+ },
+ {
+  "track": "choir",
+  "frame": 699.3787,
+  "dur": 2.53498,
+  "gain": -31.412,
+  "peak": -21.55,
+  "source": "Violin_Section__VlnEns_susVib_E4_v2.wav",
+  "pitch": 74,
+  "ratio": 0.892566
+ },
+ {
+  "track": "choir",
+  "frame": 736.9086,
+  "dur": 1.97585,
+  "gain": -31.712,
+  "peak": -21.42,
+  "source": "Violin_Section__VlnEns_susVib_E4_v2.wav",
+  "pitch": 76,
+  "ratio": 1.001871
+ },
+ {
+  "track": "choir",
+  "frame": 769.0813,
+  "dur": 2.38452,
+  "gain": -32.312,
+  "peak": -22.47,
+  "source": "Violin_Section__VlnEns_susVib_E4_v2.wav",
+  "pitch": 77,
+  "ratio": 1.061446
+ },
+ {
+  "track": "choir",
+  "frame": 804.0044,
+  "dur": 1.35085,
+  "gain": -34.412,
+  "peak": -24.18,
+  "source": "Violin_Section__VlnEns_susVib_E4_v2.wav",
+  "pitch": 76,
+  "ratio": 1.001871
+ },
+ {
+  "track": "chime",
+  "frame": 793.0347,
+  "dur": 2.25,
+  "gain": -34.0,
+  "peak": -23.64,
+  "source": "TB_hit_C4_v4_rr1.wav__TB_hit_C4_v4_rr1.wav",
+  "pitch": 69,
+  "ratio": 0.839191
+ },
+ {
+  "track": "drums",
+  "frame": 806.9713,
+  "dur": 5.31485,
+  "gain": -36.41,
+  "peak": -25.0,
+  "source": "susCymb1-cresc-Median_v1.wav__susCymb1-cresc-Median_v1.wav",
+  "pitch": null,
+  "ratio": 0.971307
+ },
+ {
+  "track": "orgue",
+  "frame": 843.3544,
+  "dur": 3.08446,
+  "gain": -31.938,
+  "peak": -21.62,
+  "source": "Organ__Rode_Pedal_01.wav",
+  "pitch": 29,
+  "ratio": 0.667962
+ },
+ {
+  "track": "orgue",
+  "frame": 843.3046,
+  "dur": 2.96581,
+  "gain": -32.348,
+  "peak": -28.25,
+  "source": "Organ__NT5_Man3Quiet_134_rr1.wav",
+  "pitch": 48,
+  "ratio": 1.000693
+ },
+ {
+  "track": "orgue",
+  "frame": 844.0325,
+  "dur": 2.89223,
+  "gain": -33.078,
+  "peak": -25.06,
+  "source": "Organ__NT5_Man3Quiet_143_rr1.wav",
+  "pitch": 57,
+  "ratio": 0.998047
+ },
+ {
+  "track": "orgue",
+  "frame": 844.9433,
+  "dur": 2.93125,
+  "gain": -33.158,
+  "peak": -23.22,
+  "source": "Organ__Rode_Man3Open_25.wav",
+  "pitch": 60,
+  "ratio": 1.001489
+ },
+ {
+  "track": "orgue",
+  "frame": 844.8463,
+  "dur": 2.87312,
+  "gain": -34.538,
+  "peak": -25.68,
+  "source": "Organ__Rode_Man3Open_31.wav",
+  "pitch": 67,
+  "ratio": 1.05915
+ },
+ {
+  "track": "orgue",
+  "frame": 845.5499,
+  "dur": 2.81965,
+  "gain": -36.058,
+  "peak": -29.27,
+  "source": "Organ__NT5_Man3Quiet_158_rr1.wav",
+  "pitch": 72,
+  "ratio": 1.00199
+ },
+ {
+  "track": "orgue",
+  "frame": 896.098,
+  "dur": 2.79877,
+  "gain": -34.052,
+  "peak": -28.53,
+  "source": "Organ__NT5_PedalQuiet_064_rr1.wav",
+  "pitch": 36,
+  "ratio": 0.998905
+ },
+ {
+  "track": "orgue",
+  "frame": 896.7273,
+  "dur": 2.68033,
+  "gain": -34.462,
+  "peak": -29.5,
+  "source": "Organ__NT5_Man3Quiet_128_rr1.wav",
+  "pitch": 43,
+  "ratio": 1.061212
+ },
+ {
+  "track": "orgue",
+  "frame": 897.0595,
+  "dur": 2.5876,
+  "gain": -35.192,
+  "peak": -30.44,
+  "source": "Organ__NT5_Man3Quiet_137_rr1.wav",
+  "pitch": 52,
+  "ratio": 1.058206
+ },
+ {
+  "track": "orgue",
+  "frame": 897.5161,
+  "dur": 2.49585,
+  "gain": -35.272,
+  "peak": -29.72,
+  "source": "Organ__NT5_Man3Quiet_146_rr1.wav",
+  "pitch": 60,
+  "ratio": 0.998669
+ },
+ {
+  "track": "orgue",
+  "frame": 897.636,
+  "dur": 2.51619,
+  "gain": -36.652,
+  "peak": -33.15,
+  "source": "Organ__NT5_Man3Quiet_152_rr1.wav",
+  "pitch": 67,
+  "ratio": 1.059355
+ },
+ {
+  "track": "orgue",
+  "frame": 897.8235,
+  "dur": 2.53313,
+  "gain": -38.172,
+  "peak": -34.59,
+  "source": "Organ__NT5_Man3Quiet_161_rr1.wav",
+  "pitch": 74,
+  "ratio": 0.945498
+ },
+ {
+  "track": "orgue",
+  "frame": 957.9996,
+  "dur": 2.74506,
+  "gain": -35.117,
+  "peak": -30.34,
+  "source": "Organ__NT5_PedalQuiet_064_rr1.wav",
+  "pitch": 34,
+  "ratio": 0.889923
+ },
+ {
+  "track": "orgue",
+  "frame": 958.1073,
+  "dur": 2.59781,
+  "gain": -35.527,
+  "peak": -31.46,
+  "source": "Organ__NT5_Man3Quiet_140_rr1.wav",
+  "pitch": 53,
+  "ratio": 0.941226
+ },
+ {
+  "track": "orgue",
+  "frame": 958.1918,
+  "dur": 2.5496,
+  "gain": -36.257,
+  "peak": -28.11,
+  "source": "Organ__NT5_Man3Quiet_143_rr1.wav",
+  "pitch": 57,
+  "ratio": 0.998047
+ },
+ {
+  "track": "orgue",
+  "frame": 959.182,
+  "dur": 2.58335,
+  "gain": -36.337,
+  "peak": -31.76,
+  "source": "Organ__NT5_Man3Quiet_149_rr1.wav",
+  "pitch": 62,
+  "ratio": 0.943742
+ },
+ {
+  "track": "orgue",
+  "frame": 959.5165,
+  "dur": 2.46971,
+  "gain": -37.717,
+  "peak": -35.7,
+  "source": "Organ__NT5_Man3Quiet_155_rr1.wav",
+  "pitch": 69,
+  "ratio": 1.001683
+ },
+ {
+  "track": "felt",
+  "frame": 850.1409,
+  "dur": 2.98088,
+  "gain": -34.4,
+  "peak": -27.0,
+  "source": "Harp__KSHarp_E5_mf.wav",
+  "pitch": 77,
+  "ratio": 1.064055
+ },
+ {
+  "track": "felt",
+  "frame": 882.1892,
+  "dur": 2.48223,
+  "gain": -34.4,
+  "peak": -26.97,
+  "source": "Harp__KSHarp_E5_mf.wav",
+  "pitch": 76,
+  "ratio": 1.004334
+ },
+ {
+  "track": "felt",
+  "frame": 900.8351,
+  "dur": 2.48515,
+  "gain": -33.4,
+  "peak": -26.06,
+  "source": "Harp__KSHarp_E5_mf.wav",
+  "pitch": 74,
+  "ratio": 0.89476
+ },
+ {
+  "track": "felt",
+  "frame": 928.9219,
+  "dur": 2.23219,
+  "gain": -34.5,
+  "peak": -24.51,
+  "source": "Harp__KSHarp_C5_mf.wav",
+  "pitch": 72,
+  "ratio": 1.005662
+ },
+ {
+  "track": "felt",
+  "frame": 948.932,
+  "dur": 2.64487,
+  "gain": -33.4,
+  "peak": -22.53,
+  "source": "Harp__KSHarp_A4_mf.wav",
+  "pitch": 69,
+  "ratio": 1.005559
+ },
+ {
+  "track": "felt",
+  "frame": 973.0684,
+  "dur": 2.65181,
+  "gain": -33.5,
+  "peak": -26.16,
+  "source": "Harp__KSHarp_E5_mf.wav",
+  "pitch": 74,
+  "ratio": 0.89476
+ },
+ {
+  "track": "felt",
+  "frame": 988.9674,
+  "dur": 2.44056,
+  "gain": -35.6,
+  "peak": -28.17,
+  "source": "Harp__KSHarp_E5_mf.wav",
+  "pitch": 76,
+  "ratio": 1.004334
+ },
+ {
+  "track": "choir",
+  "frame": 858.7265,
+  "dur": 3.25871,
+  "gain": -37.058,
+  "peak": -27.08,
+  "source": "Solo_Contrabass__BKCtbss_SusNV_F#0_v1_rr1.wav",
+  "pitch": 29,
+  "ratio": 0.941662
+ },
+ {
+  "track": "choir",
+  "frame": 858.375,
+  "dur": 3.35923,
+  "gain": -35.775,
+  "peak": -23.85,
+  "source": "Cello_Section__susvib_E1_v1_1.wav",
+  "pitch": 41,
+  "ratio": 1.059619
+ },
+ {
+  "track": "choir",
+  "frame": 858.2492,
+  "dur": 3.46169,
+  "gain": -38.28,
+  "peak": -27.78,
+  "source": "Viola_Section__ViolaEns_susvib_B2_v1_1.wav",
+  "pitch": 57,
+  "ratio": 0.893931
+ },
+ {
+  "track": "choir",
+  "frame": 859.4289,
+  "dur": 3.74092,
+  "gain": -37.543,
+  "peak": -25.09,
+  "source": "Violin_Section__VlnEns_susVib_F#3_v1.wav",
+  "pitch": 65,
+  "ratio": 0.943986
+ },
+ {
+  "track": "choir",
+  "frame": 859.7968,
+  "dur": 3.21537,
+  "gain": -41.233,
+  "peak": -32.0,
+  "source": "Violin_Section__VlnEns_susVib_C4_v2.wav",
+  "pitch": 72,
+  "ratio": 1.002385
+ },
+ {
+  "track": "choir",
+  "frame": 929.3292,
+  "dur": 2.56588,
+  "gain": -36.786,
+  "peak": -28.12,
+  "source": "Solo_Contrabass__BKCtbss_SusNV_C1_v1_rr1.wav",
+  "pitch": 36,
+  "ratio": 0.999456
+ },
+ {
+  "track": "choir",
+  "frame": 929.3599,
+  "dur": 2.74317,
+  "gain": -35.047,
+  "peak": -25.17,
+  "source": "Cello_Section__susvib_B1_v1_1.wav",
+  "pitch": 48,
+  "ratio": 1.061537
+ },
+ {
+  "track": "choir",
+  "frame": 929.2537,
+  "dur": 2.80444,
+  "gain": -37.996,
+  "peak": -26.18,
+  "source": "Viola_Section__ViolaEns_susvib_G2_v1_1.wav",
+  "pitch": 55,
+  "ratio": 1.002802
+ },
+ {
+  "track": "choir",
+  "frame": 929.5057,
+  "dur": 3.09202,
+  "gain": -37.173,
+  "peak": -27.08,
+  "source": "Violin_Section__VlnEns_susVib_F#3_v1.wav",
+  "pitch": 64,
+  "ratio": 0.891133
+ },
+ {
+  "track": "choir",
+  "frame": 930.652,
+  "dur": 2.60933,
+  "gain": -40.416,
+  "peak": -28.97,
+  "source": "Violin_Section__VlnEns_susVib_A3_v2.wav",
+  "pitch": 69,
+  "ratio": 1.001019
+ },
+ {
+  "track": "choir",
+  "frame": 940.0354,
+  "dur": 2.35406,
+  "gain": -33.82,
+  "peak": -22.42,
+  "source": "Cello_Section__susvib_F2_v1_1.wav",
+  "pitch": 53,
+  "ratio": 1.000537
+ },
+ {
+  "track": "choir",
+  "frame": 973.7543,
+  "dur": 2.95852,
+  "gain": -33.174,
+  "peak": -23.82,
+  "source": "Cello_Section__susvib_A2_v1_1.wav",
+  "pitch": 57,
+  "ratio": 1.000844
+ },
+ {
+  "track": "choir",
+  "frame": 1012.041,
+  "dur": 1.75646,
+  "gain": -32.089,
+  "peak": -19.49,
+  "source": "Cello_Section__susvib_E3_v1_1.wav",
+  "pitch": 62,
+  "ratio": 0.891507
+ },
+ {
+  "track": "wood",
+  "frame": 973.8714,
+  "dur": 0.59279,
+  "gain": -34.596,
+  "peak": -24.8,
+  "source": "Cello_Section__spic_B1_v1_RR1.wav",
+  "pitch": 46,
+  "ratio": 0.949962
+ },
+ {
+  "track": "felt",
+  "frame": 974.2345,
+  "dur": 0.85202,
+  "gain": -41.706,
+  "peak": -34.16,
+  "source": "Harp__KSHarp_B3_mf.wav",
+  "pitch": 58,
+  "ratio": 0.95028
+ },
+ {
+  "track": "felt",
+  "frame": 981.2923,
+  "dur": 1.13492,
+  "gain": -41.782,
+  "peak": -30.34,
+  "source": "Harp__KSHarp_E3_mf.wav",
+  "pitch": 53,
+  "ratio": 1.061897
+ },
+ {
+  "track": "felt",
+  "frame": 987.8324,
+  "dur": 0.87942,
+  "gain": -39.161,
+  "peak": -31.43,
+  "source": "Upright_Piano__Player_dyn1_rr1_018.wav",
+  "pitch": 57,
+  "ratio": 0.997351
+ },
+ {
+  "track": "wood",
+  "frame": 994.5691,
+  "dur": 0.59233,
+  "gain": -35.123,
+  "peak": -26.16,
+  "source": "Cello_Section__spic_D2_v1_RR1.wav",
+  "pitch": 50,
+  "ratio": 1.003593
+ },
+ {
+  "track": "felt",
+  "frame": 1001.5663,
+  "dur": 1.10977,
+  "gain": -40.787,
+  "peak": -30.2,
+  "source": "Harp__KSHarp_D4_mf.wav",
+  "pitch": 62,
+  "ratio": 1.008038
+ },
+ {
+  "track": "felt",
+  "frame": 1008.5579,
+  "dur": 1.09794,
+  "gain": -40.454,
+  "peak": -31.08,
+  "source": "Harp__KSHarp_F4_mf.wav",
+  "pitch": 65,
+  "ratio": 1.001136
+ },
+ {
+  "track": "wood",
+  "frame": 1015.2507,
+  "dur": 0.59637,
+  "gain": -35.717,
+  "peak": -25.34,
+  "source": "Cello_Section__spic_F2_v1_RR1.wav",
+  "pitch": 53,
+  "ratio": 0.998957
+ },
+ {
+  "track": "felt",
+  "frame": 1022.1399,
+  "dur": 0.87942,
+  "gain": -39.472,
+  "peak": -33.77,
+  "source": "Upright_Piano__Player_dyn1_rr1_024.wav",
+  "pitch": 69,
+  "ratio": 0.999593
+ },
+ {
+  "track": "choir",
+  "frame": 993.5765,
+  "dur": 2.80208,
+  "gain": -32.875,
+  "peak": -26.04,
+  "source": "Solo_Contrabass__BKCtbss_SusNV_A#0_v1_rr1.wav",
+  "pitch": 34,
+  "ratio": 1.00087
+ },
+ {
+  "track": "choir",
+  "frame": 993.431,
+  "dur": 2.97154,
+  "gain": -31.644,
+  "peak": -21.32,
+  "source": "Cello_Section__susvib_D2_v1_1.wav",
+  "pitch": 50,
+  "ratio": 0.999125
+ },
+ {
+  "track": "choir",
+  "frame": 993.4491,
+  "dur": 2.94813,
+  "gain": -34.353,
+  "peak": -24.62,
+  "source": "Viola_Section__ViolaEns_susvib_B2_v1_1.wav",
+  "pitch": 57,
+  "ratio": 0.89354
+ },
+ {
+  "track": "choir",
+  "frame": 994.0959,
+  "dur": 3.232,
+  "gain": -33.728,
+  "peak": -23.14,
+  "source": "Violin_Section__VlnEns_susVib_F#3_v1.wav",
+  "pitch": 65,
+  "ratio": 0.948673
+ },
+ {
+  "track": "choir",
+  "frame": 994.4614,
+  "dur": 2.81015,
+  "gain": -38.125,
+  "peak": -26.41,
+  "source": "Violin_Section__VlnEns_susVib_E4_v2.wav",
+  "pitch": 74,
+  "ratio": 0.893368
+ },
+ {
+  "track": "choir",
+  "frame": 1052.0336,
+  "dur": 2.10525,
+  "gain": -33.498,
+  "peak": -26.79,
+  "source": "Solo_Contrabass__BKCtbss_SusNV_A#0_v1_rr1.wav",
+  "pitch": 33,
+  "ratio": 0.943406
+ },
+ {
+  "track": "choir",
+  "frame": 1052.3889,
+  "dur": 2.3284,
+  "gain": -31.838,
+  "peak": -21.21,
+  "source": "Cello_Section__susvib_B1_v1_1.wav",
+  "pitch": 45,
+  "ratio": 0.890339
+ },
+ {
+  "track": "choir",
+  "frame": 1053.0578,
+  "dur": 2.49342,
+  "gain": -34.644,
+  "peak": -25.83,
+  "source": "Viola_Section__ViolaEns_susvib_E2_v1_1.wav",
+  "pitch": 52,
+  "ratio": 0.999174
+ },
+ {
+  "track": "choir",
+  "frame": 1052.6787,
+  "dur": 2.62048,
+  "gain": -34.174,
+  "peak": -24.26,
+  "source": "Violin_Section__VlnEns_susVib_F#3_v1.wav",
+  "pitch": 64,
+  "ratio": 0.892599
+ },
+ {
+  "track": "choir",
+  "frame": 1053.5577,
+  "dur": 2.08877,
+  "gain": -38.313,
+  "peak": -26.41,
+  "source": "Violin_Section__VlnEns_susVib_E4_v2.wav",
+  "pitch": 76,
+  "ratio": 1.000787
+ },
+ {
+  "track": "wood",
+  "frame": 1028.6856,
+  "dur": 0.60444,
+  "gain": -32.749,
+  "peak": -24.13,
+  "source": "Cello_Section__spic_C1_v1_RR1.wav",
+  "pitch": 33,
+  "ratio": 0.845974
+ },
+ {
+  "track": "felt",
+  "frame": 1029.4672,
+  "dur": 0.86948,
+  "gain": -39.859,
+  "peak": -33.18,
+  "source": "Harp__KSHarp_A2_mf.wav",
+  "pitch": 45,
+  "ratio": 1.003929
+ },
+ {
+  "track": "felt",
+  "frame": 1036.253,
+  "dur": 1.14135,
+  "gain": -41.139,
+  "peak": -33.41,
+  "source": "Harp__KSHarp_B3_mf.wav",
+  "pitch": 57,
+  "ratio": 0.89721
+ },
+ {
+  "track": "felt",
+  "frame": 1042.8783,
+  "dur": 0.89919,
+  "gain": -38.42,
+  "peak": -29.77,
+  "source": "Upright_Piano__Player_dyn1_rr1_020.wav",
+  "pitch": 62,
+  "ratio": 1.055194
+ },
+ {
+  "track": "wood",
+  "frame": 1050.5462,
+  "dur": 0.6039,
+  "gain": -34.232,
+  "peak": -25.13,
+  "source": "Cello_Section__spic_B1_v1_RR1.wav",
+  "pitch": 45,
+  "ratio": 0.898112
+ },
+ {
+  "track": "felt",
+  "frame": 1057.1881,
+  "dur": 1.1184,
+  "gain": -39.838,
+  "peak": -31.74,
+  "source": "Harp__KSHarp_F4_mf.wav",
+  "pitch": 64,
+  "ratio": 0.944873
+ },
+ {
+  "track": "felt",
+  "frame": 1064.0734,
+  "dur": 1.1256,
+  "gain": -38.34,
+  "peak": -25.02,
+  "source": "Harp__KSHarp_A4_mf.wav",
+  "pitch": 69,
+  "ratio": 1.004942
+ },
+ {
+  "track": "wood",
+  "frame": 1071.1326,
+  "dur": 0.60771,
+  "gain": -36.103,
+  "peak": -25.87,
+  "source": "Cello_Section__spic_F2_v1_RR1.wav",
+  "pitch": 52,
+  "ratio": 0.942875
+ },
+ {
+  "track": "felt",
+  "frame": 1078.1998,
+  "dur": 0.89542,
+  "gain": -39.038,
+  "peak": -27.56,
+  "source": "Upright_Piano__Player_dyn1_rr1_028.wav",
+  "pitch": 76,
+  "ratio": 0.943421
+ },
+ {
+  "track": "drums",
+  "frame": 1029.1438,
+  "dur": 1.68256,
+  "gain": -32.9,
+  "peak": -24.08,
+  "source": "BDrumNewhit_v2_rr1_Sum.wav__BDrumNewhit_v2_rr1_Sum.wav",
+  "pitch": null,
+  "ratio": 0.948684
+ },
+ {
+  "track": "felt",
+  "frame": 1069.3398,
+  "dur": 2.92362,
+  "gain": -32.346,
+  "peak": -22.44,
+  "source": "Harp__KSHarp_A4_mf.wav",
+  "pitch": 69,
+  "ratio": 1.005559
+ },
+ {
+  "track": "felt",
+  "frame": 1083.9024,
+  "dur": 2.69181,
+  "gain": -32.776,
+  "peak": -25.06,
+  "source": "Harp__KSHarp_E5_mf.wav",
+  "pitch": 76,
+  "ratio": 1.004334
+ },
+ {
+  "track": "chime",
+  "frame": 1094.1663,
+  "dur": 3.24583,
+  "gain": -31.783,
+  "peak": -21.87,
+  "source": "TB_hit_C5_v4_rr1.wav__TB_hit_C5_v4_rr1.wav",
+  "pitch": 86,
+  "ratio": 1.121576
+ },
+ {
+  "track": "felt",
+  "frame": 1095.0604,
+  "dur": 3.50544,
+  "gain": -29.917,
+  "peak": -21.05,
+  "source": "Upright_Piano__Player_dyn1_rr1_026.wav",
+  "pitch": 74,
+  "ratio": 1.057651
+ },
+ {
+  "track": "choir",
+  "frame": 1093.346,
+  "dur": 2.37019,
+  "gain": -33.581,
+  "peak": -29.33,
+  "source": "Solo_Contrabass__BKCtbss_SusNV_D1_v1_rr1.wav",
+  "pitch": 38,
+  "ratio": 0.999834
+ },
+ {
+  "track": "choir",
+  "frame": 1093.7827,
+  "dur": 2.61727,
+  "gain": -31.372,
+  "peak": -21.38,
+  "source": "Cello_Section__susvib_B1_v1_1.wav",
+  "pitch": 45,
+  "ratio": 0.892797
+ },
+ {
+  "track": "choir",
+  "frame": 1093.9451,
+  "dur": 2.51121,
+  "gain": -34.269,
+  "peak": -25.03,
+  "source": "Viola_Section__ViolaEns_susvib_B2_v1_1.wav",
+  "pitch": 57,
+  "ratio": 0.892499
+ },
+ {
+  "track": "choir",
+  "frame": 1094.4238,
+  "dur": 2.82031,
+  "gain": -34.103,
+  "peak": -25.32,
+  "source": "Violin_Section__VlnEns_susVib_F#3_v1.wav",
+  "pitch": 66,
+  "ratio": 1.0002
+ },
+ {
+  "track": "choir",
+  "frame": 1093.8419,
+  "dur": 2.42525,
+  "gain": -37.504,
+  "peak": -26.05,
+  "source": "Violin_Section__VlnEns_susVib_E4_v2.wav",
+  "pitch": 76,
+  "ratio": 1.001788
+ },
+ {
+  "track": "orgue",
+  "frame": 1093.1618,
+  "dur": 2.00369,
+  "gain": -38.194,
+  "peak": -32.24,
+  "source": "Organ__NT5_PedalQuiet_067_rr1.wav",
+  "pitch": 38,
+  "ratio": 0.940221
+ },
+ {
+  "track": "orgue",
+  "frame": 1093.3711,
+  "dur": 1.95071,
+  "gain": -38.604,
+  "peak": -33.29,
+  "source": "Organ__NT5_Man3Quiet_131_rr1.wav",
+  "pitch": 45,
+  "ratio": 1.000011
+ },
+ {
+  "track": "orgue",
+  "frame": 1094.4147,
+  "dur": 1.86929,
+  "gain": -39.334,
+  "peak": -30.74,
+  "source": "Organ__NT5_Man3Quiet_143_rr1.wav",
+  "pitch": 57,
+  "ratio": 0.998047
+ },
+ {
+  "track": "orgue",
+  "frame": 1094.6322,
+  "dur": 1.86735,
+  "gain": -39.414,
+  "peak": -34.97,
+  "source": "Organ__NT5_Man3Quiet_149_rr1.wav",
+  "pitch": 62,
+  "ratio": 0.943742
+ },
+ {
+  "track": "orgue",
+  "frame": 1094.6487,
+  "dur": 1.79369,
+  "gain": -40.794,
+  "peak": -38.99,
+  "source": "Organ__NT5_Man3Quiet_155_rr1.wav",
+  "pitch": 69,
+  "ratio": 1.001683
+ },
+ {
+  "track": "choir",
+  "frame": 1138.817,
+  "dur": 1.97529,
+  "gain": -31.328,
+  "peak": -22.59,
+  "source": "Solo_Contrabass__BKCtbss_SusNV_G0_v1_rr1.wav",
+  "pitch": 31,
+  "ratio": 0.99864
+ },
+ {
+  "track": "choir",
+  "frame": 1139.5513,
+  "dur": 2.28502,
+  "gain": -30.776,
+  "peak": -20.6,
+  "source": "Cello_Section__susvib_G1_v1_1.wav",
+  "pitch": 43,
+  "ratio": 0.999419
+ },
+ {
+  "track": "choir",
+  "frame": 1139.954,
+  "dur": 2.30812,
+  "gain": -33.592,
+  "peak": -20.29,
+  "source": "Viola_Section__ViolaEns_susvib_G2_v1_1.wav",
+  "pitch": 55,
+  "ratio": 1.001667
+ },
+ {
+  "track": "choir",
+  "frame": 1140.033,
+  "dur": 2.41177,
+  "gain": -33.25,
+  "peak": -23.48,
+  "source": "Violin_Section__VlnEns_susVib_B2_v1.wav",
+  "pitch": 59,
+  "ratio": 1.00285
+ },
+ {
+  "track": "choir",
+  "frame": 1140.4615,
+  "dur": 2.0884,
+  "gain": -36.503,
+  "peak": -23.68,
+  "source": "Violin_Section__VlnEns_susVib_E4_v2.wav",
+  "pitch": 74,
+  "ratio": 0.893599
+ },
+ {
+  "track": "choir",
+  "frame": 1176.5729,
+  "dur": 2.22881,
+  "gain": -31.98,
+  "peak": -25.5,
+  "source": "Solo_Contrabass__BKCtbss_SusNV_A#0_v1_rr1.wav",
+  "pitch": 33,
+  "ratio": 0.943482
+ },
+ {
+  "track": "choir",
+  "frame": 1177.7045,
+  "dur": 2.4359,
+  "gain": -30.401,
+  "peak": -19.73,
+  "source": "Cello_Section__susvib_B1_v1_1.wav",
+  "pitch": 45,
+  "ratio": 0.890616
+ },
+ {
+  "track": "choir",
+  "frame": 1177.0075,
+  "dur": 2.61219,
+  "gain": -33.283,
+  "peak": -24.93,
+  "source": "Viola_Section__ViolaEns_susvib_E2_v1_1.wav",
+  "pitch": 52,
+  "ratio": 0.998944
+ },
+ {
+  "track": "choir",
+  "frame": 1178.1415,
+  "dur": 2.34977,
+  "gain": -32.806,
+  "peak": -19.22,
+  "source": "Violin_Section__VlnEns_susVib_F#3_v2.wav",
+  "pitch": 64,
+  "ratio": 0.888792
+ },
+ {
+  "track": "choir",
+  "frame": 1178.424,
+  "dur": 2.46019,
+  "gain": -36.244,
+  "peak": -26.31,
+  "source": "Violin_Section__VlnEns_susVib_C4_v1.wav",
+  "pitch": 73,
+  "ratio": 1.058433
+ },
+ {
+  "track": "wood",
+  "frame": 1115.7786,
+  "dur": 0.57665,
+  "gain": -33.642,
+  "peak": -23.36,
+  "source": "Cello_Section__spic_E1_v1_RR1.wav",
+  "pitch": 38,
+  "ratio": 0.886601
+ },
+ {
+  "track": "felt",
+  "frame": 1116.2406,
+  "dur": 0.846,
+  "gain": -40.752,
+  "peak": -29.37,
+  "source": "Harp__KSHarp_E3_mf.wav",
+  "pitch": 50,
+  "ratio": 0.893775
+ },
+ {
+  "track": "felt",
+  "frame": 1123.4504,
+  "dur": 1.08208,
+  "gain": -39.234,
+  "peak": -31.49,
+  "source": "Harp__KSHarp_B3_mf.wav",
+  "pitch": 57,
+  "ratio": 0.898518
+ },
+ {
+  "track": "felt",
+  "frame": 1129.0649,
+  "dur": 0.85121,
+  "gain": -37.28,
+  "peak": -28.65,
+  "source": "Upright_Piano__Player_dyn1_rr1_020.wav",
+  "pitch": 62,
+  "ratio": 1.059365
+ },
+ {
+  "track": "wood",
+  "frame": 1136.1713,
+  "dur": 0.57204,
+  "gain": -33.474,
+  "peak": -24.38,
+  "source": "Cello_Section__spic_B1_v1_RR1.wav",
+  "pitch": 45,
+  "ratio": 0.895852
+ },
+ {
+  "track": "felt",
+  "frame": 1142.7623,
+  "dur": 1.05779,
+  "gain": -39.255,
+  "peak": -31.11,
+  "source": "Harp__KSHarp_F4_mf.wav",
+  "pitch": 66,
+  "ratio": 1.058627
+ },
+ {
+  "track": "felt",
+  "frame": 1149.5574,
+  "dur": 1.06635,
+  "gain": -38.603,
+  "peak": -25.28,
+  "source": "Harp__KSHarp_A4_mf.wav",
+  "pitch": 69,
+  "ratio": 1.005751
+ },
+ {
+  "track": "wood",
+  "frame": 1155.8024,
+  "dur": 0.5711,
+  "gain": -34.664,
+  "peak": -25.58,
+  "source": "Cello_Section__spic_D2_v1_RR1.wav",
+  "pitch": 50,
+  "ratio": 1.00154
+ },
+ {
+  "track": "felt",
+  "frame": 1162.8564,
+  "dur": 0.84744,
+  "gain": -38.694,
+  "peak": -27.23,
+  "source": "Upright_Piano__Player_dyn1_rr1_028.wav",
+  "pitch": 76,
+  "ratio": 0.941948
+ },
+ {
+  "track": "wood",
+  "frame": 1168.9862,
+  "dur": 0.54073,
+  "gain": -33.41,
+  "peak": -24.77,
+  "source": "Cello_Section__spic_C1_v1_RR1.wav",
+  "pitch": 33,
+  "ratio": 0.842147
+ },
+ {
+  "track": "felt",
+  "frame": 1169.5719,
+  "dur": 0.77787,
+  "gain": -40.52,
+  "peak": -33.84,
+  "source": "Harp__KSHarp_A2_mf.wav",
+  "pitch": 45,
+  "ratio": 1.003929
+ },
+ {
+  "track": "felt",
+  "frame": 1175.3735,
+  "dur": 1.02294,
+  "gain": -39.727,
+  "peak": -31.99,
+  "source": "Harp__KSHarp_B3_mf.wav",
+  "pitch": 57,
+  "ratio": 0.896036
+ },
+ {
+  "track": "felt",
+  "frame": 1181.3579,
+  "dur": 0.80346,
+  "gain": -36.263,
+  "peak": -27.66,
+  "source": "Upright_Piano__Player_dyn1_rr1_020.wav",
+  "pitch": 61,
+  "ratio": 1.0009
+ },
+ {
+  "track": "wood",
+  "frame": 1187.9206,
+  "dur": 0.54019,
+  "gain": -32.628,
+  "peak": -23.54,
+  "source": "Cello_Section__spic_B1_v1_RR1.wav",
+  "pitch": 45,
+  "ratio": 0.894428
+ },
+ {
+  "track": "felt",
+  "frame": 1194.0677,
+  "dur": 0.99992,
+  "gain": -40.122,
+  "peak": -32.02,
+  "source": "Harp__KSHarp_F4_mf.wav",
+  "pitch": 64,
+  "ratio": 0.946067
+ },
+ {
+  "track": "felt",
+  "frame": 1200.6688,
+  "dur": 1.0071,
+  "gain": -37.444,
+  "peak": -24.12,
+  "source": "Harp__KSHarp_A4_mf.wav",
+  "pitch": 69,
+  "ratio": 1.006111
+ },
+ {
+  "track": "wood",
+  "frame": 1206.3381,
+  "dur": 0.54392,
+  "gain": -33.0,
+  "peak": -22.81,
+  "source": "Cello_Section__spic_F2_v1_RR1.wav",
+  "pitch": 52,
+  "ratio": 0.946304
+ },
+ {
+  "track": "felt",
+  "frame": 1212.6649,
+  "dur": 0.80348,
+  "gain": -37.357,
+  "peak": -30.82,
+  "source": "Upright_Piano__Player_dyn1_rr1_026.wav",
+  "pitch": 73,
+  "ratio": 0.997955
+ },
+ {
+  "track": "drums",
+  "frame": 1116.103,
+  "dur": 1.69073,
+  "gain": -32.63,
+  "peak": -23.84,
+  "source": "BDrumNewhit_v2_rr1_Sum.wav__BDrumNewhit_v2_rr1_Sum.wav",
+  "pitch": null,
+  "ratio": 0.944092
+ },
+ {
+  "track": "drums",
+  "frame": 1144.9678,
+  "dur": 1.70958,
+  "gain": -31.899,
+  "peak": -23.16,
+  "source": "BDrumNewhit_v2_rr1_Sum.wav__BDrumNewhit_v2_rr1_Sum.wav",
+  "pitch": null,
+  "ratio": 0.93368
+ },
+ {
+  "track": "drums",
+  "frame": 1162.8412,
+  "dur": 1.72867,
+  "gain": -31.168,
+  "peak": -22.48,
+  "source": "BDrumNewhit_v2_rr1_Sum.wav__BDrumNewhit_v2_rr1_Sum.wav",
+  "pitch": null,
+  "ratio": 0.923382
+ },
+ {
+  "track": "drums",
+  "frame": 1196.9162,
+  "dur": 1.74794,
+  "gain": -30.437,
+  "peak": -21.81,
+  "source": "BDrumNewhit_v2_rr1_Sum.wav__BDrumNewhit_v2_rr1_Sum.wav",
+  "pitch": null,
+  "ratio": 0.913198
+ },
+ {
+  "track": "drums",
+  "frame": 1218.9964,
+  "dur": 1.75,
+  "gain": -29.706,
+  "peak": -21.13,
+  "source": "BDrumNewhit_v2_rr1_Sum.wav__BDrumNewhit_v2_rr1_Sum.wav",
+  "pitch": null,
+  "ratio": 0.903127
+ },
+ {
+  "track": "drums",
+  "frame": 1248.9569,
+  "dur": 1.75,
+  "gain": -28.975,
+  "peak": -20.45,
+  "source": "BDrumNewhit_v2_rr1_Sum.wav__BDrumNewhit_v2_rr1_Sum.wav",
+  "pitch": null,
+  "ratio": 0.893166
+ },
+ {
+  "track": "drums",
+  "frame": 1271.0995,
+  "dur": 1.75,
+  "gain": -28.244,
+  "peak": -19.78,
+  "source": "BDrumNewhit_v2_rr1_Sum.wav__BDrumNewhit_v2_rr1_Sum.wav",
+  "pitch": null,
+  "ratio": 0.883315
+ },
+ {
+  "track": "drums",
+  "frame": 1294.8355,
+  "dur": 1.75,
+  "gain": -27.513,
+  "peak": -19.1,
+  "source": "BDrumNewhit_v2_rr1_Sum.wav__BDrumNewhit_v2_rr1_Sum.wav",
+  "pitch": null,
+  "ratio": 0.873573
+ },
+ {
+  "track": "felt",
+  "frame": 1197.5267,
+  "dur": 2.9021,
+  "gain": -28.813,
+  "peak": -22.76,
+  "source": "Upright_Piano__Player_dyn1_rr1_014.wav",
+  "pitch": 50,
+  "ratio": 1.059503
+ },
+ {
+  "track": "felt",
+  "frame": 1197.9069,
+  "dur": 2.53917,
+  "gain": -34.315,
+  "peak": -26.83,
+  "source": "Upright_Piano__Player_dyn1_rr1_018.wav",
+  "pitch": 57,
+  "ratio": 1.00005
+ },
+ {
+  "track": "choir",
+  "frame": 1194.8595,
+  "dur": 2.33731,
+  "gain": -31.327,
+  "peak": -25.8,
+  "source": "Solo_Contrabass__BKCtbss_SusNV_D1_v1_rr1.wav",
+  "pitch": 38,
+  "ratio": 0.99807
+ },
+ {
+  "track": "choir",
+  "frame": 1195.1489,
+  "dur": 2.63283,
+  "gain": -30.0,
+  "peak": -18.67,
+  "source": "Cello_Section__susvib_B1_v1_1.wav",
+  "pitch": 45,
+  "ratio": 0.890584
+ },
+ {
+  "track": "choir",
+  "frame": 1195.0033,
+  "dur": 2.6965,
+  "gain": -32.735,
+  "peak": -19.95,
+  "source": "Viola_Section__ViolaEns_susvib_G2_v1_1.wav",
+  "pitch": 54,
+  "ratio": 0.946359
+ },
+ {
+  "track": "choir",
+  "frame": 1196.2922,
+  "dur": 2.4265,
+  "gain": -32.517,
+  "peak": -19.68,
+  "source": "Violin_Section__VlnEns_susVib_D3_v2.wav",
+  "pitch": 62,
+  "ratio": 0.998792
+ },
+ {
+  "track": "choir",
+  "frame": 1196.1336,
+  "dur": 2.62379,
+  "gain": -36.185,
+  "peak": -26.79,
+  "source": "Violin_Section__VlnEns_susVib_A3_v1.wav",
+  "pitch": 69,
+  "ratio": 1.001207
+ },
+ {
+  "track": "choir",
+  "frame": 1242.3447,
+  "dur": 1.60779,
+  "gain": -31.713,
+  "peak": -20.57,
+  "source": "Solo_Contrabass__BKCtbss_SusNV_C1_v1_rr1.wav",
+  "pitch": 36,
+  "ratio": 1.000286
+ },
+ {
+  "track": "choir",
+  "frame": 1243.5154,
+  "dur": 1.77131,
+  "gain": -30.137,
+  "peak": -19.63,
+  "source": "Cello_Section__susvib_G1_v1_1.wav",
+  "pitch": 43,
+  "ratio": 0.99964
+ },
+ {
+  "track": "choir",
+  "frame": 1243.7145,
+  "dur": 1.86979,
+  "gain": -32.664,
+  "peak": -24.39,
+  "source": "Viola_Section__ViolaEns_susvib_G2_v1_1.wav",
+  "pitch": 55,
+  "ratio": 1.001181
+ },
+ {
+  "track": "choir",
+  "frame": 1243.5068,
+  "dur": 2.13383,
+  "gain": -32.179,
+  "peak": -19.58,
+  "source": "Violin_Section__VlnEns_susVib_F#3_v1.wav",
+  "pitch": 64,
+  "ratio": 0.891379
+ },
+ {
+  "track": "choir",
+  "frame": 1244.6147,
+  "dur": 1.5129,
+  "gain": -35.804,
+  "peak": -25.15,
+  "source": "Violin_Section__VlnEns_susVib_C4_v2.wav",
+  "pitch": 72,
+  "ratio": 0.998642
+ },
+ {
+  "track": "choir",
+  "frame": 1270.3623,
+  "dur": 1.83152,
+  "gain": -30.431,
+  "peak": -20.08,
+  "source": "Solo_Contrabass__BKCtbss_SusNV_G0_v1_rr1.wav",
+  "pitch": 31,
+  "ratio": 1.000789
+ },
+ {
+  "track": "choir",
+  "frame": 1270.8481,
+  "dur": 2.14267,
+  "gain": -28.542,
+  "peak": -17.03,
+  "source": "Cello_Section__susvib_G1_v1_1.wav",
+  "pitch": 43,
+  "ratio": 0.998954
+ },
+ {
+  "track": "choir",
+  "frame": 1271.0515,
+  "dur": 2.04458,
+  "gain": -31.83,
+  "peak": -23.02,
+  "source": "Viola_Section__ViolaEns_susvib_D2_v1_1.wav",
+  "pitch": 50,
+  "ratio": 1.000404
+ },
+ {
+  "track": "choir",
+  "frame": 1270.6,
+  "dur": 2.00146,
+  "gain": -30.873,
+  "peak": -17.15,
+  "source": "Violin_Section__VlnEns_susVib_B2_v2.wav",
+  "pitch": 59,
+  "ratio": 0.998482
+ },
+ {
+  "track": "choir",
+  "frame": 1271.2805,
+  "dur": 2.1441,
+  "gain": -35.197,
+  "peak": -24.19,
+  "source": "Violin_Section__VlnEns_susVib_C4_v1.wav",
+  "pitch": 74,
+  "ratio": 1.119674
+ },
+ {
+  "track": "choir",
+  "frame": 1304.331,
+  "dur": 2.82975,
+  "gain": -30.187,
+  "peak": -23.63,
+  "source": "Solo_Contrabass__BKCtbss_SusNV_A#0_v1_rr1.wav",
+  "pitch": 33,
+  "ratio": 0.943973
+ },
+ {
+  "track": "choir",
+  "frame": 1305.8998,
+  "dur": 3.06617,
+  "gain": -28.788,
+  "peak": -18.29,
+  "source": "Cello_Section__susvib_B1_v1_1.wav",
+  "pitch": 45,
+  "ratio": 0.889699
+ },
+ {
+  "track": "choir",
+  "frame": 1305.7354,
+  "dur": 3.24638,
+  "gain": -31.251,
+  "peak": -20.41,
+  "source": "Viola_Section__ViolaEns_susvib_E2_v1_1.wav",
+  "pitch": 52,
+  "ratio": 0.99726
+ },
+ {
+  "track": "choir",
+  "frame": 1306.1211,
+  "dur": 3.35898,
+  "gain": -30.848,
+  "peak": -20.42,
+  "source": "Violin_Section__VlnEns_susVib_F#3_v1.wav",
+  "pitch": 64,
+  "ratio": 0.892784
+ },
+ {
+  "track": "choir",
+  "frame": 1306.5884,
+  "dur": 2.75517,
+  "gain": -34.494,
+  "peak": -24.59,
+  "source": "Violin_Section__VlnEns_susVib_C4_v2.wav",
+  "pitch": 73,
+  "ratio": 1.056572
+ },
+ {
+  "track": "choir",
+  "frame": 1198.9645,
+  "dur": 1.90302,
+  "gain": -29.963,
+  "peak": -20.47,
+  "source": "Violin_Section__VlnEns_susVib_A3_v2.wav",
+  "pitch": 69,
+  "ratio": 1.001586
+ },
+ {
+  "track": "choir",
+  "frame": 1220.0691,
+  "dur": 1.78498,
+  "gain": -29.386,
+  "peak": -18.8,
+  "source": "Violin_Section__VlnEns_susVib_E4_v2.wav",
+  "pitch": 74,
+  "ratio": 0.892566
+ },
+ {
+  "track": "choir",
+  "frame": 1246.0865,
+  "dur": 2.18419,
+  "gain": -30.297,
+  "peak": -20.0,
+  "source": "Violin_Section__VlnEns_susVib_E4_v2.wav",
+  "pitch": 76,
+  "ratio": 1.001871
+ },
+ {
+  "track": "choir",
+  "frame": 1272.2209,
+  "dur": 2.22525,
+  "gain": -29.737,
+  "peak": -20.29,
+  "source": "Violin_Section__VlnEns_susVib_G4_v2.wav",
+  "pitch": 79,
+  "ratio": 1.000295
+ },
+ {
+  "track": "choir",
+  "frame": 1305.9537,
+  "dur": 2.18473,
+  "gain": -29.46,
+  "peak": -17.31,
+  "source": "Violin_Section__VlnEns_susVib_B4_v2.wav",
+  "pitch": 81,
+  "ratio": 0.891569
+ },
+ {
+  "track": "choir",
+  "frame": 1333.9516,
+  "dur": 2.10085,
+  "gain": -31.051,
+  "peak": -20.69,
+  "source": "Violin_Section__VlnEns_susVib_E4_v2.wav",
+  "pitch": 76,
+  "ratio": 1.001871
+ },
+ {
+  "track": "choir",
+  "frame": 1366.2433,
+  "dur": 2.99331,
+  "gain": -31.317,
+  "peak": -21.45,
+  "source": "Violin_Section__VlnEns_susVib_E4_v2.wav",
+  "pitch": 74,
+  "ratio": 0.892566
+ },
+ {
+  "track": "wood",
+  "frame": 1218.8242,
+  "dur": 0.566,
+  "gain": -30.48,
+  "peak": -20.2,
+  "source": "Cello_Section__spic_E1_v1_RR1.wav",
+  "pitch": 38,
+  "ratio": 0.888117
+ },
+ {
+  "track": "felt",
+  "frame": 1219.3617,
+  "dur": 0.83073,
+  "gain": -37.59,
+  "peak": -26.21,
+  "source": "Harp__KSHarp_E3_mf.wav",
+  "pitch": 50,
+  "ratio": 0.893775
+ },
+ {
+  "track": "felt",
+  "frame": 1225.7805,
+  "dur": 1.06233,
+  "gain": -39.387,
+  "peak": -31.65,
+  "source": "Harp__KSHarp_B3_mf.wav",
+  "pitch": 57,
+  "ratio": 0.898361
+ },
+ {
+  "track": "felt",
+  "frame": 1231.761,
+  "dur": 0.83523,
+  "gain": -35.527,
+  "peak": -26.9,
+  "source": "Upright_Piano__Player_dyn1_rr1_020.wav",
+  "pitch": 62,
+  "ratio": 1.059783
+ },
+ {
+  "track": "wood",
+  "frame": 1238.4375,
+  "dur": 0.56144,
+  "gain": -29.504,
+  "peak": -20.42,
+  "source": "Cello_Section__spic_B1_v1_RR1.wav",
+  "pitch": 45,
+  "ratio": 0.894643
+ },
+ {
+  "track": "felt",
+  "frame": 1245.1007,
+  "dur": 1.03804,
+  "gain": -37.665,
+  "peak": -29.53,
+  "source": "Harp__KSHarp_F4_mf.wav",
+  "pitch": 66,
+  "ratio": 1.059738
+ },
+ {
+  "track": "felt",
+  "frame": 1251.6949,
+  "dur": 1.04658,
+  "gain": -36.47,
+  "peak": -23.14,
+  "source": "Harp__KSHarp_A4_mf.wav",
+  "pitch": 69,
+  "ratio": 1.006836
+ },
+ {
+  "track": "wood",
+  "frame": 1257.8105,
+  "dur": 0.56377,
+  "gain": -33.031,
+  "peak": -22.23,
+  "source": "Cello_Section__spic_F2_v1_RR1.wav",
+  "pitch": 54,
+  "ratio": 1.063649
+ },
+ {
+  "track": "felt",
+  "frame": 1264.8486,
+  "dur": 0.83144,
+  "gain": -36.084,
+  "peak": -24.61,
+  "source": "Upright_Piano__Player_dyn1_rr1_028.wav",
+  "pitch": 76,
+  "ratio": 0.943758
+ },
+ {
+  "track": "wood",
+  "frame": 1270.724,
+  "dur": 0.54185,
+  "gain": -32.174,
+  "peak": -23.29,
+  "source": "Cello_Section__spic_C1_v1_RR1.wav",
+  "pitch": 31,
+  "ratio": 0.754004
+ },
+ {
+  "track": "felt",
+  "frame": 1271.2444,
+  "dur": 0.78227,
+  "gain": -39.284,
+  "peak": -32.71,
+  "source": "Harp__KSHarp_A2_mf.wav",
+  "pitch": 43,
+  "ratio": 0.894399
+ },
+ {
+  "track": "felt",
+  "frame": 1277.3572,
+  "dur": 1.05496,
+  "gain": -38.863,
+  "peak": -28.91,
+  "source": "Harp__KSHarp_G3_mf.wav",
+  "pitch": 55,
+  "ratio": 1.004053
+ },
+ {
+  "track": "felt",
+  "frame": 1283.9503,
+  "dur": 0.80325,
+  "gain": -36.645,
+  "peak": -28.02,
+  "source": "Upright_Piano__Player_dyn1_rr1_020.wav",
+  "pitch": 62,
+  "ratio": 1.056794
+ },
+ {
+  "track": "wood",
+  "frame": 1289.6404,
+  "dur": 0.54319,
+  "gain": -31.362,
+  "peak": -23.07,
+  "source": "Cello_Section__spic_G1_v1_RR1.wav",
+  "pitch": 43,
+  "ratio": 1.00417
+ },
+ {
+  "track": "felt",
+  "frame": 1295.9247,
+  "dur": 1.00956,
+  "gain": -38.338,
+  "peak": -26.65,
+  "source": "Harp__KSHarp_A4_mf.wav",
+  "pitch": 67,
+  "ratio": 0.895602
+ },
+ {
+  "track": "felt",
+  "frame": 1302.6286,
+  "dur": 1.0125,
+  "gain": -37.414,
+  "peak": -25.02,
+  "source": "Harp__KSHarp_C5_mf.wav",
+  "pitch": 71,
+  "ratio": 0.94996
+ },
+ {
+  "track": "wood",
+  "frame": 1308.8028,
+  "dur": 0.53921,
+  "gain": -33.434,
+  "peak": -24.34,
+  "source": "Cello_Section__spic_D2_v1_RR1.wav",
+  "pitch": 50,
+  "ratio": 1.003771
+ },
+ {
+  "track": "felt",
+  "frame": 1315.2639,
+  "dur": 0.79948,
+  "gain": -37.688,
+  "peak": -27.74,
+  "source": "Upright_Piano__Player_dyn1_rr1_030.wav",
+  "pitch": 79,
+  "ratio": 0.888065
+ },
+ {
+  "track": "wood",
+  "frame": 1320.7553,
+  "dur": 0.51944,
+  "gain": -29.853,
+  "peak": -21.25,
+  "source": "Cello_Section__spic_C1_v1_RR1.wav",
+  "pitch": 33,
+  "ratio": 0.847266
+ },
+ {
+  "track": "felt",
+  "frame": 1321.2988,
+  "dur": 0.74735,
+  "gain": -36.963,
+  "peak": -30.28,
+  "source": "Harp__KSHarp_A2_mf.wav",
+  "pitch": 45,
+  "ratio": 1.003929
+ },
+ {
+  "track": "felt",
+  "frame": 1327.3271,
+  "dur": 0.98344,
+  "gain": -37.496,
+  "peak": -29.77,
+  "source": "Harp__KSHarp_B3_mf.wav",
+  "pitch": 57,
+  "ratio": 0.896219
+ },
+ {
+  "track": "felt",
+  "frame": 1333.1852,
+  "dur": 0.7715,
+  "gain": -35.473,
+  "peak": -26.89,
+  "source": "Upright_Piano__Player_dyn1_rr1_020.wav",
+  "pitch": 61,
+  "ratio": 0.997961
+ },
+ {
+  "track": "wood",
+  "frame": 1339.1885,
+  "dur": 0.51892,
+  "gain": -31.858,
+  "peak": -22.76,
+  "source": "Cello_Section__spic_B1_v1_RR1.wav",
+  "pitch": 45,
+  "ratio": 0.896038
+ },
+ {
+  "track": "felt",
+  "frame": 1345.3167,
+  "dur": 0.96046,
+  "gain": -37.76,
+  "peak": -29.66,
+  "source": "Harp__KSHarp_F4_mf.wav",
+  "pitch": 64,
+  "ratio": 0.943993
+ },
+ {
+  "track": "felt",
+  "frame": 1351.1243,
+  "dur": 0.96762,
+  "gain": -36.663,
+  "peak": -23.34,
+  "source": "Harp__KSHarp_A4_mf.wav",
+  "pitch": 69,
+  "ratio": 1.006078
+ },
+ {
+  "track": "wood",
+  "frame": 1356.7907,
+  "dur": 0.52267,
+  "gain": -31.816,
+  "peak": -21.62,
+  "source": "Cello_Section__spic_F2_v1_RR1.wav",
+  "pitch": 52,
+  "ratio": 0.946349
+ },
+ {
+  "track": "felt",
+  "frame": 1363.2823,
+  "dur": 0.7675,
+  "gain": -36.968,
+  "peak": -25.49,
+  "source": "Upright_Piano__Player_dyn1_rr1_028.wav",
+  "pitch": 76,
+  "ratio": 0.944373
+ },
+ {
+  "track": "drums",
+  "frame": 1295.0239,
+  "dur": 8.04775,
+  "gain": -35.821,
+  "peak": -23.26,
+  "source": "susCymb1-cresc-Long_v1.wav__susCymb1-cresc-Long_v1.wav",
+  "pitch": null,
+  "ratio": 1.120389
+ },
+ {
+  "track": "orgue",
+  "frame": 1281.7384,
+  "dur": 2.16325,
+  "gain": -33.829,
+  "peak": -23.02,
+  "source": "Organ__Rode_Pedal_01.wav",
+  "pitch": 31,
+  "ratio": 0.749761
+ },
+ {
+  "track": "orgue",
+  "frame": 1282.4477,
+  "dur": 2.00358,
+  "gain": -34.239,
+  "peak": -28.39,
+  "source": "Organ__NT5_Man3Quiet_128_rr1.wav",
+  "pitch": 43,
+  "ratio": 1.061212
+ },
+ {
+  "track": "orgue",
+  "frame": 1283.0046,
+  "dur": 1.9751,
+  "gain": -34.969,
+  "peak": -32.15,
+  "source": "Organ__NT5_Man3Quiet_146_rr1.wav",
+  "pitch": 59,
+  "ratio": 0.942618
+ },
+ {
+  "track": "orgue",
+  "frame": 1283.0463,
+  "dur": 1.91119,
+  "gain": -35.049,
+  "peak": -25.18,
+  "source": "Organ__Rode_Man3Open_28.wav",
+  "pitch": 62,
+  "ratio": 0.944686
+ },
+ {
+  "track": "orgue",
+  "frame": 1283.1036,
+  "dur": 1.90098,
+  "gain": -36.429,
+  "peak": -27.83,
+  "source": "Organ__Rode_Man3Open_37.wav",
+  "pitch": 71,
+  "ratio": 0.944813
+ },
+ {
+  "track": "orgue",
+  "frame": 1318.0911,
+  "dur": 2.53308,
+  "gain": -33.618,
+  "peak": -23.13,
+  "source": "Organ__Rode_Pedal_01.wav",
+  "pitch": 33,
+  "ratio": 0.841579
+ },
+ {
+  "track": "orgue",
+  "frame": 1318.1346,
+  "dur": 2.51525,
+  "gain": -34.028,
+  "peak": -28.69,
+  "source": "Organ__NT5_Man3Quiet_137_rr1.wav",
+  "pitch": 52,
+  "ratio": 1.058206
+ },
+ {
+  "track": "orgue",
+  "frame": 1318.4344,
+  "dur": 2.40356,
+  "gain": -34.758,
+  "peak": -26.49,
+  "source": "Organ__NT5_Man3Quiet_143_rr1.wav",
+  "pitch": 57,
+  "ratio": 0.998047
+ },
+ {
+  "track": "orgue",
+  "frame": 1319.6273,
+  "dur": 2.38531,
+  "gain": -34.838,
+  "peak": -26.76,
+  "source": "Organ__Rode_Man3Open_25.wav",
+  "pitch": 61,
+  "ratio": 1.061041
+ },
+ {
+  "track": "orgue",
+  "frame": 1319.9525,
+  "dur": 2.3609,
+  "gain": -36.218,
+  "peak": -26.7,
+  "source": "Organ__Rode_Man3Open_34.wav",
+  "pitch": 69,
+  "ratio": 1.000537
+ },
+ {
+  "track": "orgue",
+  "frame": 1320.0115,
+  "dur": 2.3174,
+  "gain": -37.738,
+  "peak": -34.04,
+  "source": "Organ__NT5_Man3Quiet_161_rr1.wav",
+  "pitch": 76,
+  "ratio": 1.061286
+ },
+ {
+  "track": "drums",
+  "frame": 1367.4261,
+  "dur": 4.79298,
+  "gain": -33.84,
+  "peak": -22.43,
+  "source": "susCymb1-cresc-Median_v1.wav__susCymb1-cresc-Median_v1.wav",
+  "pitch": null,
+  "ratio": 1.131314
+ },
+ {
+  "track": "drums",
+  "frame": 1369.3014,
+  "dur": 1.75,
+  "gain": -26.894,
+  "peak": -19.04,
+  "source": "BDrumNewhit_v2_rr1_Sum.wav__BDrumNewhit_v2_rr1_Sum.wav",
+  "pitch": null,
+  "ratio": 0.780786
+ },
+ {
+  "track": "choir",
+  "frame": 1365.6065,
+  "dur": 2.46835,
+  "gain": -30.267,
+  "peak": -21.7,
+  "source": "Solo_Contrabass__BKCtbss_SusNV_E0_v1_rr1.wav",
+  "pitch": 26,
+  "ratio": 0.891106
+ },
+ {
+  "track": "choir",
+  "frame": 1365.5167,
+  "dur": 2.73683,
+  "gain": -29.142,
+  "peak": -18.63,
+  "source": "Cello_Section__susvib_D2_v1_1.wav",
+  "pitch": 50,
+  "ratio": 0.998153
+ },
+ {
+  "track": "choir",
+  "frame": 1365.7662,
+  "dur": 2.83581,
+  "gain": -31.624,
+  "peak": -21.31,
+  "source": "Viola_Section__ViolaEns_susvib_G2_v1_1.wav",
+  "pitch": 54,
+  "ratio": 0.945694
+ },
+ {
+  "track": "choir",
+  "frame": 1365.8487,
+  "dur": 2.92581,
+  "gain": -31.137,
+  "peak": -22.12,
+  "source": "Violin_Section__VlnEns_susVib_D3_v1.wav",
+  "pitch": 62,
+  "ratio": 1.002327
+ },
+ {
+  "track": "choir",
+  "frame": 1365.6553,
+  "dur": 2.61488,
+  "gain": -34.594,
+  "peak": -24.91,
+  "source": "Violin_Section__VlnEns_susVib_A3_v2.wav",
+  "pitch": 69,
+  "ratio": 1.001204
+ },
+ {
+  "track": "orgue",
+  "frame": 1367.8029,
+  "dur": 1.979,
+  "gain": -32.48,
+  "peak": -23.12,
+  "source": "Organ__Rode_Pedal_04.wav",
+  "pitch": 38,
+  "ratio": 0.945346
+ },
+ {
+  "track": "orgue",
+  "frame": 1368.4786,
+  "dur": 1.99419,
+  "gain": -32.89,
+  "peak": -27.57,
+  "source": "Organ__NT5_Man3Quiet_131_rr1.wav",
+  "pitch": 45,
+  "ratio": 1.000011
+ },
+ {
+  "track": "orgue",
+  "frame": 1368.0154,
+  "dur": 1.8889,
+  "gain": -33.62,
+  "peak": -29.41,
+  "source": "Organ__NT5_Man3Quiet_140_rr1.wav",
+  "pitch": 54,
+  "ratio": 0.997194
+ },
+ {
+  "track": "orgue",
+  "frame": 1369.2128,
+  "dur": 1.84033,
+  "gain": -33.7,
+  "peak": -23.75,
+  "source": "Organ__Rode_Man3Open_28.wav",
+  "pitch": 62,
+  "ratio": 0.944686
+ },
+ {
+  "track": "orgue",
+  "frame": 1369.8629,
+  "dur": 1.76598,
+  "gain": -35.08,
+  "peak": -27.71,
+  "source": "Organ__Rode_Man3Open_34.wav",
+  "pitch": 69,
+  "ratio": 1.000537
+ },
+ {
+  "track": "orgue",
+  "frame": 1369.7708,
+  "dur": 1.73646,
+  "gain": -36.6,
+  "peak": -32.42,
+  "source": "Organ__NT5_Man3Quiet_161_rr1.wav",
+  "pitch": 74,
+  "ratio": 0.945498
+ },
+ {
+  "track": "chime",
+  "frame": 1368.9639,
+  "dur": 3.45833,
+  "gain": -30.233,
+  "peak": -18.79,
+  "source": "TB_hit_C4_v4_rr1.wav__TB_hit_C4_v4_rr1.wav",
+  "pitch": 74,
+  "ratio": 1.120185
+ },
+ {
+  "track": "felt",
+  "frame": 1369.1793,
+  "dur": 3.46817,
+  "gain": -28.195,
+  "peak": -19.13,
+  "source": "Harp__KSHarp_E3_mf.wav",
+  "pitch": 50,
+  "ratio": 0.893775
+ },
+ {
+  "track": "felt",
+  "frame": 1374.822,
+  "dur": 3.16733,
+  "gain": -32.827,
+  "peak": -24.72,
+  "source": "Harp__KSHarp_B3_mf.wav",
+  "pitch": 57,
+  "ratio": 0.896944
+ },
+ {
+  "track": "felt",
+  "frame": 1380.7193,
+  "dur": 3.22896,
+  "gain": -33.915,
+  "peak": -27.95,
+  "source": "Harp__KSHarp_F4_mf.wav",
+  "pitch": 64,
+  "ratio": 0.944245
+ },
+ {
+  "track": "felt",
+  "frame": 1393.4236,
+  "dur": 2.9896,
+  "gain": -31.249,
+  "peak": -23.26,
+  "source": "Upright_Piano__Player_dyn1_rr1_026.wav",
+  "pitch": 74,
+  "ratio": 1.057651
+ }
+]

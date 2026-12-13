@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+if [ -n "${BLENDER_BIN:-}" ]; then exec "$BLENDER_BIN" "$@"; fi
+if command -v blender >/dev/null 2>&1; then exec blender "$@"; fi
+if [ -x /Applications/Blender.app/Contents/MacOS/Blender ]; then
+  exec /Applications/Blender.app/Contents/MacOS/Blender "$@"
+fi
+echo 'Set BLENDER_BIN to a Blender 4.5 executable.' >&2
+exit 127

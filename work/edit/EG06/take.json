@@ -1,0 +1,10 @@
+{
+ "scene": "TaulerG",
+ "stem": "EG06",
+ "first": 1,
+ "last": 94,
+ "spp": 72,
+ "batch": 18,
+ "sha256": "c41161b22cfa31106cc45be2b02d412ef8c87e715772292c8d30996e9729a316",
+ "plan": "c1546f0ad4fa6f3c1daec486165b9505001756cc54bc67c74bcda6edba35c042"
+}

@@ -1,0 +1,10 @@
+{
+ "scene": "CotaM",
+ "stem": "DW12",
+ "first": 1,
+ "last": 71,
+ "spp": 60,
+ "batch": 18,
+ "sha256": "4529e062d9ac5239979dbb8ce5a78d58f512fea74a702a4993d5f042e18bc921",
+ "plan": "cc27c06435a0b8362754bba672f3aa489eae395d2fb939f5e90f91e954bdeac5"
+}

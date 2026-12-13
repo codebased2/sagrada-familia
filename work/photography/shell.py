@@ -1,0 +1,12 @@
+from lining import *
+def flank(name,box,note):patch(141874223,name,box,note,1160,870)
+flank('Nave / Saint and lights',[(713,733),(882,731),(877,524),(719,529)],'Complete pale carved window bay, five lancet slots and white statue.')
+flank('Nave / rose top',[(953,869),(1114,869),(1097,744),(936,745)],'Upper hemisphere of a complete stone rose tracery. Use as an angular pattern guide.')
+flank('Nave / gable',[(767,536),(861,530),(830,298),(785,297)],'Fruit-tipped pale gable beneath the upper clerestory. Mask outer edges.')
+flank('Nave / wheat',[(662,183),(713,181),(708,120),(663,121)],'Warm ceramic wheat finial. Mask sky.')
+flank('Nave / grapes',[(794,168),(841,166),(838,103),(792,103)],'Purple grapes with white host on the light upper gable.')
+flank('Nave / clerestory',[(629,309),(745,302),(708,171),(663,170)],'Triangular pale clerestory aperture. Trim the scaffold near the base.')
+flank('Nave / scaffold',[(541,494),(671,490),(667,314),(599,317)],'Temporary fabric and tube scaffold over the fruit crown.')
+flank('Stone / Montjuic',[(14,559),(96,576),(118,479),(42,452)],'Rough honey-colored sandstone in short offset courses. Use a nonrepeating detail patch.')
+patch(164578675,'Hope / upper oblique',[(473,570),(532,568),(506,448),(486,446)],'Small upper portion of Hope visible above trees. Approximate position only, lacks street-level carving.',865,724)
+if __name__=='__main__':export()

@@ -1,0 +1,589 @@
+id,face,corner,u,v
+141874321,Charity / lower relief,BL,0.0165517,0.2675781
+141874321,Charity / lower relief,BR,0.5393103,0.2744141
+141874321,Charity / lower relief,TR,0.5241379,0.9921875
+141874321,Charity / lower relief,TL,0.0537931,0.9882812
+141874321,Charity / left Magi,BL,0.0262069,0.1787109
+141874321,Charity / left Magi,BR,0.2441379,0.1474609
+141874321,Charity / left Magi,TR,0.2441379,0.2773438
+141874321,Charity / left Magi,TL,0.0303448,0.2763672
+141874321,Charity / genealogy,BL,0.2441379,0.1455078
+141874321,Charity / genealogy,BR,0.4441379,0.1503906
+141874321,Charity / genealogy,TR,0.44,0.2919922
+141874321,Charity / genealogy,TL,0.2482759,0.2929688
+141874321,Faith / upper relief,BL,0.6268966,0.4580078
+141874321,Faith / upper relief,BR,0.9013793,0.4785156
+141874321,Faith / upper relief,TR,0.8062069,0.9521484
+141874321,Faith / upper relief,TL,0.6448276,0.9501953
+141874321,Faith / teaching group,BL,0.6310345,0.3515625
+141874321,Faith / teaching group,BR,0.8296552,0.3896484
+141874321,Faith / teaching group,TR,0.8248276,0.5351562
+141874321,Faith / teaching group,TL,0.6468966,0.5214844
+141874321,Palm / capital,BL,0.5372414,0.4433594
+141874321,Palm / capital,BR,0.62,0.4541016
+141874321,Palm / capital,TR,0.6434483,0.7236328
+141874321,Palm / capital,TL,0.5103448,0.7216797
+175879185,Charity / Annunciation,BL,0.0903955,0.0066667
+175879185,Charity / Annunciation,BR,0.9312618,0.0066667
+175879185,Charity / Annunciation,TR,0.73258,0.4648485
+175879185,Charity / Annunciation,TL,0.2777778,0.4648485
+175879185,Charity / Coronation,BL,0.2843691,0.449697
+175879185,Charity / Coronation,BR,0.7033898,0.449697
+175879185,Charity / Coronation,TR,0.5847458,0.6539394
+175879185,Charity / Coronation,TL,0.4030132,0.6539394
+175879185,Charity / monogram,BL,0.4020716,0.6442424
+175879185,Charity / monogram,BR,0.5819209,0.6442424
+175879185,Charity / monogram,TR,0.5499058,0.7351515
+175879185,Charity / monogram,TL,0.4463277,0.7351515
+175879185,Charity / cypress,BL,0.4500942,0.7284848
+175879185,Charity / cypress,BR,0.547081,0.7284848
+175879185,Charity / cypress,TR,0.5244821,0.8169697
+175879185,Charity / cypress,TL,0.4717514,0.8169697
+175879185,Stone / louvres,BL,0.2947269,0.7581818
+175879185,Stone / louvres,BR,0.405838,0.7533333
+175879185,Stone / louvres,TR,0.4048964,0.8557576
+175879185,Stone / louvres,TL,0.3606403,0.8587879
+175879185,Stone / honey ashlar,BL,0.6355932,0.5127273
+175879185,Stone / honey ashlar,BR,0.7033898,0.5418182
+175879185,Stone / honey ashlar,TR,0.6883239,0.6375758
+175879185,Stone / honey ashlar,TL,0.6393597,0.6321212
+175879205,Passion / Crucifixion,BL,0.3551724,0.0144479
+175879205,Passion / Crucifixion,BR,0.6572414,0.0144479
+175879205,Passion / Crucifixion,TR,0.5841379,0.3333333
+175879205,Passion / Crucifixion,TL,0.417931,0.3333333
+175879205,Passion / pediment left,BL,0.0413793,0.3023736
+175879205,Passion / pediment left,BR,0.5013793,0.5964912
+175879205,Passion / pediment left,TR,0.4958621,0.7626419
+175879205,Passion / pediment left,TL,0.0393103,0.3911249
+175879205,Passion / pediment right,BL,0.5013793,0.5964912
+175879205,Passion / pediment right,BR,0.9648276,0.3188854
+175879205,Passion / pediment right,TR,0.9648276,0.4107327
+175879205,Passion / pediment right,TL,0.4958621,0.7626419
+175879205,Passion / inner belfry,BL,0.357931,0.7337461
+175879205,Passion / inner belfry,BR,0.4531034,0.7337461
+175879205,Passion / inner belfry,TR,0.4468966,0.8627451
+175879205,Passion / inner belfry,TL,0.4006897,0.8627451
+200850157,Belfry / inner Nativity,BL,0.5912067,0.5309677
+200850157,Belfry / inner Nativity,BR,0.6445276,0.5309677
+200850157,Belfry / inner Nativity,TR,0.6333022,0.6870968
+200850157,Belfry / inner Nativity,TL,0.6052385,0.6870968
+200850157,Belfry / outer Nativity,BL,0.3826006,0.5012903
+200850157,Belfry / outer Nativity,BR,0.434986,0.5012903
+200850157,Belfry / outer Nativity,TR,0.4218896,0.6348387
+200850157,Belfry / outer Nativity,TL,0.3985033,0.6348387
+200850157,Belfry / inscription,BL,0.6024322,0.6870968
+200850157,Belfry / inscription,BR,0.6351731,0.6870968
+200850157,Belfry / inscription,TR,0.6276894,0.7412903
+200850157,Belfry / inscription,TL,0.6080449,0.7412903
+200850157,Belfry / trencadis,BL,0.606174,0.7412903
+200850157,Belfry / trencadis,BR,0.6323667,0.7412903
+200850157,Belfry / trencadis,TR,0.626754,0.8051613
+200850157,Belfry / trencadis,TL,0.6080449,0.8051613
+200850157,Belfry / terminal,BL,0.6024322,0.8006452
+200850157,Belfry / terminal,BR,0.6351731,0.8006452
+200850157,Belfry / terminal,TR,0.6333022,0.8270968
+200850157,Belfry / terminal,TL,0.5996258,0.8270968
+200850157,Nave / east lower bay,BL,0.1683817,0.2529032
+200850157,Nave / east lower bay,BR,0.2273152,0.2529032
+200850157,Nave / east lower bay,TR,0.2338634,0.3122581
+200850157,Nave / east lower bay,TL,0.1730589,0.3122581
+200850157,Nave / east gable,BL,0.1721235,0.3122581
+200850157,Nave / east gable,BR,0.2338634,0.3122581
+200850157,Nave / east gable,TR,0.232928,0.4296774
+200850157,Nave / east gable,TL,0.1842844,0.4296774
+200850157,Christ / panel,BL,0.5144995,0.6658065
+200850157,Christ / panel,BR,0.5631431,0.6658065
+200850157,Christ / panel,TR,0.554724,0.8116129
+200850157,Christ / panel,TL,0.5173059,0.8116129
+200850157,Christ / cross,BL,0.4892423,0.9090323
+200850157,Christ / cross,BR,0.5837231,0.9090323
+200850157,Christ / cross,TR,0.5809167,0.9896774
+200850157,Christ / cross,TL,0.4901777,0.9896774
+200850157,Mary / star,BL,0.6791394,0.8019355
+200850157,Mary / star,BR,0.7259121,0.8019355
+200850157,Mary / star,TR,0.7259121,0.8354839
+200850157,Mary / star,TL,0.6791394,0.8354839
+200850157,Nativity / cypress,BL,0.5304022,0.4967742
+200850157,Nativity / cypress,BR,0.5696913,0.4967742
+200850157,Nativity / cypress,TR,0.565014,0.5883871
+200850157,Nativity / cypress,TL,0.536015,0.5883871
+69767852,Hope / lower relief,BL,0.0032,0.0972389
+69767852,Hope / lower relief,BR,0.888,0.1008403
+69767852,Hope / lower relief,TR,0.7968,0.937575
+69767852,Hope / lower relief,TL,0.18,0.9363745
+69767770,Faith / lower relief,BL,0.1056,0.1068427
+69767770,Faith / lower relief,BR,0.996,0.1356543
+69767770,Faith / lower relief,TR,0.7376,0.9519808
+69767770,Faith / lower relief,TL,0.2608,0.9303721
+61900330,Eixample / red and white,BL,0.1914286,0.0242857
+61900330,Eixample / red and white,BR,0.3352381,0.0242857
+61900330,Eixample / red and white,TR,0.3352381,0.2285714
+61900330,Eixample / red and white,TL,0.1914286,0.2285714
+61900330,Eixample / pale sandstone,BL,0.3428571,0.0285714
+61900330,Eixample / pale sandstone,BR,0.4771429,0.0285714
+61900330,Eixample / pale sandstone,TR,0.4771429,0.21
+61900330,Eixample / pale sandstone,TL,0.3428571,0.21
+61900330,Eixample / warm gray,BL,0.4971429,0.0228571
+61900330,Eixample / warm gray,BR,0.6447619,0.0228571
+61900330,Eixample / warm gray,TR,0.6447619,0.2128571
+61900330,Eixample / warm gray,TL,0.4971429,0.2128571
+61900330,Eixample / white and ochre,BL,0.6609524,0.0214286
+61900330,Eixample / white and ochre,BR,0.8047619,0.0214286
+61900330,Eixample / white and ochre,TR,0.8047619,0.2028571
+61900330,Eixample / white and ochre,TL,0.6609524,0.2028571
+61900330,Eixample / gray stone,BL,0.8314286,0.0171429
+61900330,Eixample / gray stone,BR,0.9790476,0.0171429
+61900330,Eixample / gray stone,TR,0.9790476,0.1928571
+61900330,Eixample / gray stone,TL,0.8314286,0.1928571
+61900330,Eixample / iron railing,BL,0.0685714,0.0185714
+61900330,Eixample / iron railing,BR,0.1885714,0.0185714
+61900330,Eixample / iron railing,TR,0.1885714,0.2028571
+61900330,Eixample / iron railing,TL,0.0685714,0.2028571
+61900330,Eixample / roof terraces,BL,0.187619,0.23
+61900330,Eixample / roof terraces,BR,0.6419048,0.23
+61900330,Eixample / roof terraces,TR,0.6419048,0.4357143
+61900330,Eixample / roof terraces,TL,0.187619,0.4357143
+61900330,Eixample / modern vertical,BL,0.4009524,0.32
+61900330,Eixample / modern vertical,BR,0.5295238,0.32
+61900330,Eixample / modern vertical,TR,0.5295238,0.5185714
+61900330,Eixample / modern vertical,TL,0.4009524,0.5185714
+61900330,Eixample / modern horizontal,BL,0.5333333,0.4157143
+61900330,Eixample / modern horizontal,BR,0.792381,0.4157143
+61900330,Eixample / modern horizontal,TR,0.792381,0.48
+61900330,Eixample / modern horizontal,TL,0.5333333,0.48
+61900330,Eixample / skyline,BL,0.0009524,0.5285714
+61900330,Eixample / skyline,BR,0.9990476,0.5285714
+61900330,Eixample / skyline,TR,0.9990476,0.9214286
+61900330,Eixample / skyline,TL,0.0009524,0.9214286
+175879200,Charity / Holy Family,BL,0.06,0.1736842
+175879200,Charity / Holy Family,BR,0.935,0.1715789
+175879200,Charity / Holy Family,TR,0.8442857,0.8252632
+175879200,Charity / Holy Family,TL,0.18,0.8178947
+175879204,Vault / gold oculus,BL,0.3458084,0.568932
+175879204,Vault / gold oculus,BR,0.6601796,0.568932
+175879204,Vault / gold oculus,TR,0.6586826,0.7640777
+175879204,Vault / gold oculus,TL,0.3473054,0.7631068
+175879204,Vault / crossing disk,BL,0.4401198,0.7990291
+175879204,Vault / crossing disk,BR,0.5449102,0.7990291
+175879204,Vault / crossing disk,TR,0.5464072,0.8485437
+175879204,Vault / crossing disk,TL,0.4401198,0.8485437
+175879204,Vault / apse lantern,BL,0.3682635,0.2805825
+175879204,Vault / apse lantern,BR,0.6317365,0.284466
+175879204,Vault / apse lantern,TR,0.5688623,0.4514563
+175879204,Vault / apse lantern,TL,0.4326347,0.4514563
+197452340,Apse / medallion left,BL,0.2218182,0.7872727
+197452340,Apse / medallion left,BR,0.2775758,0.7681818
+197452340,Apse / medallion left,TR,0.3212121,0.85
+197452340,Apse / medallion left,TL,0.2618182,0.8690909
+197452340,Apse / medallion right,BL,0.7515152,0.7281818
+197452340,Apse / medallion right,BR,0.8339394,0.7545455
+197452340,Apse / medallion right,TR,0.8109091,0.8345455
+197452340,Apse / medallion right,TL,0.7345455,0.8154545
+197452340,Apse / ribbed shaft,BL,0.0157576,0.4690909
+197452340,Apse / ribbed shaft,BR,0.1151515,0.4463636
+197452340,Apse / ribbed shaft,TR,0.2472727,0.7618182
+197452340,Apse / ribbed shaft,TL,0.16,0.7863636
+197452340,Apse / organ,BL,0.2909091,0.0336364
+197452340,Apse / organ,BR,0.3866667,0.03
+197452340,Apse / organ,TR,0.3830303,0.1627273
+197452340,Apse / organ,TL,0.2981818,0.1627273
+175879189,Apse / baldachin,BL,0.4382813,0.2222222
+175879189,Apse / baldachin,BR,0.5617188,0.2222222
+175879189,Apse / baldachin,TR,0.5617188,0.3475783
+175879189,Apse / baldachin,TL,0.4390625,0.3475783
+175879189,Apse / lamps,BL,0.4515625,0.1766382
+175879189,Apse / lamps,BR,0.5484375,0.1766382
+175879189,Apse / lamps,TR,0.5484375,0.2350427
+175879189,Apse / lamps,TL,0.4515625,0.2350427
+197452339,Interior / south rose,BL,0.4203759,0.6666667
+197452339,Interior / south rose,BR,0.59545,0.6972222
+197452339,Interior / south rose,TR,0.5944609,0.8351852
+197452339,Interior / south rose,TL,0.4362018,0.8092593
+197452339,Interior / glazed bifora,BL,0.4104847,0.5175926
+197452339,Interior / glazed bifora,BR,0.6023739,0.5425926
+197452339,Interior / glazed bifora,TR,0.5984174,0.6962963
+197452339,Interior / glazed bifora,TL,0.421365,0.6712963
+198846352,Mary / blue-gray stone,BL,0.3064159,0.525
+198846352,Mary / blue-gray stone,BR,0.4059735,0.52
+198846352,Mary / blue-gray stone,TR,0.3871681,0.7308333
+198846352,Mary / blue-gray stone,TL,0.3418142,0.7391667
+198846352,Mary / star,BL,0.3539823,0.7966667
+198846352,Mary / star,BR,0.4059735,0.7966667
+198846352,Mary / star,TR,0.4059735,0.8383333
+198846352,Mary / star,TL,0.3528761,0.8383333
+198846352,Passion / lower belfry,BL,0.704646,0.3466667
+198846352,Passion / lower belfry,BR,0.7876106,0.3575
+198846352,Passion / lower belfry,TR,0.7710177,0.4591667
+198846352,Passion / lower belfry,TL,0.6891593,0.4491667
+141874223,Nave / Saint and lights,BL,0.6146552,0.1574713
+141874223,Nave / Saint and lights,BR,0.7603448,0.1597701
+141874223,Nave / Saint and lights,TR,0.7560345,0.3977011
+141874223,Nave / Saint and lights,TL,0.6198276,0.391954
+141874223,Nave / rose top,BL,0.8215517,0.0011494
+141874223,Nave / rose top,BR,0.9603448,0.0011494
+141874223,Nave / rose top,TR,0.9456897,0.1448276
+141874223,Nave / rose top,TL,0.8068966,0.1436782
+141874223,Nave / gable,BL,0.6612069,0.383908
+141874223,Nave / gable,BR,0.7422414,0.3908046
+141874223,Nave / gable,TR,0.7155172,0.6574713
+141874223,Nave / gable,TL,0.6767241,0.6586207
+141874223,Nave / wheat,BL,0.5706897,0.7896552
+141874223,Nave / wheat,BR,0.6146552,0.791954
+141874223,Nave / wheat,TR,0.6103448,0.862069
+141874223,Nave / wheat,TL,0.5715517,0.8609195
+141874223,Nave / grapes,BL,0.6844828,0.8068966
+141874223,Nave / grapes,BR,0.725,0.8091954
+141874223,Nave / grapes,TR,0.7224138,0.8816092
+141874223,Nave / grapes,TL,0.6827586,0.8816092
+141874223,Nave / clerestory,BL,0.5422414,0.6448276
+141874223,Nave / clerestory,BR,0.6422414,0.6528736
+141874223,Nave / clerestory,TR,0.6103448,0.8034483
+141874223,Nave / clerestory,TL,0.5715517,0.8045977
+141874223,Nave / scaffold,BL,0.4663793,0.4321839
+141874223,Nave / scaffold,BR,0.5784483,0.4367816
+141874223,Nave / scaffold,TR,0.575,0.6390805
+141874223,Nave / scaffold,TL,0.5163793,0.6356322
+141874223,Stone / Montjuic,BL,0.012069,0.3574713
+141874223,Stone / Montjuic,BR,0.0827586,0.337931
+141874223,Stone / Montjuic,TR,0.1017241,0.4494253
+141874223,Stone / Montjuic,TL,0.0362069,0.4804598
+164578675,Hope / upper oblique,BL,0.5468208,0.2127072
+164578675,Hope / upper oblique,BR,0.6150289,0.2154696
+164578675,Hope / upper oblique,TR,0.5849711,0.3812155
+164578675,Hope / upper oblique,TL,0.5618497,0.3839779
+132049685,Charity / central portal,BL,0.1726264,0.2131148
+132049685,Charity / central portal,BR,0.8853268,0.1967213
+132049685,Charity / central portal,TR,0.7237978,0.8540984
+132049685,Charity / central portal,TL,0.2909988,0.8811475
+132049685,Charity / inner relief,BL,0.1948212,0.3065574
+132049685,Charity / inner relief,BR,0.8471023,0.2934426
+132049685,Charity / inner relief,TR,0.7200986,0.7967213
+132049685,Charity / inner relief,TL,0.3020962,0.8196721
+132049685,Charity / red green foliage,BL,0.2737361,0.2180328
+132049685,Charity / red green foliage,BR,0.3896424,0.2180328
+132049685,Charity / red green foliage,TR,0.3921085,0.297541
+132049685,Charity / red green foliage,TL,0.2959309,0.2942623
+132049685,Charity / right foliage,BL,0.4685573,0.2106557
+132049685,Charity / right foliage,BR,0.5450062,0.2098361
+132049685,Charity / right foliage,TR,0.5462392,0.2893443
+132049685,Charity / right foliage,TL,0.4722565,0.2967213
+132049685,Charity / shepherds,BL,0.5869297,0.2032787
+132049685,Charity / shepherds,BR,0.8495684,0.1991803
+132049685,Charity / shepherds,TR,0.8002466,0.3090164
+132049685,Charity / shepherds,TL,0.5758323,0.307377
+132049685,Palm / right shaft,BL,0.8803946,0.1663934
+132049685,Palm / right shaft,BR,0.9210851,0.1696721
+132049685,Palm / right shaft,TR,0.9112207,0.4016393
+132049685,Palm / right shaft,TL,0.8606658,0.4040984
+132049685,Palm / left shaft,BL,0.1319359,0.3155738
+132049685,Palm / left shaft,BR,0.1750925,0.3122951
+132049685,Palm / left shaft,TR,0.1738594,0.4614754
+132049685,Palm / left shaft,TL,0.1270037,0.4631148
+132049685,Charity / tracery,BL,0.2922318,0.3688525
+132049685,Charity / tracery,BR,0.5622688,0.3663934
+132049685,Charity / tracery,TR,0.512947,0.6221311
+132049685,Charity / tracery,TL,0.3390875,0.6303279
+97327991,Charity / before bronze doors,BL,0.0081855,0.0681818
+97327991,Charity / before bronze doors,BR,0.9427012,0.0963636
+97327991,Charity / before bronze doors,TR,0.7899045,0.8590909
+97327991,Charity / before bronze doors,TL,0.260573,0.8636364
+97327991,Charity / pre-door archivolt,BL,0.2783083,0.0190909
+97327991,Charity / pre-door archivolt,BR,0.7544338,0.0309091
+97327991,Charity / pre-door archivolt,TR,0.7326057,0.2381818
+97327991,Charity / pre-door archivolt,TL,0.3260573,0.2354545
+97327991,Charity / early tracery,BL,0.3328786,0.3436364
+97327991,Charity / early tracery,BR,0.6971351,0.3363636
+97327991,Charity / early tracery,TR,0.6480218,0.55
+97327991,Charity / early tracery,TL,0.366985,0.5590909
+141874998,Sacristy / west shell,BL,0.2261905,0.2676225
+141874998,Sacristy / west shell,BR,0.4202381,0.265233
+141874998,Sacristy / west shell,TR,0.3583333,0.4528076
+141874998,Sacristy / west shell,TL,0.3,0.4611708
+141874998,Evangelist / white wings,BL,0.4107143,0.786141
+141874998,Evangelist / white wings,BR,0.4547619,0.786141
+141874998,Evangelist / white wings,TR,0.4571429,0.8518519
+141874998,Evangelist / white wings,TL,0.4130952,0.8542413
+141874998,Passion / street perspective,BL,0.5404762,0.1899642
+141874998,Passion / street perspective,BR,0.7535714,0.172043
+141874998,Passion / street perspective,TR,0.7083333,0.4289128
+141874998,Passion / street perspective,TL,0.5238095,0.3691756
+97327990,Passion / central entry,BL,0.3495575,0.0491368
+97327990,Passion / central entry,BR,0.4787611,0.0478088
+97327990,Passion / central entry,TR,0.4725664,0.2270916
+97327990,Passion / central entry,TL,0.3477876,0.2244356
+97327990,Passion / left entry,BL,0.1212389,0.0517928
+97327990,Passion / left entry,BR,0.1911504,0.0504648
+97327990,Passion / left entry,TR,0.1964602,0.2231076
+97327990,Passion / left entry,TL,0.1283186,0.2231076
+97327990,Passion / right sculpture,BL,0.5663717,0.2549801
+97327990,Passion / right sculpture,BR,0.6610619,0.2430279
+97327990,Passion / right sculpture,TR,0.6141593,0.3930943
+97327990,Passion / right sculpture,TL,0.5584071,0.4156707
+97327990,Passion / ledge,BL,0.3584071,0.2961487
+97327990,Passion / ledge,BR,0.4884956,0.310757
+97327990,Passion / ledge,TR,0.4522124,0.4913679
+97327990,Passion / ledge,TL,0.3716814,0.4966799
+97327990,Passion / side court,BL,0.8380531,0.0451527
+97327990,Passion / side court,BR,0.9690265,0.0345286
+97327990,Passion / side court,TR,0.9477876,0.2881806
+97327990,Passion / side court,TL,0.8265487,0.2868526
+97327990,Passion / dressed blocks,BL,0.2053097,0.3904382
+97327990,Passion / dressed blocks,BR,0.2619469,0.3851262
+97327990,Passion / dressed blocks,TR,0.2876106,0.6494024
+97327990,Passion / dressed blocks,TL,0.2389381,0.6613546
+61803539,Passion / Gospel lettering,BL,0.0157895,0.0499195
+61803539,Passion / Gospel lettering,BR,0.9863158,0.0499195
+61803539,Passion / Gospel lettering,TR,0.9789474,0.9033816
+61803539,Passion / Gospel lettering,TL,0.0157895,0.8985507
+61803539,Passion / gilt name,BL,0.3589474,0.2640902
+61803539,Passion / gilt name,BR,0.6136842,0.2689211
+61803539,Passion / gilt name,TR,0.6136842,0.4074074
+61803539,Passion / gilt name,TL,0.3589474,0.4074074
+62125746,Vault / dark central span,BL,0.4231579,0.3586098
+62125746,Vault / dark central span,BR,0.6021053,0.3507109
+62125746,Vault / dark central span,TR,0.6063158,0.64297
+62125746,Vault / dark central span,TL,0.4263158,0.6508689
+62125746,Vault / small star opening,BL,0.4831579,0.450237
+62125746,Vault / small star opening,BR,0.5421053,0.450237
+62125746,Vault / small star opening,TR,0.5421053,0.535545
+62125746,Vault / small star opening,TL,0.4831579,0.535545
+62232348,Vault / warm central span,BL,0.451087,0.4551387
+62232348,Vault / warm central span,BR,0.5358696,0.4551387
+62232348,Vault / warm central span,TR,0.5358696,0.5954323
+62232348,Vault / warm central span,TL,0.451087,0.5954323
+62232348,Vault / nave ceiling,BL,0.2858696,0.4013051
+62232348,Vault / nave ceiling,BR,0.6978261,0.4013051
+62232348,Vault / nave ceiling,TR,0.6967391,0.6541599
+62232348,Vault / nave ceiling,TL,0.2858696,0.6541599
+62232348,Vault / capital lamp,BL,0.3217391,0.8026101
+62232348,Vault / capital lamp,BR,0.3684783,0.7553018
+62232348,Vault / capital lamp,TR,0.3902174,0.8009788
+62232348,Vault / capital lamp,TL,0.3467391,0.858075
+54174702,Passion / left belfry louvres,BL,0.4121951,0.5626016
+54174702,Passion / left belfry louvres,BR,0.4695122,0.5593496
+54174702,Passion / left belfry louvres,TR,0.4707317,0.7512195
+54174702,Passion / left belfry louvres,TL,0.4414634,0.7512195
+54174702,Passion / left belfry base,BL,0.3987805,0.4325203
+54174702,Passion / left belfry base,BR,0.4731707,0.4455285
+54174702,Passion / left belfry base,TR,0.4695122,0.5560976
+54174702,Passion / left belfry base,TL,0.4109756,0.5593496
+54174702,Passion / outer louvres,BL,0.3560976,0.5203252
+54174702,Passion / outer louvres,BR,0.4109756,0.502439
+54174702,Passion / outer louvres,TR,0.4231707,0.6829268
+54174702,Passion / outer louvres,TL,0.395122,0.6894309
+54174702,Passion / white ribs,BL,0.5463415,0.2650407
+54174702,Passion / white ribs,BR,0.6756098,0.1772358
+54174702,Passion / white ribs,TR,0.652439,0.297561
+54174702,Passion / white ribs,TL,0.5365854,0.4097561
+54174702,Passion / braced upper arch,BL,0.4695122,0.5089431
+54174702,Passion / braced upper arch,BR,0.5317073,0.5089431
+54174702,Passion / braced upper arch,TR,0.5292683,0.5934959
+54174702,Passion / braced upper arch,TL,0.4768293,0.5934959
+54174702,Passion / protection sheet,BL,0.5780488,0.6894309
+54174702,Passion / protection sheet,BR,0.6426829,0.6813008
+54174702,Passion / protection sheet,TR,0.6256098,0.796748
+54174702,Passion / protection sheet,TL,0.5670732,0.8081301
+54174702,Crane / horizontal jib,BL,0.6487805,0.7626016
+54174702,Crane / horizontal jib,BR,0.7841463,0.7186992
+54174702,Crane / horizontal jib,TR,0.7902439,0.7447154
+54174702,Crane / horizontal jib,TL,0.645122,0.7837398
+61860999,Transept / folded west wall,BL,0.361,0.0885886
+61860999,Transept / folded west wall,BR,0.628,0.0915916
+61860999,Transept / folded west wall,TR,0.601,0.7522523
+61860999,Transept / folded west wall,TL,0.387,0.7552553
+61860999,Transept / lower lights,BL,0.381,0.1321321
+61860999,Transept / lower lights,BR,0.607,0.1351351
+61860999,Transept / lower lights,TR,0.6,0.2822823
+61860999,Transept / lower lights,TL,0.386,0.2792793
+61860999,Transept / high pair,BL,0.409,0.484985
+61860999,Transept / high pair,BR,0.577,0.4864865
+61860999,Transept / high pair,TR,0.57,0.5615616
+61860999,Transept / high pair,TL,0.419,0.5615616
+50140238,Passion / lower louvres sun,BL,0.300207,0.7
+50140238,Passion / lower louvres sun,BR,0.4492754,0.6976744
+50140238,Passion / lower louvres sun,TR,0.4202899,0.8616279
+50140238,Passion / lower louvres sun,TL,0.3457557,0.8604651
+50140238,Passion / mesh in sun,BL,0.4803313,0.3860465
+50140238,Passion / mesh in sun,BR,0.8074534,0.4034884
+50140238,Passion / mesh in sun,TR,0.7929607,0.5395349
+50140238,Passion / mesh in sun,TL,0.5755694,0.5639535
+50140238,Passion / Crucifixion at dusk,BL,0.5258799,0.0395349
+50140238,Passion / Crucifixion at dusk,BR,0.9648033,0.0372093
+50140238,Passion / Crucifixion at dusk,TR,0.7867495,0.3430233
+50140238,Passion / Crucifixion at dusk,TL,0.5797101,0.3383721
+58827603,Passion / left row of ribs,BL,0.0816327,0.3010204
+58827603,Passion / left row of ribs,BR,0.4979592,0.4744898
+58827603,Passion / left row of ribs,TR,0.4965986,0.6204082
+58827603,Passion / left row of ribs,TL,0.1129252,0.4142857
+58827603,Passion / right row of ribs,BL,0.4979592,0.4744898
+58827603,Passion / right row of ribs,BR,0.8979592,0.3040816
+58827603,Passion / right row of ribs,TR,0.8707483,0.4122449
+58827603,Passion / right row of ribs,TL,0.4965986,0.6204082
+58827603,Passion / Veronica,BL,0.3482993,0.0908163
+58827603,Passion / Veronica,BR,0.6435374,0.0897959
+58827603,Passion / Veronica,TR,0.5931973,0.2306122
+58827603,Passion / Veronica,TL,0.3931973,0.2326531
+58827603,Passion / cross alcove,BL,0.3564626,0.2193878
+58827603,Passion / cross alcove,BR,0.6095238,0.2204082
+58827603,Passion / cross alcove,TR,0.555102,0.4234694
+58827603,Passion / cross alcove,TL,0.4408163,0.4234694
+58827603,Passion / left station,BL,0.1006803,0.0755102
+58827603,Passion / left station,BR,0.229932,0.077551
+58827603,Passion / left station,TR,0.3047619,0.2744898
+58827603,Passion / left station,TL,0.214966,0.2704082
+58827603,Passion / louvre panel,BL,0.3102041,0.7163265
+58827603,Passion / louvre panel,BR,0.4258503,0.7163265
+58827603,Passion / louvre panel,TR,0.4108844,0.8795918
+58827603,Passion / louvre panel,TL,0.3659864,0.8795918
+58827603,Passion / lettering band,BL,0.3156463,0.6887755
+58827603,Passion / lettering band,BR,0.4217687,0.6897959
+58827603,Passion / lettering band,TR,0.4217687,0.7153061
+58827603,Passion / lettering band,TL,0.3278912,0.7163265
+58827603,Passion / mosaic crown,BL,0.3659864,0.8806122
+58827603,Passion / mosaic crown,BR,0.4231293,0.8826531
+58827603,Passion / mosaic crown,TR,0.4217687,0.9857143
+58827603,Passion / mosaic crown,TL,0.3795918,0.9867347
+54174694,Passion / inscription left,BL,0.1141304,0.3492754
+54174694,Passion / inscription left,BR,0.4978261,0.6536232
+54174694,Passion / inscription left,TR,0.4934783,0.7028986
+54174694,Passion / inscription left,TL,0.0945652,0.3942029
+54174694,Passion / inscription right,BL,0.4978261,0.6536232
+54174694,Passion / inscription right,BR,0.8847826,0.3550725
+54174694,Passion / inscription right,TR,0.9163043,0.3985507
+54174694,Passion / inscription right,TL,0.4934783,0.7028986
+54174694,Passion / central fin,BL,0.1717391,0.0028986
+54174694,Passion / central fin,BR,0.2163043,0.0028986
+54174694,Passion / central fin,TR,0.4891304,0.515942
+54174694,Passion / central fin,TL,0.4358696,0.5101449
+141858601,Christ / stripped panel 2023,BL,0.4454545,0.408046
+141858601,Christ / stripped panel 2023,BR,0.55,0.4045977
+141858601,Christ / stripped panel 2023,TR,0.5333333,0.7517241
+141858601,Christ / stripped panel 2023,TL,0.469697,0.745977
+141858601,Christ / offset lower panel 2023,BL,0.5242424,0.4114943
+141858601,Christ / offset lower panel 2023,BR,0.6181818,0.4034483
+141858601,Christ / offset lower panel 2023,TR,0.6015152,0.7264368
+141858601,Christ / offset lower panel 2023,TL,0.5363636,0.7528736
+141858601,Evangelist / panel 2023,BL,0.6651515,0.2574713
+141858601,Evangelist / panel 2023,BR,0.7772727,0.2574713
+141858601,Evangelist / panel 2023,TR,0.7666667,0.6091954
+141858601,Evangelist / panel 2023,TL,0.719697,0.6091954
+141858601,Evangelist / summit in profile,BL,0.6893939,0.6954023
+141858601,Evangelist / summit in profile,BR,0.7833333,0.6977011
+141858601,Evangelist / summit in profile,TR,0.7893939,0.8298851
+141858601,Evangelist / summit in profile,TL,0.7106061,0.8264368
+141858601,Crane / upright lattice,BL,0.8530303,0.2505747
+141858601,Crane / upright lattice,BR,0.9151515,0.2471264
+141858601,Crane / upright lattice,TR,0.9212121,0.5804598
+141858601,Crane / upright lattice,TL,0.8651515,0.5804598
+141858601,Crane / operator platform,BL,0.8318182,0.5551724
+141858601,Crane / operator platform,BR,0.9712121,0.562069
+141858601,Crane / operator platform,TR,0.9409091,0.7241379
+141858601,Crane / operator platform,TL,0.8393939,0.7218391
+59424164,Barcelona / sea horizon,BL,0.0007813,0.6777251
+59424164,Barcelona / sea horizon,BR,0.9984375,0.6777251
+59424164,Barcelona / sea horizon,TR,0.9984375,0.9734597
+59424164,Barcelona / sea horizon,TL,0.0007813,0.9734597
+59424164,Barcelona / rooftop strip,BL,0.0023437,0.5459716
+59424164,Barcelona / rooftop strip,BR,0.340625,0.5459716
+59424164,Barcelona / rooftop strip,TR,0.3390625,0.6748815
+59424164,Barcelona / rooftop strip,TL,0.0023437,0.6748815
+59424164,Barcelona / distant terrace roofs,BL,0.5867187,0.5810427
+59424164,Barcelona / distant terrace roofs,BR,0.96875,0.5829384
+59424164,Barcelona / distant terrace roofs,TR,0.9703125,0.6777251
+59424164,Barcelona / distant terrace roofs,TL,0.5796875,0.678673
+59424164,Barcelona / red party wall,BL,0.5375,0.1933649
+59424164,Barcelona / red party wall,BR,0.6875,0.2113744
+59424164,Barcelona / red party wall,TR,0.6835938,0.2492891
+59424164,Barcelona / red party wall,TL,0.5359375,0.2464455
+59424164,Barcelona / peach balconies,BL,0.0765625,0.1421801
+59424164,Barcelona / peach balconies,BR,0.125,0.135545
+59424164,Barcelona / peach balconies,TR,0.1265625,0.2597156
+59424164,Barcelona / peach balconies,TL,0.0765625,0.264455
+72748304,Faith / 2014 entry head,BL,0.7214377,0.0598291
+72748304,Faith / 2014 entry head,BR,0.957638,0.0717949
+72748304,Faith / 2014 entry head,TR,0.8741977,0.2717949
+72748304,Faith / 2014 entry head,TL,0.745828,0.2709402
+72748304,Charity / 2014 relief,BL,0.1874198,0.1042735
+72748304,Charity / 2014 relief,BR,0.618742,0.1025641
+72748304,Charity / 2014 relief,TR,0.5288832,0.3897436
+72748304,Charity / 2014 relief,TL,0.2721438,0.3888889
+72748304,Faith / Presentation 2014,BL,0.7214377,0.3076923
+72748304,Faith / Presentation 2014,BR,0.8741977,0.3136752
+72748304,Faith / Presentation 2014,TR,0.8074454,0.4230769
+72748304,Faith / Presentation 2014,TL,0.7381258,0.4205128
+76779066,Hope / complete hierarchy,BL,0.0964215,0.1384106
+76779066,Hope / complete hierarchy,BR,0.2972167,0.1384106
+76779066,Hope / complete hierarchy,TR,0.2842942,0.4350993
+76779066,Hope / complete hierarchy,TL,0.2097416,0.4350993
+76779066,Hope / wedding,BL,0.1709742,0.3019868
+76779066,Hope / wedding,BR,0.2842942,0.3019868
+76779066,Hope / wedding,TR,0.2594433,0.397351
+76779066,Hope / wedding,TL,0.2166998,0.397351
+76779066,Hope / central family,BL,0.1739563,0.1649007
+76779066,Hope / central family,BR,0.2723658,0.1649007
+76779066,Hope / central family,TR,0.2733598,0.2993377
+76779066,Hope / central family,TL,0.1928429,0.2993377
+76779066,Hope / left group,BL,0.1053678,0.1423841
+76779066,Hope / left group,BR,0.1769384,0.1423841
+76779066,Hope / left group,TR,0.1888668,0.1953642
+76779066,Hope / left group,TL,0.1272366,0.1953642
+76779066,Hope / right group,BL,0.2415507,0.1377483
+76779066,Hope / right group,BR,0.2902584,0.1370861
+76779066,Hope / right group,TR,0.2862823,0.1900662
+76779066,Hope / right group,TL,0.2455268,0.192053
+76779066,Hope / bronze overdoor,BL,0.1898608,0.1258278
+76779066,Hope / bronze overdoor,BR,0.2365805,0.1251656
+76779066,Hope / bronze overdoor,TR,0.2385686,0.1543046
+76779066,Hope / bronze overdoor,TL,0.1928429,0.1529801
+76779066,Palm / Hope side,BL,0.2823062,0.1072848
+76779066,Palm / Hope side,BR,0.306163,0.1072848
+76779066,Palm / Hope side,TR,0.3220676,0.292053
+76779066,Palm / Hope side,TL,0.2932406,0.2907285
+76779066,Palm / Faith side,BL,0.6610338,0.1384106
+76779066,Palm / Faith side,BR,0.6888668,0.1384106
+76779066,Palm / Faith side,TR,0.6829026,0.2847682
+76779066,Palm / Faith side,TL,0.6481113,0.2847682
+76779066,Faith / complete hierarchy,BL,0.6829026,0.1337748
+76779066,Faith / complete hierarchy,BR,0.8469185,0.1350993
+76779066,Faith / complete hierarchy,TR,0.7673956,0.410596
+76779066,Faith / complete hierarchy,TL,0.6729622,0.4119205
+76779066,Faith / Presentation,BL,0.6888668,0.2933775
+76779066,Faith / Presentation,BR,0.7733598,0.294702
+76779066,Faith / Presentation,TR,0.7415507,0.3768212
+76779066,Faith / Presentation,TL,0.6968191,0.3774834
+76779066,Faith / central figure,BL,0.6908549,0.1629139
+76779066,Faith / central figure,BR,0.7842942,0.1635762
+76779066,Faith / central figure,TR,0.7614314,0.2821192
+76779066,Faith / central figure,TL,0.7027833,0.2807947
+76779066,Faith / right carpenter,BL,0.7703777,0.1357616
+76779066,Faith / right carpenter,BR,0.8449304,0.1397351
+76779066,Faith / right carpenter,TR,0.8260437,0.1834437
+76779066,Faith / right carpenter,TL,0.7654076,0.1834437
+76779066,Charity / whole carving,BL,0.3091451,0.1754967
+76779066,Charity / whole carving,BR,0.6580517,0.1754967
+76779066,Charity / whole carving,TR,0.5308151,0.5357616
+76779066,Charity / whole carving,TL,0.4642147,0.5350993
+76779066,Charity / cypress elevation,BL,0.4612326,0.6688742
+76779066,Charity / cypress elevation,BR,0.5337972,0.6688742
+76779066,Charity / cypress elevation,TR,0.5149105,0.7794702
+76779066,Charity / cypress elevation,TL,0.4811133,0.7794702
+76779066,Nativity / apex lettering,BL,0.3757455,0.8728477
+76779066,Nativity / apex lettering,BR,0.4314115,0.8708609
+76779066,Nativity / apex lettering,TR,0.4274354,0.9397351
+76779066,Nativity / apex lettering,TL,0.3986083,0.9384106
+76779066,Nativity / left inner slots,BL,0.3310139,0.7192053
+76779066,Nativity / left inner slots,BR,0.4393638,0.7192053
+76779066,Nativity / left inner slots,TR,0.4284294,0.8715232
+76779066,Nativity / left inner slots,TL,0.3767396,0.8715232
+76779066,Nativity / right inner arches,BL,0.5666004,0.592053
+76779066,Nativity / right inner arches,BR,0.6799205,0.5900662
+76779066,Nativity / right inner arches,TR,0.6610338,0.6847682
+76779066,Nativity / right inner arches,TL,0.554672,0.689404
+76779066,Nativity / statue pier,BL,0.6013917,0.4589404
+76779066,Nativity / statue pier,BR,0.6739563,0.4649007
+76779066,Nativity / statue pier,TR,0.6411531,0.589404
+76779066,Nativity / statue pier,TL,0.5894632,0.5860927
+76779066,Nativity / honey blockwork,BL,0.1441352,0.3112583
+76779066,Nativity / honey blockwork,BR,0.1799205,0.310596
+76779066,Nativity / honey blockwork,TR,0.1868787,0.3629139
+76779066,Nativity / honey blockwork,TL,0.1491054,0.3662252

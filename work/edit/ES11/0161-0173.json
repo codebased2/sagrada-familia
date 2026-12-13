@@ -1,0 +1,12 @@
+{
+  "codec_name": "h264",
+  "width": 3840,
+  "height": 2160,
+  "pix_fmt": "yuv444p10le",
+  "r_frame_rate": "24/1",
+  "nb_read_frames": "13",
+  "start": 161,
+  "end": 173,
+  "bytes": 5530903,
+  "sha256": "3e522c425cbd5e4a2299820247f126902147889673386d3b7dd6b661b6a9f68c"
+}

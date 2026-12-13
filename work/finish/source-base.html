@@ -1,0 +1,105 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Casa de Llum · Reference archive</title>
+<style>
+:root{color-scheme:dark;--ink:#f1ede5;--gold:#edc38a;--dim:#b2b0aa;--mono:"Berkeley Mono","SFMono-Regular",Menlo,monospace;--line:#3b3c39}
+*{box-sizing:border-box}body{margin:0;background:#101111;color:var(--ink);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;letter-spacing:-.008em}
+main{max-width:1860px;padding:0 clamp(20px,3.3vw,64px) 36px;margin:auto}
+header,nav,.row,.control,.links{display:flex;align-items:center;gap:17px}
+header{min-height:82px;justify-content:space-between}
+a{text-decoration:none;color:inherit}
+a:hover,summary:hover{color:var(--gold)}
+button,select,input{font:inherit;color:inherit;cursor:pointer;background:transparent;border:0;padding:0;outline-offset:4px}button:focus-visible,a:focus-visible,select:focus-visible{outline:1px solid var(--gold);outline-offset:3px}
+h1,h2,b{font-weight:400;font-family:Georgia,serif;letter-spacing:-.035em;margin:0;line-height:1.12}
+b{font-size:25px}header b{margin-right:16px}small,.small{font:11px var(--mono);letter-spacing:.095em;text-transform:uppercase;color:var(--gold)}header a{font-size:13px}
+nav{gap:4px;flex-wrap:wrap;border-top:1px solid var(--line);padding:15px 0 19px}
+nav button,select{font-size:13px;padding:8px 13px;border-radius:4px;color:#c9c9c5}
+nav button:hover{color:white;background:#262928}nav button[aria-pressed=true]{background:#e6e2d9;color:#181817}
+select{margin-left:auto;border:1px solid var(--line);max-width:100%}
+option{color:var(--ink);background:#151615}
+.columns{display:grid;align-items:start;grid-template-columns:minmax(0,1fr) clamp(265px,27vw,390px);gap:clamp(21px,2.8vw,48px)}
+#board{position:relative;max-width:100%;margin:auto;line-height:0;background:#242321}#source{position:relative;display:block;width:100%;height:auto;pointer-events:none;user-select:none}
+#overlay{position:absolute;inset:0}#overlay button{position:absolute;display:block;outline:0;background:transparent;cursor:zoom-in}
+#overlay button:focus-visible,#overlay button:hover,#overlay button[aria-pressed=true]{box-shadow:inset 0 0 0 3px #fcba62,inset 0 0 0 4px #21190bc9;z-index:2}
+.row{justify-content:space-between;flex-wrap:wrap;gap:10px;padding:12px 0}
+.links{font-size:13px;gap:16px}
+#desc,p{font-size:14px;color:var(--dim);max-width:60em;margin:8px 0 16px;line-height:1.57}
+#desc{font-size:13px}
+aside{min-width:0;overflow-wrap:anywhere}
+h2{margin:6px 0 12px;font-size:clamp(21px,1.8vw,31px);line-height:1.15;text-wrap:pretty}
+#year{font-size:12px;letter-spacing:.04em}
+#author{color:#dedad3;font-size:14px;line-height:1.45}
+#terms{color:#c0beb6;font-size:12px;line-height:1.5;margin:0 0 20px}
+#original{display:inline-block;border-bottom:1px solid #998363;color:var(--gold);padding-bottom:3px}
+.control{gap:6px} .control button{color:#dddcd5;border:1px solid #515250;border-radius:50%;width:35px;height:35px;font-size:18px;background:#151615}
+.control button:hover{background:#30312e}#no{font:12px var(--mono);color:var(--dim);margin-right:6px}
+#inset{width:100%;height:clamp(155px,25vh,324px);background:#191a19;border:1px solid #252623;display:grid;place-items:center}
+canvas{max-height:calc(clamp(155px,25vh,324px) - 2px);max-width:100%;display:block;width:auto;height:auto}
+#flag{display:block;color:var(--gold);margin:0 0 18px;font-size:14px}#flag[hidden]{display:none}
+footer{font:11px/1.6 var(--mono);color:#999891;margin-top:26px;border-top:1px solid var(--line);padding-top:12px}
+@media(max-width:920px){.columns{grid-template-columns:minmax(0,1fr)}aside{display:grid;grid-template-columns:1fr 1.6fr;gap:18px}nav{gap:3px;padding-top:10px}select{margin-left:0}nav button,select{padding:7px 8px}header{min-height:66px}#board{max-height:68vh}#no{font-size:11px}}
+@media(max-width:570px){aside{display:block}.small,small{font-size:10px}header small{display:none}header b{font-size:22px}header a{font-size:12px}nav{display:grid;grid-template-columns:1fr 1fr}nav button{text-align:left}select{grid-column:1/-1;width:100%;margin-top:4px}main{padding-left:15px;padding-right:15px}.columns{gap:6px}#desc{font-size:12px;margin-top:2px}.row{padding:10px 0}h2{font-size:24px}#inset{margin:0}}
+</style></head><body>
+<main><header><div><b>Casa de Llum</b><small>Reference archive</small></div><a href="Compare.html">Compare the frames ↗</a></header>
+<nav aria-label="Collages"><select id="choose" aria-label="Study sheets"><option value="" disabled selected>Private study sheets</option></select></nav>
+<div id="flag" hidden>Private study collection. Rights vary by record. The four posting collages above use images marked public domain or CC0.</div>
+<div class="columns"><section>
+<div id="board"><img id="source" alt=""><div id="overlay"></div></div>
+<div class="row"><div class="links"><a id="picture" target="_blank">Full collage ↗</a><a id="csv">Credits CSV ↓</a></div><span class="small" id="count"></span></div>
+<p id="desc">Select any image for its source, date and credit. Use the arrow keys to move between records.</p>
+</section><aside><div id="inset"><canvas id="crop"></canvas></div><div>
+<div class="row"><small id="year"></small><div class="control"><span id="no"></span><button id="prev" aria-label="Previous record">←</button><button id="next" aria-label="Next record">→</button></div></div>
+<h2 id="name"></h2><div id="author"></div><p id="note"></p><p id="terms"></p><a id="original" target="_blank" rel="noopener noreferrer">Open the source record ↗</a></div>
+</aside></div>
+<footer>Dates follow the project catalogue and can refer to a design, photograph or publication. Some records show different reproductions of one scene. Scans and photographs are fitted to the collage. Each film or document in the study sheets has one representative frame or page.</footer></main>
+<script>
+const {entries,rec}=__DATA__
+const el=id=>document.getElementById(id),source=el('source'),board=el('board'),controls=el('overlay'),canvas=el('crop'),select=el('choose'),ctx=canvas.getContext('2d')
+let sheet=entries[0],current=0,generation=0
+const url=x=>x.split('/').map(encodeURIComponent).join('/')
+function set(e){sheet=entries[e];current=0;const id=++generation
+ const n=sheet.rect.length,src=url(sheet.file)
+ el('flag').hidden=!sheet.private
+ el('picture').href=src;el('csv').href=url(sheet.file.split('/')[0]+'/Source credits.csv')
+ select.value=sheet.private?String(e):''
+ document.querySelectorAll('nav button').forEach((b,i)=>b.setAttribute('aria-pressed',i===e))
+ el('count').textContent=n+' records · '+sheet.w+' × '+sheet.h
+ board.style.aspectRatio=sheet.w+' / '+sheet.h
+ board.style.width='min(100%, '+(Math.round(65*sheet.w/sheet.h*10)/10)+'vh)'
+ controls.replaceChildren()
+ source.alt=sheet.name;source.src=src
+ source.decode().then(()=>{
+   if(id!==generation)return
+   let group=document.createDocumentFragment()
+   sheet.rect.forEach((t,i)=>{
+    const cell=document.createElement('button'),ref=rec[t.i]
+    cell.title=ref.year+' · '+ref.name;cell.setAttribute('aria-label',cell.title)
+    cell.style.left=100*t.x/sheet.w+'%';cell.style.top=100*t.y/sheet.h+'%'
+    cell.style.width=100*t.w/sheet.w+'%';cell.style.height=100*t.h/sheet.h+'%'
+    cell.onclick=()=>selectItem(i)
+    group.append(cell)
+   })
+   controls.append(group)
+   selectItem(e===0?4:e===1?5:0)
+ }).catch(()=>el('desc').textContent='Keep the collage folders beside this page to see the records.')
+}
+function selectItem(i){
+ if(!controls.children.length)return
+ controls.children[current]?.setAttribute('aria-pressed','false')
+ current=(i+sheet.rect.length)%sheet.rect.length
+ controls.children[current].setAttribute('aria-pressed','true')
+ const t=sheet.rect[current],r=rec[t.i]
+ let txt={year:r.year,no:(current+1)+' / '+sheet.rect.length,name:r.name,author:r.author,terms:r.terms+' · '+r.catalog,note:(t.extra?t.extra+'. ':'')+r.notes}
+ for(const [key,v] of Object.entries(txt))el(key).textContent=v
+ el('original').href=r.url
+ canvas.width=t.w;canvas.height=t.h
+ ctx.drawImage(source,t.x,t.y,t.w,t.h,0,0,t.w,t.h)
+}
+entries.forEach((e,i)=>{if(!e.private){let btn=document.createElement('button');btn.textContent=e.name;btn.onclick=()=>set(i);select.before(btn)}
+ else {let item=document.createElement('option');item.value=i;item.textContent=e.name;select.append(item)}})
+select.onchange=()=>{if(select.value)set(+select.value)}
+el('prev').onclick=()=>selectItem(current-1)
+el('next').onclick=()=>selectItem(current+1)
+document.onkeydown=e=>{if(e.altKey||e.ctrlKey||e.metaKey||e.target===select)return
+if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();selectItem(current+(e.key==='ArrowRight'?1:-1))}}
+set(0)
+</script></body></html>

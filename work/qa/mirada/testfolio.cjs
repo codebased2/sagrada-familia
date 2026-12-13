@@ -1,0 +1,56 @@
+const {chromium}=require('playwright'),os=require('os'),fs=require('fs'),assert=require('assert'),{pathToFileURL}=require('url')
+const dir='../outputs/Stills/',work='qa/mirada/'
+const shots=require('./shots.json')
+async function go(){
+const browser=await chromium.launch({headless:true,executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',args:['--disable-background-networking','--no-default-browser-check','--no-first-run']})
+try{
+const page=await browser.newPage({viewport:{width:1360,height:930},deviceScaleFactor:1})
+const errs=[]
+page.on('pageerror',e=>errs.push(e.message))
+page.on('requestfailed',r=>errs.push(r.url().slice(0,140)))
+await page.route(/^https?:/,route=>route.abort())
+const print=async name=>page.screenshot({path:work+name+'.jpg',quality:89})
+await page.goto(pathToFileURL(dir+'Compare.html').href)
+await page.waitForFunction(()=>document.querySelector('#no').textContent==='01')
+await print('viewer')
+await page.locator('nav button[data-mode="app"]').click()
+await page.waitForFunction(()=>document.querySelector('#stage').dataset.mode==='app'&&document.getElementById('window').naturalWidth>0)
+await print('viewapp')
+await page.locator('nav button[data-mode="split"]').click()
+let box=await page.locator('#stage').boundingBox()
+await page.mouse.move(box.x+box.width/2,box.y+box.height/2)
+await page.mouse.down();await page.mouse.move(box.x+.71*box.width,box.y+box.height/2,{steps:4});await page.mouse.up()
+assert.equal(await page.locator('#stage').getAttribute('aria-valuenow'),'71')
+for(const [i,v] of shots.entries()){
+ await page.locator('#strip button').nth(i).click()
+ await page.waitForFunction(n=>document.getElementById('no').textContent===n,v.idx)
+ const keys=await page.evaluate(()=>['final','window','clay'].map(k=>document.getElementById(k).naturalWidth))
+ assert.deepEqual(keys,[3840,5120,3840])
+}
+console.log('All 12 comparisons working')
+await page.setViewportSize({width:390,height:844})
+await page.locator('#strip button').nth(3).click()
+await page.waitForFunction(()=>document.querySelector('#no').innerText==='04')
+await print('mobile')
+await page.locator('header a[href="Sources.html"]').click()
+await page.waitForSelector('#overlay button')
+await print('mobi-source')
+await page.setViewportSize({width:1360,height:900})
+await print('desktop-source')
+for(let [j,n] of [10,12,84,132,532,137,669,131,16,15].entries()){
+ if(j<4){await page.locator('nav button').nth(j).click()}else await page.selectOption('#choose',String(j))
+ await page.waitForFunction(c=>document.querySelector('#overlay').children.length===c,n)
+ if(j===1)await print('portrait-src')
+ await page.locator('#overlay button').last().click()
+ await page.waitForFunction(c=>document.querySelector('#no').textContent===c+' / '+c,n)
+ assert.equal(await page.locator('#flag').isVisible(),j>=4)
+ const test=await page.evaluate(()=>[document.getElementById('crop').width,document.getElementById('source').naturalWidth,document.getElementById('original').href.startsWith('https://'),document.documentElement.scrollWidth])
+ assert(test[0]>0&&test[2]&&test[3]===1360)
+ console.log('Board',j,n,test)
+}
+await print('wall-source')
+console.log('errors',errs)
+assert(!errs.length)
+}finally{await browser.close()}
+}
+go().catch(e=>{console.error(e);process.exitCode=1})

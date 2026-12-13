@@ -1,0 +1,22 @@
+newmtl Passion_stone
+Kd 0.44 0.35 0.26
+Ks 0.022 0.022 0.022
+Ns 12
+
+newmtl Passion_lead
+Kd 0.038 0.034 0.028
+Ks 0.14 0.14 0.14
+Ns 40
+
+newmtl Passion_glass
+Kd 1 1 1
+map_Kd raw/197452848.jpg
+Ks 0.03 0.03 0.03
+Ns 48
+
+newmtl Passion_glass_occluded
+Kd 1 1 1
+map_Kd raw/197452848.jpg
+Ks 0.03 0.03 0.03
+Ns 48
+

@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Casa de Llum · Sagrada Família</title>
+<meta name="description" content="A two-minute film about the building of the Sagrada Família and the city that grew around it.">
+<style>
+@font-face{font-family:Cinzel;src:url(Screen/Cinzel.ttf) format('truetype');font-weight:100 900;font-display:swap}
+:root{color-scheme:dark;--paper:#f7ebd8;--moon:#afbac0;--brass:#e4b882;--rule:#2e383e;--deep:#0a1015;--title:Cinzel,Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--deep);color:var(--paper);font:16px/1.58 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-font-smoothing:antialiased}
+a,button{color:inherit;cursor:pointer;touch-action:manipulation}
+a{text-decoration:underline;text-decoration-color:#88735a;text-underline-offset:.26em}
+button{border:0;background:none;padding:0;font:inherit;text-align:left}
+a:hover,button:hover,a:focus-visible,button:focus-visible{color:var(--brass)}
+:focus-visible{outline:2px solid var(--brass);outline-offset:6px}
+header,main,footer{width:min(1300px,92%);margin:auto}
+header{height:82px;display:flex;align-items:center;justify-content:space-between;gap:2vw}
+header nav{display:flex;gap:2.2em;font-size:13px;color:#d9d4cc}
+header a{text-decoration:none}
+.identity{display:flex;align-items:center;gap:15px;font:500 clamp(17px,1.54vw,22px)/1.1 var(--title);letter-spacing:.115em}
+.identity svg{height:35px;width:35px;fill:var(--brass)}
+main{padding:0 0 80px}
+#stage{position:relative;overflow:hidden;aspect-ratio:16/9;background:#03080b}
+video{width:100%;height:100%;display:block;object-fit:contain}
+#stage [hidden]{display:none}
+#curtain{position:absolute;inset:0;width:100%;display:flex;flex-flow:column;align-items:flex-start;justify-content:flex-end;background:linear-gradient(90deg,#02101a70 0%,transparent 50%),linear-gradient(0deg,#040a0fe6 0%,transparent 45%);padding:5% 5.4%;color:var(--paper)}
+#curtain:focus-visible{outline-offset:-4px}
+#curtain .name{display:block;font:400 clamp(28px,4.7vw,72px)/1.06 var(--title);letter-spacing:.004em;padding:.08em 0 .38em;max-width:45%;text-wrap:balance}
+#curtain .over{font-size:clamp(10px,1vw,13px);text-transform:uppercase;letter-spacing:.28em;font-weight:560}
+.playline{display:flex;align-items:center;gap:.9em;font-size:clamp(13px,1.3vw,17px);font-weight:510}
+.playline .icon{display:flex;width:2.55em;height:2.55em;align-items:center;justify-content:center;background:var(--paper);border-radius:50%;color:#101920}
+.icon svg{width:1.06em;height:1.06em;fill:currentColor;margin-left:.14em}
+.playline small{font-size:.84em;font-variant-numeric:tabular-nums;letter-spacing:.055em;color:#dddad3}
+#curtain:hover .icon{background:var(--brass)}
+#cues{display:grid;grid-template-columns:repeat(8,1fr);margin-top:20px;gap:5px}
+#cues button{position:relative;border-top:2px solid var(--rule);padding:12px 0 0 0;font:400 17px/1.38 Georgia,serif;color:#d5dcde}
+#cues button span{display:block;color:#98aaaa;font:550 12px/1.6 -apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+#cues b{font-weight:inherit}
+#cues button::before{content:'';height:2px;position:absolute;top:-2px;left:0;background:var(--brass);width:var(--progress,0%)}
+#cues button:hover,#cues button[aria-current],#cues button[aria-current] span{color:var(--brass)}
+.intro{display:grid;grid-template-columns:1.5fr .9fr;gap:10%;padding:76px 0 84px}
+h1,h2,h3{margin:0;font-weight:400;text-wrap:balance}
+h1{font:400 clamp(2rem,3.25vw,3.35rem)/1.1 Georgia,serif;letter-spacing:-.03em}
+.intro p,#research p{font-size:clamp(16px,1.45vw,19px);color:#b9c5c8;line-height:1.65;max-width:61ch;margin:18px 0 0}
+.files{align-self:center}
+.files a{display:grid;grid-template-columns:1fr auto auto;gap:16px;align-items:center;padding:15px 0;border-top:1px solid var(--rule);text-decoration:none}
+.files a:last-child{border-bottom:1px solid var(--rule)}
+.files small{color:var(--moon);font-size:12px;letter-spacing:.055em}
+.files i{font:normal 18px/1 Georgia;color:var(--brass)}
+.chapter{display:flex;margin:0 0 26px;align-items:baseline;gap:1.1em}
+.chapter:after{content:'';display:block;height:1px;background:var(--rule);flex:auto}
+.chapter h2{font:500 clamp(1.45rem,2.5vw,2.05rem)/1.32 var(--title);letter-spacing:.04em}
+.chapter small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--brass)}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:35px 22px}
+figure{margin:0}figure a,img{display:block;width:100%}figure a{background:#121e24}
+img{height:auto;aspect-ratio:16/9}
+figcaption{display:flex;align-items:baseline;gap:10px;padding:11px 0 0}
+figcaption span{font-size:12px;letter-spacing:.043em;color:var(--brass);font-variant-numeric:tabular-nums}
+figcaption em{font:400 clamp(16px,1.36vw,19px)/1.3 Georgia,serif}
+figcaption button{margin-left:auto;color:var(--moon);white-space:nowrap;font:12px/1.45 ui-monospace,monospace}
+#research{margin-top:100px}#research .intro{padding:12px 0 38px}
+#research h3{font:400 clamp(26px,2.8vw,40px)/1.12 Georgia,serif;letter-spacing:-.02em}
+#research .note{font-size:15px;color:#9daeb3;max-width:85ch}
+footer{display:flex;gap:22px;justify-content:space-between;align-items:baseline;border-top:1px solid var(--rule);padding:26px 0 45px;font-size:13px;color:#a6b7bb}
+footer a{white-space:nowrap}
+@media(min-aspect-ratio:16/10) and (min-width:1000px){#watch{width:min(100%,137vh);margin:auto}}
+@media(max-width:1000px){
+ .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}#cues button{font-size:15px}
+ .intro{gap:6%;grid-template-columns:1.2fr 1fr}
+ .chapter h2{font-size:1.55rem}
+}
+@media(max-width:760px){
+ header,main,footer{width:91%}header{height:67px}header nav{gap:1.1em;font-size:12px}
+ .identity{gap:9px;font-size:16px;letter-spacing:.065em}.identity svg{height:24px;width:24px}
+ #stage{margin:0 -4.95%}#curtain .name{font-size:clamp(26px,6.5vw,40px)}#curtain .over{font-size:9px;letter-spacing:.17em}
+ #cues{grid-template-columns:repeat(4,1fr);gap:15px 5px;margin-top:15px}#cues button{padding-top:6px;font-size:15px}#cues button span{font-size:10px}
+ .intro{grid-template-columns:1fr;gap:29px;padding:48px 0 59px}
+ .chapter{gap:.9em}.chapter h2{font-size:1.26rem}.chapter small{font-size:10px}
+ .gallery{gap:25px 15px}
+ .files a{font-size:15px;gap:8px}.files small{font-size:11px}#research{margin-top:67px}footer{display:block}
+ main{padding-bottom:44px}
+}
+@media(max-width:560px){.gallery{grid-template-columns:1fr}header nav a:first-child{display:none}.playline{font-size:12px}
+ .playline .icon{height:2.35em;width:2.35em}#curtain .name{max-width:64%}figcaption em{font-size:18px}}
+@media(prefers-reduced-motion:no-preference){.icon{transition:background .18s}figure img{transition:filter .3s}figure a:hover img{filter:brightness(1.09)}}
+</style>
+</head>
+<body>
+<header>
+<a href="#watch" class="identity"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0 22 12 30 3 26 14 37 10 28 18 40 20 28 22 37 30 26 26 30 37 22 28 20 40 18 28 10 37 14 26 3 30 12 22 0 20 12 18 3 10 14 14 10 3 18 12Z"/><path fill="#101a21" d="m20 9 1.7 9.3L31 20l-9.3 1.7L20 31l-1.7-9.3L9 20l9.3-1.7Z"/></svg>Casa de Llum</a>
+<nav aria-label="Screening room"><a href="#frames">Stills</a><a href="#research">Archive</a><a href="Credits.html">Credits</a></nav>
+</header>
+<main>
+<section id="watch" aria-label="Sagrada Família">
+<div id="stage">
+<video id="film" controls playsinline preload="metadata" poster="Screen/DH14.jpg" src="Casa_de_Llum_X.mp4" aria-label="Sagrada Família. An animated historical reconstruction with a musical soundtrack and no narration.">Open <a href="Casa_de_Llum_X.mp4">the film</a>.</video>
+<button hidden id="curtain" aria-label="Play the two-minute film"><span class="over">Barcelona &nbsp; 1882 – 2026</span><span class="name">Sagrada<br>Família</span><span class="playline"><span class="icon"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 1.6v14.8l12-7.4Z"/></svg></span> Play film <small>02:00</small></span></button>
+</div>
+<nav id="cues" aria-label="Jump to a chapter">{{CHAPTERS}}</nav>
+</section>
+<section class="intro">
+<div><h1>A city grows around a church.</h1>
+<p>In 1882, a block of stone comes down between two ropes. By 2026, a crane is lifting the last arm of a cross high above Barcelona. Between those two lifts, streets fill the fields around the Sagrada Família and daylight reaches the floor of the nave.</p>
+<p>This two-minute animated reconstruction follows 144 years of work. The last shot imagines the basilica complete.</p></div>
+<div class="files">
+<a href="Casa_de_Llum_4K.mp4">Open the 4K master <small>10-bit HEVC</small><i>↗</i></a>
+<a href="Casa_de_Llum_X.mp4">Open the HD film <small>H.264 · 1080p</small><i>↗</i></a>
+<a href="Credits.html">Film credits <small>Music &amp; sources</small><i>↗</i></a>
+</div>
+</section>
+<section id="frames">
+<div class="chapter"><h2>Selected frames</h2><small>Open in 4K</small></div>
+<div class="gallery">{{GALLERY}}</div>
+</section>
+<section id="research">
+<div class="chapter"><h2>From the archive</h2></div>
+<div class="intro">
+<div><h3>Watch the streets arrive.</h3>
+<p>Start with the <a href="Research/History/gallery.html#aerial/1933/1946">1930s city plan and the 1946 aerial survey</a>. Follow Carrer de la Marina, then compare <a href="Research/History/gallery.html#aerial/1975/1986">1975 with 1986</a>. On the block facing the Nativity façade, you can see where the pond in the final celebration came from.</p></div>
+<div class="files">
+<a href="Research/History/gallery.html#timeline">Historical archive <small>650 records</small><i>↗</i></a>
+<a href="Research/Modern/atlas.html">Photographic atlas <small>137 photographs</small><i>↗</i></a>
+<a href="Research/Survey/README.html">LiDAR survey <small>468,539 points</small><i>↗</i></a>
+<a href="Research/History/visual-evidence.html">A guide to the dates <small>1882 – 2026</small><i>↗</i></a>
+</div>
+</div>
+<p class="note">The dates mark documented milestones and the intervals between them. The camera moves, workers, weather and individual lifts are dramatised. The final Glory façade and skyline are a projection. Historical images in the archive retain their original rights.</p>
+</section>
+</main>
+<footer><span>“The Miracle of Flight” by <a href="https://www.scottbuckley.com.au/">Scott Buckley</a> · edited · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span><a href="#watch">Back to the film ↑</a></footer>
+<script>
+const video=document.getElementById('film'), poster=document.getElementById('curtain'), list=[...document.querySelectorAll('#cues button')];
+function prepare(){
+ video.controls=false;poster.hidden=false;
+}
+function play(t){
+ poster.hidden=true;video.controls=true;
+ if(Number.isFinite(t)) video.currentTime=t;
+ video.play().catch(()=>{video.controls=true;});
+}
+function update(){
+ const x=video.currentTime*24;
+ list.forEach((b,i)=>{
+  const a=+b.dataset.seek,c=i<list.length-1?+list[i+1].dataset.seek:2880;
+  b.style.setProperty('--progress',Math.max(0,Math.min(100,100*(x-a)/(c-a)))+'%');
+  if(x>=a&&x<c)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current');
+ });
+}
+prepare();update();
+poster.addEventListener('click',()=>play(0));
+video.addEventListener('play',()=>{poster.hidden=true;video.controls=true;});
+video.addEventListener('timeupdate',update);
+video.addEventListener('ended',()=>{video.load();prepare();update();});
+document.querySelectorAll('[data-seek]').forEach(b=>b.addEventListener('click',()=>{
+ play((+b.dataset.seek+.04)/24);
+ if(!b.closest('#cues')||video.getBoundingClientRect().top<0)document.querySelector('#watch').scrollIntoView({block:'center'});
+}));
+</script>
+</body>
+</html>

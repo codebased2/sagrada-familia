@@ -1,0 +1,40 @@
+{
+  "size": [
+    2560,
+    1382
+  ],
+  "camera": "13 \u2022 Set peces, un sol cel",
+  "cameraFrame": [
+    [
+      4137.10009765625,
+      144.029541015625
+    ],
+    [
+      4137.1005859375,
+      2419.9879760742188
+    ],
+    [
+      90.90341186523438,
+      2420.000198364258
+    ],
+    [
+      90.90068817138672,
+      144.046142578125
+    ]
+  ],
+  "shot": {
+    "Edit frame": "2314",
+    "MM SS FF": "01:36:09",
+    "Calendar": "2026",
+    "Sequence": "DX13",
+    "Sequence frame": "158",
+    "Film roll": "CX13",
+    "Roll frame": "158",
+    "Scene": "CreuX",
+    "Animation frame": "1293.45863",
+    "Shutter": "0.1329",
+    "Sample limit": "56",
+    "Other exposure": ""
+  },
+  "meshStats": "Scene Collection | 13 \u2022 Set peces, un sol cel | Verts:24,232,990 | Faces:17,886,956 | Tris:29,641,943 | Objects:1/6,404 | Duration: 00:03+23 (Frame 75/95) | Memory: 6.77 GiB | 4.5.17"
+}

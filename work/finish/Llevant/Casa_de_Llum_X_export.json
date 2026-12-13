@@ -1,0 +1,67 @@
+{
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+    {
+      "index": 0,
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "avg_frame_rate": "24/1",
+      "time_base": "1/24000",
+      "start_time": "0.000000",
+      "duration_ts": 2880000,
+      "duration": "120.000000",
+      "bit_rate": "22655005",
+      "nb_frames": "2880"
+    },
+    {
+      "index": 1,
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "avg_frame_rate": "0/0",
+      "time_base": "1/48000",
+      "start_time": "0.000000",
+      "duration_ts": 5760000,
+      "duration": "120.000000",
+      "bit_rate": "316394",
+      "nb_frames": "5626"
+    }
+  ],
+  "chapters": [],
+  "format": {
+    "duration": "120.000000",
+    "size": "344655059"
+  },
+  "sha256": "cf6132b114b8125c03f7c570962201bdcfd67392e3618c99dd6c48f12e5048e5",
+  "score": "K",
+  "roll": "Llevant",
+  "shots": [
+    "DP01",
+    "DP02",
+    "DC02",
+    "DA03",
+    "DR04",
+    "DT05",
+    "DG06",
+    "DV07",
+    "DN08",
+    "DD09",
+    "DM10",
+    "DS11",
+    "DL11",
+    "DW12",
+    "DX13",
+    "DE13",
+    "DH14"
+  ],
+  "head": 0,
+  "nframes": 2880
+}

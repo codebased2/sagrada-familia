@@ -1,0 +1,40 @@
+{
+  "size": [
+    2560,
+    1382
+  ],
+  "camera": "06   Silenci   \u2022   juliol de 1936",
+  "cameraFrame": [
+    [
+      4137.09765625,
+      144.00732421875
+    ],
+    [
+      4137.09765625,
+      2419.9924850463867
+    ],
+    [
+      90.90229034423828,
+      2419.9924850463867
+    ],
+    [
+      90.90210723876953,
+      144.00732421875
+    ]
+  ],
+  "shot": {
+    "Edit frame": "816",
+    "MM SS FF": "00:33:23",
+    "Calendar": "1936",
+    "Sequence": "DG06",
+    "Sequence frame": "12",
+    "Film roll": "EG06",
+    "Roll frame": "12",
+    "Scene": "TaulerG",
+    "Animation frame": "532.86894",
+    "Shutter": "0.2289",
+    "Sample limit": "72",
+    "Other exposure": ""
+  },
+  "meshStats": "Scene Collection | 06   Silenci   \u2022   juliol de 1936 | Verts:1,253,103 | Faces:1,549,675 | Tris:2,270,002 | Objects:1/45 | Duration: 00:02+01 (Frame 6/49) | Memory: 295.0 MiB | 4.5.17"
+}

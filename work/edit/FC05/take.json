@@ -1,0 +1,10 @@
+{
+ "scene": "RoserU",
+ "stem": "FC05",
+ "first": 174,
+ "last": 207,
+ "spp": 48,
+ "batch": 11,
+ "sha256": "e28acc612690d70be62cf5d99d33768ef785ef85d4d81603a60f2b74916a80a7",
+ "plan": "df156155b3428040db398194cca0aa56a525fd227b921098a391a69ee417a746"
+}

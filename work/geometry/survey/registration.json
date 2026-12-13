@@ -1,0 +1,248 @@
+{
+  "author": "Institut Cartogràfic i Geològic de Catalunya (ICGC)",
+  "work": "Territorial LiDAR, third coverage, v3.1",
+  "source_url": "https://www.icgc.cat/en/Geoinformation-and-Maps/Data-and-products/Elevations/Territorial-elevations/Territorial-LiDAR",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "modifications": "Joined the two sheets, clipped a 132 m square around the crossing, rotated into local church axes, and subtracted local reference elevation. PLY RGB values reduced from 16 to 8 bits.",
+  "count": 468539,
+  "source_utc_start": "2022-06-01T12:49:27+00:00",
+  "source_utc_end": "2022-06-01T12:56:17+00:00",
+  "origin_lon_lat": [
+    2.1743496,
+    41.4035891
+  ],
+  "origin_utm_25831": [
+    430986.5217457669,
+    4583889.730048544
+  ],
+  "x_azimuth": 44,
+  "y_azimuth": 314,
+  "z0_m": 32.316098722609716,
+  "street_fit_slope_x": -0.00961730844119826,
+  "street_fit_slope_y": 0.031073025406476384,
+  "street_fit_count": 15157,
+  "street_median_abs_error_m": 0.19362651834253342,
+  "class_counts": {
+    "1": 67770,
+    "2": 21578,
+    "3": 2846,
+    "4": 797,
+    "5": 5542,
+    "6": 38878,
+    "7": 58,
+    "8": 29094,
+    "12": 238689,
+    "75": 6558,
+    "76": 40680,
+    "77": 16049
+  },
+  "files": {
+    "XYZ": "Three columns x y z in local metres, no header.",
+    "PLY": "Binary little endian, local x y z and 8-bit RGB.",
+    "LAZ": "Local point-format 7 sample with 16-bit RGB, intensity, classification and adjusted GPS time. Source return number in source_echo. Pulse counts and scan angles omitted. No map CRS is set, as the coordinates are local.",
+    "NPZ": "Per sheet, x and y are local. Only NPZ z values retain source orthometric elevation."
+  },
+  "sheets": [
+    {
+      "id": "430583",
+      "url": "https://datacloud.icgc.cat/datacloud/lidar-territorial/laz_unzip/full10km4358/lidar-territorial-v3r1-full1km430583-2021-2023.laz",
+      "size": 333836406,
+      "extents": [
+        430999.999,
+        430000.0,
+        4583999.999,
+        4583000.0,
+        196.139,
+        -3.875
+      ],
+      "source_sha256": "98db1d6272f0a04959794f14fbf4be234b4fe1fe4cfdedcfb9333d9450972591",
+      "full_tile_points": 22701992,
+      "creation_date": "2025-08-08",
+      "global_encoding": 1,
+      "point_format": "<PointFormat(8, 4 bytes of extra dims)>",
+      "coord_reference": "EPSG:25831",
+      "block_points": 295582,
+      "block_x": [
+        -65.99962615966797,
+        65.99720764160156
+      ],
+      "block_y": [
+        -65.99913787841797,
+        65.99882507324219
+      ],
+      "block_z": [
+        28.378000259399414,
+        196.13900756835938
+      ]
+    },
+    {
+      "id": "431583",
+      "url": "https://datacloud.icgc.cat/datacloud/lidar-territorial/laz_unzip/full10km4358/lidar-territorial-v3r1-full1km431583-2021-2023.laz",
+      "size": 315354351,
+      "extents": [
+        431999.999,
+        431000.0,
+        4583999.999,
+        4583000.0,
+        192.28300000000002,
+        3.956
+      ],
+      "source_sha256": "d75a969ffd56253683fcb4b3d21da8f8f7c9a1bbc57438c42bd0c2cd3a435179",
+      "full_tile_points": 21904304,
+      "creation_date": "2025-08-08",
+      "global_encoding": 1,
+      "point_format": "<PointFormat(8, 4 bytes of extra dims)>",
+      "coord_reference": "EPSG:25831",
+      "block_points": 172957,
+      "block_x": [
+        -47.6239128112793,
+        65.9998779296875
+      ],
+      "block_y": [
+        -65.99998474121094,
+        45.8739013671875
+      ],
+      "block_z": [
+        28.514999389648438,
+        192.2830047607422
+      ]
+    }
+  ],
+  "aligned": {
+    "description": "Rigid least-squares alignment of ten fruit finials along two opposite nave walls. Z datum inferred from the side-roof level and named bell tower heights. This is a production registration, not a cadastral datum.",
+    "unit": "metres",
+    "source_origin_lon_lat": [
+      2.1743496,
+      41.4035891
+    ],
+    "aligned_origin_lon_lat": [
+      2.1743508043925748,
+      41.40359369115844
+    ],
+    "aligned_origin_height_m": 35.316098722609716,
+    "x_azimuth": 45.02456323412602,
+    "y_azimuth": 315.02456323412605,
+    "raw_to_aligned_column_vector_matrix": [
+      [
+        0.9998401212656525,
+        -0.017881048836282692,
+        0.0,
+        -0.4316445807224589
+      ],
+      [
+        0.017881048836282692,
+        0.9998401212656525,
+        0.0,
+        -0.2895266520884158
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -3.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "raw_offset_xyz": [
+      0.43675261013860334,
+      0.28176210510590494,
+      3.0
+    ],
+    "rotation_deg": 1.0245632341260222,
+    "measured_marks_aligned": [
+      [
+        22.6374,
+        -48.765
+      ],
+      [
+        22.6601,
+        -41.292
+      ],
+      [
+        22.6407,
+        -33.7673
+      ],
+      [
+        22.691,
+        -26.2202
+      ],
+      [
+        22.6356,
+        -18.7393
+      ],
+      [
+        -22.6387,
+        -48.7806
+      ],
+      [
+        -22.5842,
+        -41.2549
+      ],
+      [
+        -22.6374,
+        -33.7399
+      ],
+      [
+        -22.7171,
+        -26.2254
+      ],
+      [
+        -22.6874,
+        -18.7153
+      ]
+    ],
+    "nominal_marks": [
+      [
+        22.5,
+        -48.75
+      ],
+      [
+        22.5,
+        -41.25
+      ],
+      [
+        22.5,
+        -33.75
+      ],
+      [
+        22.5,
+        -26.25
+      ],
+      [
+        22.5,
+        -18.75
+      ],
+      [
+        -22.5,
+        -48.75
+      ],
+      [
+        -22.5,
+        -41.25
+      ],
+      [
+        -22.5,
+        -33.75
+      ],
+      [
+        -22.5,
+        -26.25
+      ],
+      [
+        -22.5,
+        -18.75
+      ]
+    ],
+    "rms_xy_m": [
+      0.15705148153422677,
+      0.024835725958365522
+    ],
+    "mean_half_spacing_m": 22.65296602711776
+  }
+}

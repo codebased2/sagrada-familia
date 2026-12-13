@@ -1,0 +1,21 @@
+* text=auto
+*.csv -text
+*.jsonl -text
+*.mp4 binary
+*.blend binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.laz binary
+*.ply binary
+*.xyz -text
+*.npy binary
+*.ttf binary
+*.obj -text
+*.sl -text
+work/render/** linguist-generated=true
+work/edit/** linguist-generated=true
+work/type/** linguist-generated=true
+outputs/Research/** linguist-generated=true
+docs/assets/* linguist-generated=true
+

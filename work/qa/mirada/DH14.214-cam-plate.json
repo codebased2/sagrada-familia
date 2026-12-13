@@ -1,0 +1,40 @@
+{
+  "size": [
+    2560,
+    1382
+  ],
+  "camera": "14 \u2022 Mallorca, una sola mirada",
+  "cameraFrame": [
+    [
+      4137.17724609375,
+      143.9755859375
+    ],
+    [
+      4137.181640625,
+      2419.9777069091797
+    ],
+    [
+      90.9375228881836,
+      2419.965492248535
+    ],
+    [
+      90.9246826171875,
+      143.973388671875
+    ]
+  ],
+  "shot": {
+    "Edit frame": "2702",
+    "MM SS FF": "01:52:13",
+    "Calendar": "Interpretation",
+    "Sequence": "DH14",
+    "Sequence frame": "214",
+    "Film roll": "FK14",
+    "Roll frame": "214",
+    "Scene": "RamblesU",
+    "Animation frame": "1377.91388",
+    "Shutter": "0.1215",
+    "Sample limit": "56",
+    "Other exposure": ""
+  },
+  "meshStats": "Scene Collection | 14 \u2022 Mallorca, una sola mirada | Verts:32,381,806 | Faces:27,989,239 | Tris:40,969,637 | Objects:1/7,215 | Duration: 00:05+11 (Frame 68/131) | Memory: 7.46 GiB | 4.5.17"
+}

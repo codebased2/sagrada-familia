@@ -1,0 +1,10 @@
+{
+ "scene": "RoserR",
+ "stem": "DR04",
+ "first": 1,
+ "last": 145,
+ "spp": 48,
+ "batch": 19,
+ "sha256": "8106b7137e4c6fddece9474abaae5accb9fbb140463739bf05c9506afde3c9dc",
+ "plan": "2351f7a0f342fd822a8b13bba9a9946edbad065322df374e7de38f5358df992f"
+}

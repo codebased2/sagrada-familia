@@ -1,0 +1,9 @@
+import json,csv
+from pathlib import Path
+ref='https://publicacions.iec.cat/repository/pdf/00000331/00000093.pdf#page=29'
+rows=[]
+for place,stone,n,count in [('Aisles','Montjuïc sandstone',6,8),('Central nave','Granite',8,8),('Outer crossing','Basalt',10,8),('Centre of crossing','Porphyry',12,4)]:
+ rows.append({'area':place,'count_in_area':count,'stone':stone,'base_vertices':n,'inscribed_diameter_m':round(n*.175,3),'shaft_m':round(1.75*n,3),'foot_m':round(n*.1,3),'interval_1_m':n,'interval_2_m':n*.5,'interval_3_m':n*.25,'derived_rotation_degrees_per_metre':round(90./n**2,8),'source_url':ref})
+with open('data/columns.csv','w',newline='') as f:
+ w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
+Path('data/columns.json').write_text(json.dumps({'source':'Jordi Faulí i Oller, La columna d’Antoni Gaudí per a la Sagrada Família, Institut d’Estudis Catalans, 2019, PDF pages 24–30, 34','notes':['Counts apply only to the named zone. The six-vertex type also occurs ten times in the apse. The eight-vertex type also occurs four times in the transepts and ten times in the apse.','The diameter is that of the inscribed cylinder, measured across the roots of the flutes. Tips extend beyond it. Heights are measured from the foot of the helical shaft.','The rotation rate is calculated by placing the first pair of opposite sweeps a quarter of a base pitch apart from the starting profile in each direction. The nave value is given explicitly in the source.','Use the common volume of clockwise and anticlockwise sweeps. Start each phase from the combined profile that terminates the previous one. The upper branches often invert this construction.','The text lists 92 top flutes at the centre of the crossing. Three pure doublings of twelve would imply 96. No exact terminal count is prescribed here.'],'types':rows},ensure_ascii=False,indent=2))

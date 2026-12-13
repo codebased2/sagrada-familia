@@ -1,0 +1,15 @@
+{
+  "width": 3840,
+  "height": 2160,
+  "pix_fmt": "yuv420p10le",
+  "avg_frame_rate": "24/1",
+  "duration": "6.041667",
+  "nb_read_frames": "145",
+  "sha256": "67c6df9c938f46aea6112628b6794262044ace7b78c2af8b4036a97eb383f853",
+  "first": 1,
+  "last": 145,
+  "scene": "DR04",
+  "original_start": 441,
+  "face": "F",
+  "supporting_type": 77
+}

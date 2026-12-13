@@ -1,0 +1,5 @@
+color_2010_400.jpg	https://geoserveis.icgc.cat/servei/catalunya/orto-territorial/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ortofoto_color_2010&CRS=EPSG%3A25831&BBOX=430587%2C4583494%2C431387%2C4584294&WIDTH=2400&HEIGHT=2400&STYLES=&FORMAT=image%2Fjpeg
+10cm_color_2020_200.jpg	https://geoserveis.icgc.cat/servei/catalunya/orto-territorial/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ortofoto_10cm_color_2020&CRS=EPSG%3A25831&BBOX=430787%2C4583694%2C431187%2C4584094&WIDTH=4000&HEIGHT=4000&STYLES=&FORMAT=image%2Fjpeg
+bcn.zip	https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/08/08900-BARCELONA/A.ES.SDGC.BU.08900.zip
+portals.zip	https://www.catastro.hacienda.gob.es/INSPIRE/Addresses/08/08900-BARCELONA/A.ES.SDGC.AD.08900.zip
+color_2025_5400.jpg	https://geoserveis.icgc.cat/servei/catalunya/orto-territorial/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ortofoto_color_2025&CRS=EPSG%3A25831&BBOX=425587%2C4578494%2C436387%2C4589294&WIDTH=4096&HEIGHT=4096&STYLES=&FORMAT=image%2Fjpeg

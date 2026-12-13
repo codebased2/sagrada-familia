@@ -1,0 +1,11 @@
+#!/bin/bash
+set -eu
+cd /opt/llum
+export CUDA_VISIBLE_DEVICES="$1"
+shift
+export OPENBLAS_NUM_THREADS=1
+export MKL_NUM_THREADS=1
+export OMP_NUM_THREADS=5
+export CASA_COMPUTE="${CASA_COMPUTE:-denoise}"
+exec ./apps/blender --background --factory-startup --disable-autoexec -t "${THREADS:-12}" --python-exit-code 1 --python "$PWD/src/optic.py" -- "$@"
+

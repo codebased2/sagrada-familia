@@ -1,0 +1,10 @@
+from PIL import Image,ImageDraw
+exec('def tile'+open('sample.py').read().split('def tile')[1].split("tile('overview'")[0])
+tile('first17',range(397,414),400,4)
+tile('upper',range(438,458),420,4)
+tile('raises',range(458,478),420,4)
+tile('tip',range(478,502),420,4)
+tile('last',range(504,520),410,4,crop=(480,0,840,370))
+tile('park',range(504,520),370,4,crop=(703,126,1113,439))
+tile('stage',range(427,439),550,3,crop=(0,100,883,809))
+tile('brace',range(407,431),370,4,crop=(440,225,967,680))

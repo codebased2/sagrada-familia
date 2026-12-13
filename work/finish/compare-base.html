@@ -1,0 +1,140 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Casa de Llum · Film and Blender</title><style>
+:root{color-scheme:dark;--t:#f4f0e8;--a:#edc38a;--m:#aaa8a2;--edge:#333433;--gap:clamp(16px,2.6vw,54px);--mono:"Berkeley Mono","SFMono-Regular",Menlo,monospace}
+*{box-sizing:border-box}
+html{background:#101111;color:var(--t);font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;font-size:14px}
+body{margin:0;letter-spacing:-.01em}
+button,a{font:inherit;color:inherit;cursor:pointer;transition:background-color .16s,color .16s,border-color .16s;touch-action:manipulation}
+a{text-decoration:none}button{padding:0;border:0;background:transparent}
+button:focus-visible,a:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--a);outline-offset:4px}
+.wrap{width:calc(100vw - 2 * var(--gap));max-width:1880px;margin:auto}
+header,nav,.controls,.info,.metadata,.arrows,.pics,.actions{display:flex;align-items:center}
+header{min-height:76px;justify-content:space-between;gap:15px;flex-wrap:wrap;padding:14px 0}
+.brand{display:flex;align-items:baseline;gap:16px;white-space:nowrap}
+.brand b{font-weight:400;font-family:Georgia,serif;letter-spacing:-.045em;font-size:26px}
+.brand span,small,.small,.stamp{font-family:var(--mono);font-weight:400;font-size:11px;letter-spacing:.1em;color:var(--m);text-transform:uppercase}
+.brand span{color:var(--a);font-size:10px}.controls{gap:clamp(12px,2vw,28px)}
+nav{border:1px solid #424241;border-radius:5px;padding:3px;gap:2px}
+nav button{padding:7px 13px;font-size:13px;border-radius:3px;color:#bcbcb9}
+nav button:hover{color:#fff;background:#292929}
+nav button[aria-pressed=true]{background:#e6e2d9;color:#171918}
+.link{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:450}
+.link:hover{color:var(--a)}.link svg{width:15px;height:15px}
+section{margin:auto;max-width:min(100%,max(58vw,calc((100svh - 257px) * 16 / 9)))}
+#stage{width:100%;aspect-ratio:16/9;position:relative;isolation:isolate;overflow:hidden;background:#1a1b1b;--cut:48%;user-select:none;cursor:ew-resize;touch-action:pan-y pinch-zoom}
+#stage img{display:block;position:absolute;inset:0;object-fit:contain;height:100%;width:100%;pointer-events:none}
+#clay{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+#stage[data-mode="app"] #clay,#stage[data-mode="app"] #final,#stage:not([data-mode="app"]) #window,#stage:not([data-mode="split"]) #divider{display:none}
+#stage[data-mode="app"]{cursor:default;background:#1e1e1e}
+#divider{position:absolute;width:2px;top:0;bottom:0;left:var(--cut);transform:translateX(-50%);background:rgba(255,251,237,.88);box-shadow:0 0 4px #0005}
+#divider span{display:grid;place-items:center;position:absolute;left:50%;top:50%;width:42px;height:42px;border:1.5px solid #f8f6ed;border-radius:50%;background:rgb(17 16 14 / 75%);transform:translate(-50%,-50%);color:white;box-shadow:0 2px 12px #0003}
+#divider svg{display:block;width:24px}
+.info{justify-content:space-between;margin:20px 0;gap:14px;flex-wrap:wrap}
+.metadata,.arrows,.actions{gap:15px}
+#title{font-size:clamp(19px,1.9vw,29px);font-family:Georgia,serif;margin:0 0 5px;font-weight:400;letter-spacing:-.035em}
+#no{color:var(--a);padding-right:12px;border-right:1px solid #53534f;display:inline-block;line-height:34px;font-size:14px;font-family:var(--mono)}
+#caption{font-size:13px;color:var(--m)}
+.actions{gap:20px;flex-wrap:wrap}
+.arrows{gap:6px}
+.arrows button{width:36px;height:36px;background:#171817;border:1px solid #414340;display:grid;place-items:center;border-radius:50%}
+.arrows button:hover{background:#40403e}
+.arrows svg{width:17px}
+#strip{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:7px;padding:6px 3px}
+#strip button{position:relative;aspect-ratio:16/9;min-width:0;display:block;outline-offset:2px}
+#strip img{display:block;width:100%;height:auto;opacity:.7;transition:opacity .15s}
+#strip button:hover img,#strip button[aria-current=true] img{opacity:1}
+#strip button[aria-current=true]{outline:1.5px solid var(--a);outline-offset:2px}
+.legend{font:11px var(--mono);color:var(--m);display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;margin:16px 0 24px;line-height:1.5}
+details{margin:0 0 34px;border-top:1px solid var(--edge);padding:14px 0;font-size:13px;color:#c1bfba}
+summary{cursor:pointer;width:max-content;color:#ccc9c3}
+dl{margin-top:20px;display:grid;grid-template-columns:repeat(4,1fr);gap:17px 12px}
+dt{font:10px var(--mono);color:var(--m);letter-spacing:.09em;text-transform:uppercase;margin-bottom:7px}
+dd{font:13px var(--mono);margin:0;color:var(--t)}
+details p{max-width:850px;line-height:1.6;font-size:14px}details a{color:var(--a)}
+@media(max-width:980px){.brand span{display:none}.actions{gap:13px}.link{font-size:12px}#strip{grid-template-columns:repeat(6,1fr);gap:9px}dl{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:750px){header{gap:12px;padding:19px 0 14px}.brand b{font-size:23px}.controls{display:contents}.controls nav{order:2;flex:1 0 100%;justify-content:space-between}.controls nav button{flex:1;padding:7px 5px}#divider span{width:32px;height:32px}#divider svg{width:19px}#strip{grid-template-columns:repeat(4,1fr);gap:9px}.info{display:block;margin:15px 0}.actions{margin:14px 0;gap:16px}.arrows{margin-left:auto}#caption{font-size:12px}.metadata{gap:10px}#timehint{display:none}dl{grid-template-columns:100%}.legend{margin-bottom:16px}}
+@media(max-width:390px){.link{font-size:12px}.actions{gap:12px}.arrows button{width:30px;height:30px}}
+</style></head>
+<body><svg width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="go" viewBox="0 0 20 20"><path d="M4 16 15.5 4.5M5 4.5h10.5V15" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+<symbol id="prev" viewBox="0 0 20 20"><path d="M13 4 7 10l6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol></defs></svg>
+<div class="wrap"><header>
+<a class="brand" href="Compare.html"><b>Casa de Llum</b><span>Sagrada Família</span></a>
+<div class="controls"><nav aria-label="View">
+<button data-mode="mesh">Solid</button><button data-mode="split" aria-pressed="true">Compare</button><button data-mode="film">Film</button><button data-mode="app">Blender</button>
+</nav><a class="link" href="Sources.html">Archive<svg><use href="#go"/></svg></a></div></header>
+<main><section>
+<div id="stage" data-mode="split" role="slider" tabindex="0" aria-label="Blender solid view on the left, final film on the right" aria-valuemin="0" aria-valuemax="100" aria-valuenow="48">
+<img id="final" alt="" draggable="false"><img id="clay" alt="" draggable="false"><img id="window" alt="" draggable="false">
+<div id="divider"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8 4 12l4 4m8-8 4 4-4 4"/></svg></span></div>
+</div>
+<div class="info"><div class="metadata" aria-live="polite"><span id="no"></span><div><h1 id="title"></h1><div id="caption"></div></div></div>
+<div class="actions"><a id="getfilm" class="link" target="_blank">4K still<svg><use href="#go"/></svg></a><a id="getapp" class="link" target="_blank">Screenshot<svg><use href="#go"/></svg></a><a id="getmask" class="link" target="_blank">Solid<svg><use href="#go"/></svg></a>
+<div class="arrows"><button aria-label="Previous frame" id="back"><svg><use href="#prev"/></svg></button><button aria-label="Next frame" id="next"><svg style="transform:rotate(180deg)"><use href="#prev"/></svg></button></div></div></div>
+<div id="strip" aria-label="Choose a still"></div>
+<div class="legend"><span id="hint">Drag to compare the viewport with the finished film.</span><span id="timehint">← → &nbsp;Change shot</span></div>
+<details><summary>Camera and scene details</summary>
+<dl id="data"></dl><p>These are 3D reconstructions. The epilogue imagines the finished basilica. Each film still comes from the 4K Cycles sequence before the titles were added. The solid view is cropped to the camera frame from Blender’s viewport. The screenshot includes Blender’s menus, timeline and scene hierarchy.</p><p>The object counts reflect Blender’s viewport at the time of capture. Timecodes use 24 frames per second. <a href="Sources.html">Browse the historical references ↗</a></p>
+</details>
+</section></main></div>
+<script>
+const shots=__SHOTS__
+const by=id=>document.getElementById(id),stage=by('stage'),strip=by('strip')
+const modes=[...document.querySelectorAll('nav button')]
+let index=0,dragging=false,mode='split',percent=48,serial=0
+const url=x=>x.split('/').map(encodeURIComponent).join('/')
+function slide(x){
+ percent=Math.max(0,Math.min(100,x))
+ stage.style.setProperty('--cut',percent+'%')
+ stage.setAttribute('aria-valuenow',Math.round(percent))
+}
+function show(next){
+ mode=next;stage.dataset.mode=mode
+ modes.forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===mode))
+ if(mode==='split')slide(percent<2||percent>98?48:percent)
+ if(mode==='film')slide(0)
+ if(mode==='mesh')slide(100)
+ by('hint').textContent=({split:'Drag to compare the viewport with the finished film.',app:'The original Blender window, in solid shading.',mesh:'Blender’s solid view through the scene camera.',film:'A 4K frame from the film without lettering.'})[mode]
+ stage.setAttribute('role',mode==='app'?'img':'slider')
+}
+function select(i){
+ const curr=++serial
+ index=(i+shots.length)%shots.length
+ const r=shots[index]
+ const imgs=['final','mask','blender'].map(key=>{let im=new Image();im.src=url(r[key]);return im})
+ Promise.all(imgs.map(im=>im.decode())).then(()=>{
+ if(curr!==serial)return
+ by('final').src=imgs[0].src;by('clay').src=imgs[1].src;by('window').src=imgs[2].src
+ by('no').textContent=r.idx
+ by('title').textContent=r.title
+ by('caption').textContent=r.year+'   ·   '+r.desc
+ by('getfilm').href=url(r.final);by('getapp').href=url(r.blender);by('getmask').href=url(r.mask)
+ by('data').replaceChildren()
+ for(let [key,v] of [['Timecode',r.time],['Blender file',r.scene+'.blend'],['Scene frame',r.frame],['Camera',r.camera],['Edit frame',r.edit],['Vertices',r.verts],['Faces',r.faces],['Triangles',r.tris]]){
+ let item=document.createElement('div'),dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=key;dd.textContent=v;item.append(dt,dd);by('data').append(item)}
+ ;[...strip.children].forEach((b,z)=>b.setAttribute('aria-current',z===index))
+ if(location.hash!=='#'+r.idx)location.hash=r.idx
+ }).catch(()=>{if(curr===serial)by('hint').textContent='Keep the image folders beside this page to load the comparison.'})
+}
+shots.forEach((r,i)=>{let b=document.createElement('button'),p=document.createElement('img')
+ b.title=r.title;b.setAttribute('aria-label',r.title);p.src=r.thumb;p.alt='';b.appendChild(p);b.onclick=()=>select(i);strip.appendChild(b)})
+modes.forEach(b=>b.onclick=()=>show(b.dataset.mode))
+by('next').onclick=()=>select(index+1);by('back').onclick=()=>select(index-1)
+function move(e){let r=stage.getBoundingClientRect();slide((e.clientX-r.left)/r.width*100)}
+stage.onpointerdown=e=>{if(mode==='app')return;show('split');dragging=true;stage.setPointerCapture(e.pointerId);move(e)}
+stage.onpointermove=e=>{if(dragging)move(e)}
+stage.onlostpointercapture=()=>dragging=false
+stage.onpointerup=()=>dragging=false
+stage.ondblclick=()=>{show('split');slide(50)}
+window.onkeydown=e=>{if(e.altKey||e.ctrlKey||e.metaKey)return
+ if(!['ArrowRight','ArrowLeft','Home','End','Escape'].includes(e.key))return
+ if(e.key==='Escape'){show('split');slide(48);return}
+ const d=e.key==='ArrowLeft'?-1:1
+ if(e.target===stage&&mode!=='app'){show('split');slide(e.key==='Home'?0:e.key==='End'?100:percent+d*(e.shiftKey?10:2))}
+ else select(e.key==='Home'?0:e.key==='End'?shots.length-1:index+d)
+ e.preventDefault()
+}
+const fromHash=()=>Math.max(0,shots.findIndex(a=>'#'+a.idx===location.hash))
+window.onhashchange=()=>{if(fromHash()!==index)select(fromHash())}
+select(fromHash());show('split')
+</script></body></html>

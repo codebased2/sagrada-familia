@@ -1,0 +1,183 @@
+[
+  {
+    "key": "DP01",
+    "title": "The first stone",
+    "start": 1,
+    "count": 98,
+    "period": "1882",
+    "scenes": [
+      "01_Lloses"
+    ]
+  },
+  {
+    "key": "DP02",
+    "title": "The crypt",
+    "start": 99,
+    "count": 83,
+    "period": "1883–1884",
+    "scenes": [
+      "PeoE"
+    ]
+  },
+  {
+    "key": "DC02",
+    "title": "The vaults",
+    "start": 182,
+    "count": 114,
+    "period": "1884–1889",
+    "scenes": [
+      "TerrersE"
+    ]
+  },
+  {
+    "key": "DA03",
+    "title": "The apse",
+    "start": 296,
+    "count": 146,
+    "period": "1889–1893",
+    "scenes": [
+      "MargesE"
+    ]
+  },
+  {
+    "key": "DR04",
+    "title": "The Nativity façade",
+    "start": 442,
+    "count": 145,
+    "period": "1893–1910",
+    "scenes": [
+      "CarroU",
+      "BogieU",
+      "RoserR"
+    ]
+  },
+  {
+    "key": "DT05",
+    "title": "Four bells",
+    "start": 587,
+    "count": 218,
+    "period": "1910–1934",
+    "scenes": [
+      "RoserR",
+      "RoserU"
+    ]
+  },
+  {
+    "key": "DG06",
+    "title": "The workshop",
+    "start": 805,
+    "count": 94,
+    "period": "1936",
+    "scenes": [
+      "TaulerG"
+    ]
+  },
+  {
+    "key": "DV07",
+    "title": "The Passion façade",
+    "start": 899,
+    "count": 235,
+    "period": "1954–1977",
+    "scenes": [
+      "PassioP"
+    ]
+  },
+  {
+    "key": "DN08",
+    "title": "The nave rises",
+    "start": 1134,
+    "count": 294,
+    "period": "1978–2009",
+    "scenes": [
+      "NausT",
+      "PasseresS",
+      "DauratG"
+    ]
+  },
+  {
+    "key": "DD09",
+    "title": "The dedication",
+    "start": 1428,
+    "count": 147,
+    "period": "2010",
+    "scenes": [
+      "09_Dedicacio"
+    ]
+  },
+  {
+    "key": "DM10",
+    "title": "Stained glass",
+    "start": 1575,
+    "count": 145,
+    "period": "2014",
+    "scenes": [
+      "10_Vitralls",
+      "RosassaN"
+    ]
+  },
+  {
+    "key": "DS11",
+    "title": "The star of Mary",
+    "start": 1720,
+    "count": 292,
+    "period": "2016–2021",
+    "scenes": [
+      "SerenaM"
+    ]
+  },
+  {
+    "key": "DL11",
+    "title": "The lion of Mark",
+    "start": 2012,
+    "count": 74,
+    "period": "2022",
+    "scenes": [
+      "MarbreU"
+    ]
+  },
+  {
+    "key": "DW12",
+    "title": "Hand to stone",
+    "start": 2086,
+    "count": 71,
+    "period": "2024",
+    "scenes": [
+      "CotaM"
+    ]
+  },
+  {
+    "key": "DX13",
+    "title": "Seven lifts",
+    "start": 2157,
+    "count": 218,
+    "period": "2025–2026",
+    "scenes": [
+      "CreuV",
+      "CreuW",
+      "CreuX"
+    ]
+  },
+  {
+    "key": "DE13",
+    "title": "The celebration",
+    "start": 2375,
+    "count": 114,
+    "period": "2026",
+    "scenes": [
+      "EstanyR"
+    ]
+  },
+  {
+    "key": "DH14",
+    "title": "A vision of completion",
+    "start": 2489,
+    "count": 392,
+    "period": "Epilogue",
+    "scenes": [
+      "14_Gloria",
+      "CaliuQ",
+      "RamblesQ",
+      "RamblesU"
+    ]
+  }
+]

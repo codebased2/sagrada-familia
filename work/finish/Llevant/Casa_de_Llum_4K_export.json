@@ -1,0 +1,135 @@
+{
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+    {
+      "index": 0,
+      "codec_name": "hevc",
+      "codec_type": "video",
+      "width": 3840,
+      "height": 2160,
+      "pix_fmt": "yuv420p10le",
+      "color_space": "bt709",
+      "color_transfer": "iec61966-2-1",
+      "color_primaries": "bt709",
+      "avg_frame_rate": "24/1",
+      "time_base": "1/24000",
+      "start_time": "0.000000",
+      "duration_ts": 2880000,
+      "duration": "120.000000",
+      "bit_rate": "105956265",
+      "nb_frames": "2880"
+    },
+    {
+      "index": 1,
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "avg_frame_rate": "0/0",
+      "time_base": "1/48000",
+      "start_time": "0.000000",
+      "duration_ts": 5760000,
+      "duration": "120.000000",
+      "bit_rate": "316394",
+      "nb_frames": "5626"
+    },
+    {
+      "index": 2,
+      "codec_name": "bin_data",
+      "codec_type": "data",
+      "avg_frame_rate": "0/0",
+      "time_base": "1/1000",
+      "start_time": "0.000000",
+      "duration_ts": 120000,
+      "duration": "120.000000",
+      "bit_rate": "26",
+      "nb_frames": "11"
+    }
+  ],
+  "chapters": [
+    {
+      "id": 0,
+      "start_time": "0.000000",
+      "end_time": "12.292000"
+    },
+    {
+      "id": 1,
+      "start_time": "12.292000",
+      "end_time": "18.375000"
+    },
+    {
+      "id": 2,
+      "start_time": "18.375000",
+      "end_time": "33.500000"
+    },
+    {
+      "id": 3,
+      "start_time": "33.500000",
+      "end_time": "37.417000"
+    },
+    {
+      "id": 4,
+      "start_time": "37.417000",
+      "end_time": "47.208000"
+    },
+    {
+      "id": 5,
+      "start_time": "47.208000",
+      "end_time": "59.458000"
+    },
+    {
+      "id": 6,
+      "start_time": "59.458000",
+      "end_time": "71.625000"
+    },
+    {
+      "id": 7,
+      "start_time": "71.625000",
+      "end_time": "89.833000"
+    },
+    {
+      "id": 8,
+      "start_time": "89.833000",
+      "end_time": "98.917000"
+    },
+    {
+      "id": 9,
+      "start_time": "98.917000",
+      "end_time": "103.667000"
+    },
+    {
+      "id": 10,
+      "start_time": "103.667000",
+      "end_time": "120.000000"
+    }
+  ],
+  "format": {
+    "duration": "120.000000",
+    "size": "1594154882"
+  },
+  "sha256": "6543db2b3350d619ff2468cc0b6b6f5083b6d806b37f33a7f4e319f628314965",
+  "score": "K",
+  "roll": "Llevant",
+  "shots": [
+    "DP01",
+    "DP02",
+    "DC02",
+    "DA03",
+    "DR04",
+    "DT05",
+    "DG06",
+    "DV07",
+    "DN08",
+    "DD09",
+    "DM10",
+    "DS11",
+    "DL11",
+    "DW12",
+    "DX13",
+    "DE13",
+    "DH14"
+  ],
+  "head": 0,
+  "nframes": 2880
+}

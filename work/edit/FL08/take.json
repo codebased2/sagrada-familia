@@ -1,0 +1,10 @@
+{
+ "scene": "NausT",
+ "stem": "FL08",
+ "first": 109,
+ "last": 183,
+ "spp": 48,
+ "batch": 15,
+ "sha256": "c1897bdbc8c3f30e0cf689d8c9e6a11f3a9439b9dcddaebf68f0b9dadbe93bb6",
+ "plan": "2fec63ca21aef2949cd620c233cb10b5711d14b39a2828b50c3831aeeee31ebd"
+}

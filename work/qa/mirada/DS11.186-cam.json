@@ -1,0 +1,40 @@
+{
+  "size": [
+    2560,
+    1382
+  ],
+  "camera": "11 \u2022 Estel de Maria, 2021",
+  "cameraFrame": [
+    [
+      4137.10302734375,
+      144.00048828125
+    ],
+    [
+      4137.1005859375,
+      2420.0113677978516
+    ],
+    [
+      90.90386199951172,
+      2420.0092849731445
+    ],
+    [
+      90.89732360839844,
+      144.00048828125
+    ]
+  ],
+  "shot": {
+    "Edit frame": "1905",
+    "MM SS FF": "01:19:08",
+    "Calendar": "2021",
+    "Sequence": "DS11",
+    "Sequence frame": "186",
+    "Film roll": "ET11",
+    "Roll frame": "186",
+    "Scene": "SerenaM",
+    "Animation frame": "1081.04079",
+    "Shutter": "0.1121",
+    "Sample limit": "56",
+    "Other exposure": ""
+  },
+  "meshStats": "Scene Collection | 11 \u2022 Estel de Maria, 2021 | Verts:21,835,849 | Faces:15,376,064 | Tris:25,976,276 | Objects:1/6,488 | Duration: 00:04+07 (Frame 69/103) | Memory: 5.72 GiB | 4.5.17"
+}

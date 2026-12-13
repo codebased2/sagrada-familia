@@ -1,0 +1,10 @@
+{
+ "scene": "EstanyR",
+ "stem": "DE13",
+ "first": 1,
+ "last": 114,
+ "spp": 64,
+ "batch": 15,
+ "sha256": "d66201133aade5c40df764e63f2fadd34040632b79f747e47edd0043c5c2bcda",
+ "plan": "b3deb88c60e7315314264b25fb66d9b9714e0a8eb33fd3ae5c46e93ac87de213"
+}

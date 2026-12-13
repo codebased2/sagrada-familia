@@ -1,0 +1,33 @@
+import subprocess as sp,sys,concurrent.futures
+from pathlib import Path
+from PIL import Image,ImageDraw,ImageFont
+targets={'DH14':[51,85,100,116,130,146,158,169,178,190,204,214,226,235,243,254,265,276,288,299],
+'DE13':[28,48,58,68,76,81,86,92,97,102,108,113],
+'DD09':[7,22,44,65,81,109,123,141],
+'DM10':[8,28,41,58,80,95,110,136],
+'DS11':[29,64,113,146,169,186,203,216,233,250,267,283],
+'DX13':[17,46,80,92,115,131,147,153,158,167,186,204],
+'DT05':[9,39,89,121,138,153,164,179,189,197,206,215],
+'DR04':[12,24,36,57,71,96,119,134],
+'DA03':[32,87,105,137],
+'DV07':[30,65,98,133,160,187,210,227],
+'DN08':[153,172,185,201,223,238,265,284],
+'DC02':[27,49,79,110],
+'DP02':[11,42,56,78],
+'DG06':[1,12,19,27,39,46,53,89],
+'DL11':[8,21,35,60],'DW12':[8,27,49,68]}
+def job(k):
+ p=Path('qa/mirada')
+ f=Path('finish/Llevant')/(k+'.mp4')
+ w,h=392,220
+ res=sp.check_output(['ffmpeg','-nostdin','-loglevel','error','-threads','4','-i',str(f),'-filter_threads','4','-vf',"select='"+'+'.join('eq(n,%d)'%(i-1) for i in targets[k])+f"',scale={w}:{h}:flags=area:in_color_matrix=bt709,format=rgb24",'-fps_mode','passthrough','-f','rawvideo','pipe:1'])
+ assert len(res)==3*w*h*len(targets[k])
+ sheet=Image.new('RGB',(4*w,(h+21)*(len(targets[k])//4)),(14,16,17));d=ImageDraw.Draw(sheet)
+ ft=ImageFont.truetype('/System/Library/Fonts/Helvetica.ttc',15)
+ for i,n in enumerate(targets[k]):
+    offs=(i%4*w,i//4*(h+21))
+    sheet.paste(Image.frombytes('RGB',(w,h),res[3*w*h*i:3*w*h*(i+1)]),offs)
+    d.text((offs[0]+8,offs[1]+h+2),f'{k}  {n}',fill='white',font=ft)
+ sheet.save(p/(k+'.jpg'),quality=92)
+ print(k,flush=True)
+with concurrent.futures.ThreadPoolExecutor(max_workers=3) as ex:list(ex.map(job,targets))

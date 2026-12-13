@@ -1,0 +1,3581 @@
+{
+ "Anvil_Hit1_v1_Sum.wav__Anvil_Hit1_v1_Sum.wav": {
+  "group": "anvil",
+  "approx": null,
+  "vel": 1,
+  "duration": 1.6859,
+  "rms": -67.27,
+  "crest": -54.82,
+  "peak": -42.13999938964844,
+  "onset": 0.0,
+  "rise": 0.0,
+  "time": 0.016
+ },
+ "BDrumNewhit_v2_rr1_Sum.wav__BDrumNewhit_v2_rr1_Sum.wav": {
+  "group": "drum",
+  "approx": null,
+  "vel": 1,
+  "duration": 1.5962,
+  "rms": -41.15,
+  "crest": -24.35,
+  "peak": -22.190000534057617,
+  "onset": 0.0,
+  "rise": 0.004,
+  "time": 0.032
+ },
+ "BrakeDrum1_Hammer_v1_Sum.wav__BrakeDrum1_Hammer_v1_Sum.wav": {
+  "group": "brakedrum",
+  "approx": null,
+  "vel": 1,
+  "duration": 1.71,
+  "rms": -47.88,
+  "crest": -35.07,
+  "peak": -21.700000762939453,
+  "onset": 0.0,
+  "rise": 0.0,
+  "time": 0.032
+ },
+ "Cello_Section__spic_A2_v1_RR1.wav": {
+  "group": "pizz",
+  "approx": 57,
+  "vel": 1,
+  "duration": 1.5925,
+  "rms": -41.54,
+  "crest": -31.34,
+  "peak": -24.399999618530273,
+  "onset": 0.008,
+  "rise": 0.04,
+  "time": 0.12,
+  "peaks": [
+   221.75,
+   217.5,
+   658.25,
+   439.25,
+   215.25
+  ],
+  "tuning": 5.19
+ },
+ "Cello_Section__spic_B1_v1_RR1.wav": {
+  "group": "pizz",
+  "approx": 47,
+  "vel": 1,
+  "duration": 1.7391,
+  "rms": -39.98,
+  "crest": -29.58,
+  "peak": -21.579999923706055,
+  "onset": 0.008,
+  "rise": 0.048,
+  "time": 0.128,
+  "peaks": [
+   122.25,
+   130.75,
+   247.5,
+   372.25,
+   150.75
+  ],
+  "tuning": -12.08
+ },
+ "Cello_Section__spic_B3_v1_RR1.wav": {
+  "group": "pizz",
+  "approx": 71,
+  "vel": 1,
+  "duration": 1.5298,
+  "rms": -41.32,
+  "crest": -31.57,
+  "peak": -21.329999923706055,
+  "onset": 0.004,
+  "rise": 0.036,
+  "time": 0.076,
+  "peaks": [
+   493.25,
+   489.25
+  ],
+  "tuning": 0.01
+ },
+ "Cello_Section__spic_C1_v1_RR1.wav": {
+  "group": "pizz",
+  "approx": 36,
+  "vel": 1,
+  "duration": 3.1214,
+  "rms": -43.03,
+  "crest": -28.34,
+  "peak": -23.760000228881836,
+  "onset": 0.008,
+  "rise": 0.052,
+  "time": 0.084,
+  "peaks": [
+   129.75,
+   197.25
+  ],
+  "tuning": -8.42
+ },
+ "Cello_Section__spic_C3_v1_RR1.wav": {
+  "group": "pizz",
+  "approx": 60,
+  "vel": 1,
+  "duration": 1.5089,
+  "rms": -41.49,
+  "crest": -31.34,
+  "peak": -19.059999465942383,
+  "onset": 0.0,
+  "rise": 0.028,
+  "time": 0.124,
+  "peaks": [
+   261.5,
+   257.5,
+   526.0,
+   199.75,
+   785.5
+  ],
+  "tuning": 2.41
+ },
+ "Cello_Section__spic_D2_v1_RR1.wav": {
+  "group": "pizz",
+  "approx": 50,
+  "vel": 1,
+  "duration": 1.4889,
+  "rms": -40.18,
+  "crest": -29.92,
+  "peak": -21.959999084472656,
+  "onset": 0.008,
+  "rise": 0.032,
+  "time": 0.132,
+  "peaks": [
+   293.5,
+   146.5,
+   142.25,
+   290.25,
+   151.75
+  ],
+  "tuning": -5.88
+ },
+ "Cello_Section__spic_D4_v1_RR1.wav": {
+  "group": "pizz",
+  "approx": 74,
+  "vel": 1,
+  "duration": 1.3008,
+  "rms": -45.94,
+  "crest": -34.41,
+  "peak": -22.489999771118164,
+  "onset": 0.008,
+  "rise": 0.044,
+  "time": 0.1,
+  "peaks": [
+   586.75,
+   583.75,
+   589.25,
+   591.5,
+   595.25
+  ],
+  "tuning": -5.7
+ },
+ "Cello_Section__spic_E1_v1_RR1.wav": {
+  "group": "pizz",
+  "approx": 40,
+  "vel": 1,
+  "duration": 1.1422,
+  "rms": -43.1,
+  "crest": -32.04,
+  "peak": -23.229999542236328,
+  "onset": 0.012,
+  "rise": 0.032,
+  "time": 0.068,
+  "peaks": [
+   246.5,
+   167.0,
+   163.25,
+   250.25,
+   333.0
+  ],
+  "tuning": 5.69
+ },
+ "Cello_Section__spic_E3_v1_RR1.wav": {
+  "group": "pizz",
+  "approx": 64,
+  "vel": 1,
+  "duration": 1.3561,
+  "rms": -43.12,
+  "crest": -31.05,
+  "peak": -22.90999984741211,
+  "onset": 0.008,
+  "rise": 0.02,
+  "time": 0.052,
+  "peaks": [
+   331.0,
+   323.75,
+   343.75,
+   318.0
+  ],
+  "tuning": -2.95
+ },
+ "Cello_Section__spic_F2_v1_RR1.wav": {
+  "group": "pizz",
+  "approx": 53,
+  "vel": 1,
+  "duration": 1.0828,
+  "rms": -39.06,
+  "crest": -29.65,
+  "peak": -19.899999618530273,
+  "onset": 0.012,
+  "rise": 0.044,
+  "time": 0.096,
+  "peaks": [
+   172.25,
+   175.25,
+   353.25,
+   349.25,
+   526.5
+  ],
+  "tuning": -1.66
+ },
+ "Cello_Section__spic_F4_v1_RR1.wav": {
+  "group": "pizz",
+  "approx": 77,
+  "vel": 1,
+  "duration": 0.7847,
+  "rms": -40.08,
+  "crest": -32.25,
+  "peak": -21.459999084472656,
+  "onset": 0.016,
+  "rise": 0.044,
+  "time": 0.076,
+  "peaks": [
+   701.5,
+   694.0,
+   1407.0,
+   8.0,
+   710.0
+  ],
+  "tuning": 1.83
+ },
+ "Cello_Section__spic_G1_v1_RR1.wav": {
+  "group": "pizz",
+  "approx": 43,
+  "vel": 1,
+  "duration": 2.1443,
+  "rms": -41.28,
+  "crest": -29.55,
+  "peak": -22.350000381469727,
+  "onset": 0.012,
+  "rise": 0.028,
+  "time": 0.152,
+  "peaks": [
+   97.5,
+   197.0,
+   199.5,
+   294.5,
+   93.0
+  ],
+  "tuning": -7.3
+ },
+ "Cello_Section__spic_G3_v1_RR1.wav": {
+  "group": "pizz",
+  "approx": 67,
+  "vel": 1,
+  "duration": 1.3579,
+  "rms": -36.98,
+  "crest": -28.85,
+  "peak": -16.81999969482422,
+  "onset": 0.016,
+  "rise": 0.036,
+  "time": 0.096,
+  "peaks": [
+   390.75,
+   393.25,
+   387.0,
+   396.25
+  ],
+  "tuning": -4.8
+ },
+ "Cello_Section__susvib_A2_v1_1.wav": {
+  "group": "cello",
+  "approx": 57,
+  "vel": 1,
+  "duration": 8.831,
+  "rms": -34.93,
+  "crest": -29.76,
+  "peak": -23.899999618530273,
+  "onset": 0.116,
+  "rise": 0.308,
+  "time": 6.824,
+  "peaks": [
+   219.25,
+   440.0,
+   878.5,
+   221.5,
+   658.5
+  ],
+  "tuning": -1.57
+ },
+ "Cello_Section__susvib_B1_v1_1.wav": {
+  "group": "cello",
+  "approx": 47,
+  "vel": 1,
+  "duration": 8.9662,
+  "rms": -29.43,
+  "crest": -25.7,
+  "peak": -19.93000030517578,
+  "onset": 0.212,
+  "rise": 0.36,
+  "time": 1.38,
+  "peaks": [
+   123.25,
+   370.75,
+   246.25,
+   493.75,
+   617.0
+  ],
+  "tuning": -1.93
+ },
+ "Cello_Section__susvib_B3_v1_1.wav": {
+  "group": "cello",
+  "approx": 71,
+  "vel": 1,
+  "duration": 6.3871,
+  "rms": -39.78,
+  "crest": -35.4,
+  "peak": -23.5,
+  "onset": 0.06,
+  "rise": 0.112,
+  "time": 4.288,
+  "peaks": [
+   492.75,
+   989.75,
+   994.5,
+   981.75,
+   992.25
+  ],
+  "tuning": 0.52
+ },
+ "Cello_Section__susvib_C1_v1_1.wav": {
+  "group": "cello",
+  "approx": 36,
+  "vel": 1,
+  "duration": 8.8712,
+  "rms": -33.25,
+  "crest": -22.36,
+  "peak": -15.40999984741211,
+  "onset": 0.384,
+  "rise": 1.064,
+  "time": 4.44,
+  "peaks": [
+   196.25,
+   326.75,
+   130.75,
+   392.0,
+   262.5
+  ],
+  "tuning": -0.54
+ },
+ "Cello_Section__susvib_C3_v1_1.wav": {
+  "group": "cello",
+  "approx": 60,
+  "vel": 1,
+  "duration": 9.2371,
+  "rms": -35.18,
+  "crest": -29.27,
+  "peak": -20.639999389648438,
+  "onset": 0.092,
+  "rise": 0.328,
+  "time": 5.28,
+  "peaks": [
+   262.25,
+   785.0,
+   257.75,
+   1046.5,
+   523.25
+  ],
+  "tuning": 0.8
+ },
+ "Cello_Section__susvib_D2_v1_1.wav": {
+  "group": "cello",
+  "approx": 50,
+  "vel": 1,
+  "duration": 9.6406,
+  "rms": -35.12,
+  "crest": -25.95,
+  "peak": -17.8799991607666,
+  "onset": 0.148,
+  "rise": 0.56,
+  "time": 3.444,
+  "peaks": [
+   294.25,
+   147.25,
+   441.5,
+   587.0,
+   141.75
+  ],
+  "tuning": 3.71
+ },
+ "Cello_Section__susvib_D4_v1_1.wav": {
+  "group": "cello",
+  "approx": 74,
+  "vel": 1,
+  "duration": 8.1375,
+  "rms": -40.76,
+  "crest": -32.87,
+  "peak": -22.649999618530273,
+  "onset": 0.172,
+  "rise": 0.488,
+  "time": 3.512,
+  "peaks": [
+   585.75,
+   590.75,
+   1762.75,
+   580.5,
+   1182.25
+  ],
+  "tuning": -0.61
+ },
+ "Cello_Section__susvib_E1_v1_1.wav": {
+  "group": "cello",
+  "approx": 40,
+  "vel": 1,
+  "duration": 9.3284,
+  "rms": -39.33,
+  "crest": -32.08,
+  "peak": -23.780000686645508,
+  "onset": 0.076,
+  "rise": 0.372,
+  "time": 7.216,
+  "peaks": [
+   327.75,
+   164.75,
+   247.0,
+   330.0,
+   82.25
+  ],
+  "tuning": -2.79
+ },
+ "Cello_Section__susvib_E1_v1_2.wav": {
+  "group": "cello",
+  "approx": 40,
+  "vel": 1,
+  "duration": 9.2195,
+  "rms": -39.44,
+  "crest": -27.66,
+  "peak": -20.969999313354492,
+  "onset": 0.164,
+  "rise": 1.008,
+  "time": 4.308,
+  "peaks": [
+   163.75,
+   328.75,
+   245.75,
+   331.5,
+   83.0
+  ],
+  "tuning": -3.27
+ },
+ "Cello_Section__susvib_E3_v1_1.wav": {
+  "group": "cello",
+  "approx": 64,
+  "vel": 1,
+  "duration": 9.2843,
+  "rms": -35.19,
+  "crest": -28.55,
+  "peak": -18.540000915527344,
+  "onset": 0.036,
+  "rise": 0.152,
+  "time": 4.988,
+  "peaks": [
+   330.5,
+   328.25,
+   656.75,
+   991.75,
+   326.0
+  ],
+  "tuning": -1.27
+ },
+ "Cello_Section__susvib_F2_v1_1.wav": {
+  "group": "cello",
+  "approx": 53,
+  "vel": 1,
+  "duration": 8.2614,
+  "rms": -36.38,
+  "crest": -28.68,
+  "peak": -21.84000015258789,
+  "onset": 0.204,
+  "rise": 0.24,
+  "time": 2.3,
+  "peaks": [
+   349.75,
+   698.25,
+   345.75,
+   873.0,
+   174.75
+  ],
+  "tuning": -1.0
+ },
+ "Cello_Section__susvib_F4_v1_1.wav": {
+  "group": "cello",
+  "approx": 77,
+  "vel": 1,
+  "duration": 7.2672,
+  "rms": -39.03,
+  "crest": -33.29,
+  "peak": -24.559999465942383,
+  "onset": 0.156,
+  "rise": 0.504,
+  "time": 4.424,
+  "peaks": [
+   698.75,
+   701.25,
+   694.5,
+   2104.75,
+   691.75
+  ],
+  "tuning": 0.1
+ },
+ "Cello_Section__susvib_G1_v1_1.wav": {
+  "group": "cello",
+  "approx": 43,
+  "vel": 1,
+  "duration": 8.1695,
+  "rms": -29.98,
+  "crest": -23.92,
+  "peak": -18.360000610351562,
+  "onset": 0.16,
+  "rise": 0.472,
+  "time": 1.344,
+  "peaks": [
+   97.75,
+   195.75,
+   391.25,
+   295.25,
+   93.0
+  ],
+  "tuning": -1.3
+ },
+ "Cello_Section__susvib_G3_v1_1.wav": {
+  "group": "cello",
+  "approx": 67,
+  "vel": 1,
+  "duration": 9.1895,
+  "rms": -35.9,
+  "crest": -27.8,
+  "peak": -20.3799991607666,
+  "onset": 0.036,
+  "rise": 0.38,
+  "time": 5.14,
+  "peaks": [
+   392.25,
+   784.75,
+   1561.75,
+   779.5,
+   397.5
+  ],
+  "tuning": 0.61
+ },
+ "Claves1_Hit_v1_rr1_Sum.wav__Claves1_Hit_v1_rr1_Sum.wav": {
+  "group": "claves",
+  "approx": null,
+  "vel": 1,
+  "duration": 1.1323,
+  "rms": -65.99,
+  "crest": -49.0,
+  "peak": -36.560001373291016,
+  "onset": 0.0,
+  "rise": 0.0,
+  "time": 0.0
+ },
+ "Harp__KSHarp_A2_mf.wav": {
+  "group": "harp",
+  "approx": 45,
+  "vel": 1,
+  "duration": 11.3811,
+  "rms": -44.29,
+  "crest": -34.53,
+  "peak": -28.469999313354492,
+  "onset": 0.036,
+  "rise": 0.04,
+  "time": 0.104,
+  "peaks": [
+   109.5,
+   329.0,
+   439.0,
+   219.25,
+   549.25
+  ],
+  "tuning": -7.3
+ },
+ "Harp__KSHarp_A4_mf.wav": {
+  "group": "harp",
+  "approx": 69,
+  "vel": 1,
+  "duration": 12.1518,
+  "rms": -40.55,
+  "crest": -22.4,
+  "peak": -15.680000305175781,
+  "onset": 0.02,
+  "rise": 0.024,
+  "time": 0.032,
+  "peaks": [
+   436.75,
+   406.0,
+   1311.75,
+   434.5,
+   441.0
+  ],
+  "tuning": -10.32
+ },
+ "Harp__KSHarp_B1_mf.wav": {
+  "group": "harp",
+  "approx": 35,
+  "vel": 1,
+  "duration": 12.9477,
+  "rms": -52.7,
+  "crest": -47.86,
+  "peak": -40.31999969482422,
+  "onset": 0.024,
+  "rise": 0.044,
+  "time": 0.108,
+  "peaks": [
+   183.25,
+   244.75,
+   366.75,
+   490.0,
+   122.25
+  ],
+  "tuning": -17.44
+ },
+ "Harp__KSHarp_B3_mf.wav": {
+  "group": "harp",
+  "approx": 59,
+  "vel": 1,
+  "duration": 11.2306,
+  "rms": -39.6,
+  "crest": -30.91,
+  "peak": -24.389999389648438,
+  "onset": 0.032,
+  "rise": 0.036,
+  "time": 0.064,
+  "peaks": [
+   245.0,
+   241.25
+  ],
+  "tuning": -12.59
+ },
+ "Harp__KSHarp_B5_mf.wav": {
+  "group": "harp",
+  "approx": 83,
+  "vel": 1,
+  "duration": 4.4162,
+  "rms": -44.7,
+  "crest": -32.38,
+  "peak": -25.299999237060547,
+  "onset": 0.02,
+  "rise": 0.02,
+  "time": 0.068,
+  "peaks": [
+   982.5,
+   985.0,
+   980.25
+  ],
+  "tuning": -8.32
+ },
+ "Harp__KSHarp_C3_mf.wav": {
+  "group": "harp",
+  "approx": 48,
+  "vel": 1,
+  "duration": 8.963,
+  "rms": -50.13,
+  "crest": -42.21,
+  "peak": -36.02000045776367,
+  "onset": 0.0,
+  "rise": 0.004,
+  "time": 0.04,
+  "peaks": [
+   391.75,
+   130.75,
+   261.25,
+   654.25,
+   386.5
+  ],
+  "tuning": -2.72
+ },
+ "Harp__KSHarp_C5_mf.wav": {
+  "group": "harp",
+  "approx": 72,
+  "vel": 1,
+  "duration": 7.013,
+  "rms": -40.97,
+  "crest": -25.74,
+  "peak": -17.15999984741211,
+  "onset": 0.024,
+  "rise": 0.028,
+  "time": 0.032,
+  "peaks": [
+   519.75,
+   522.0
+  ],
+  "tuning": -10.51
+ },
+ "Harp__KSHarp_D2_mf.wav": {
+  "group": "harp",
+  "approx": 38,
+  "vel": 1,
+  "duration": 9.87,
+  "rms": -50.92,
+  "crest": -38.89,
+  "peak": -32.97999954223633,
+  "onset": 0.044,
+  "rise": 0.048,
+  "time": 0.096,
+  "peaks": [
+   292.5,
+   219.0,
+   439.0,
+   659.0,
+   806.0
+  ],
+  "tuning": -8.27
+ },
+ "Harp__KSHarp_D4_mf.wav": {
+  "group": "harp",
+  "approx": 62,
+  "vel": 1,
+  "duration": 10.8937,
+  "rms": -40.01,
+  "crest": -27.1,
+  "peak": -20.489999771118164,
+  "onset": 0.024,
+  "rise": 0.028,
+  "time": 0.044,
+  "peaks": [
+   291.25,
+   582.75,
+   293.5,
+   874.5,
+   305.75
+  ],
+  "tuning": -12.69
+ },
+ "Harp__KSHarp_E1_f.wav": {
+  "group": "harp",
+  "approx": 28,
+  "vel": 1,
+  "duration": 22.6822,
+  "rms": -44.73,
+  "crest": -39.15,
+  "peak": -31.1200008392334,
+  "onset": 0.02,
+  "rise": 0.028,
+  "time": 0.06,
+  "peaks": [
+   203.0,
+   40.75,
+   325.25,
+   243.5,
+   121.75
+  ],
+  "tuning": -25.32
+ },
+ "Harp__KSHarp_E3_mf.wav": {
+  "group": "harp",
+  "approx": 52,
+  "vel": 1,
+  "duration": 13.9518,
+  "rms": -46.41,
+  "crest": -35.95,
+  "peak": -27.239999771118164,
+  "onset": 0.052,
+  "rise": 0.052,
+  "time": 0.064,
+  "peaks": [
+   164.25,
+   328.5,
+   492.75,
+   657.5,
+   822.75
+  ],
+  "tuning": -6.0
+ },
+ "Harp__KSHarp_E5_mf.wav": {
+  "group": "harp",
+  "approx": 76,
+  "vel": 1,
+  "duration": 6.6414,
+  "rms": -37.63,
+  "crest": -27.15,
+  "peak": -19.809999465942383,
+  "onset": 0.024,
+  "rise": 0.024,
+  "time": 0.036,
+  "peaks": [
+   656.25,
+   659.0,
+   653.75,
+   649.0
+  ],
+  "tuning": -8.05
+ },
+ "Harp__KSHarp_F2_mf.wav": {
+  "group": "harp",
+  "approx": 41,
+  "vel": 1,
+  "duration": 17.4974,
+  "rms": -50.88,
+  "crest": -42.38,
+  "peak": -36.5099983215332,
+  "onset": 0.032,
+  "rise": 0.036,
+  "time": 0.044,
+  "peaks": [
+   260.75,
+   86.75,
+   347.75,
+   173.75,
+   521.75
+  ],
+  "tuning": -8.49
+ },
+ "Harp__KSHarp_F4_mf.wav": {
+  "group": "harp",
+  "approx": 65,
+  "vel": 1,
+  "duration": 10.8472,
+  "rms": -36.03,
+  "crest": -26.38,
+  "peak": -20.329999923706055,
+  "onset": 0.012,
+  "rise": 0.016,
+  "time": 0.028,
+  "peaks": [
+   349.25,
+   697.5
+  ],
+  "tuning": -0.73
+ },
+ "Harp__KSHarp_G1_mp.wav": {
+  "group": "harp",
+  "approx": 31,
+  "vel": 1,
+  "duration": 6.7451,
+  "rms": -65.61,
+  "crest": -55.13,
+  "peak": -46.900001525878906,
+  "onset": 0.0,
+  "rise": 0.04,
+  "time": 3.764,
+  "peaks": [
+   241.25,
+   48.25,
+   46.0,
+   386.5,
+   581.5
+  ],
+  "tuning": -26.96
+ },
+ "Harp__KSHarp_G3_mf.wav": {
+  "group": "harp",
+  "approx": 55,
+  "vel": 1,
+  "duration": 10.2428,
+  "rms": -37.9,
+  "crest": -28.26,
+  "peak": -23.56999969482422,
+  "onset": 0.068,
+  "rise": 0.068,
+  "time": 0.084,
+  "peaks": [
+   195.0,
+   585.25,
+   389.75
+  ],
+  "tuning": -8.4
+ },
+ "Harp__KSHarp_G5_mf.wav": {
+  "group": "harp",
+  "approx": 79,
+  "vel": 1,
+  "duration": 5.9509,
+  "rms": -47.79,
+  "crest": -31.73,
+  "peak": -21.09000015258789,
+  "onset": 0.02,
+  "rise": 0.02,
+  "time": 0.036,
+  "peaks": [
+   781.75,
+   784.0,
+   777.25,
+   722.5,
+   1561.5
+  ],
+  "tuning": -5.03
+ },
+ "Ratchet1-Crank_v1_rr1_Sum.wav__Ratchet1-Crank_v1_rr1_Sum.wav": {
+  "group": "ratchet",
+  "approx": null,
+  "vel": 1,
+  "duration": 1.5798,
+  "rms": -49.78,
+  "crest": -36.33,
+  "peak": -19.329999923706055,
+  "onset": 0.004,
+  "rise": 0.004,
+  "time": 0.044
+ },
+ "Ratchet1-Crank_v1_rr2_Sum.wav__Ratchet1-Crank_v1_rr2_Sum.wav": {
+  "group": "ratchet",
+  "approx": null,
+  "vel": 1,
+  "duration": 1.6725,
+  "rms": -49.96,
+  "crest": -36.07,
+  "peak": -19.540000915527344,
+  "onset": 0.0,
+  "rise": 0.0,
+  "time": 0.06
+ },
+ "Ratchet1-Slow_v1_rr1_Sum.wav__Ratchet1-Slow_v1_rr1_Sum.wav": {
+  "group": "ratchet",
+  "approx": null,
+  "vel": 1,
+  "duration": 8.9511,
+  "rms": -44.43,
+  "crest": -34.93,
+  "peak": -18.90999984741211,
+  "onset": 0.0,
+  "rise": 0.0,
+  "time": 2.78
+ },
+ "Solo_Contrabass__BKCtbss_SusNV_A#0_v1_rr1.wav": {
+  "group": "bass",
+  "approx": 34,
+  "vel": 1,
+  "duration": 10.5517,
+  "rms": -40.61,
+  "crest": -33.72,
+  "peak": -29.540000915527344,
+  "onset": 0.024,
+  "rise": 0.12,
+  "time": 6.448,
+  "peaks": [
+   116.5,
+   58.25,
+   174.75,
+   408.0,
+   349.75
+  ],
+  "tuning": 0.68
+ },
+ "Solo_Contrabass__BKCtbss_SusNV_A1_v1_rr1.wav": {
+  "group": "bass",
+  "approx": 45,
+  "vel": 1,
+  "duration": 7.0827,
+  "rms": -27.17,
+  "crest": -23.13,
+  "peak": -17.25,
+  "onset": 0.068,
+  "rise": 0.232,
+  "time": 2.08,
+  "peaks": [
+   110.0,
+   220.0
+  ],
+  "tuning": -1.12
+ },
+ "Solo_Contrabass__BKCtbss_SusNV_B2_v1_rr1.wav": {
+  "group": "bass",
+  "approx": 59,
+  "vel": 1,
+  "duration": 9.0476,
+  "rms": -35.26,
+  "crest": -32.1,
+  "peak": -26.0,
+  "onset": 0.076,
+  "rise": 0.148,
+  "time": 0.472,
+  "peaks": [
+   246.75,
+   493.75
+  ],
+  "tuning": -1.06
+ },
+ "Solo_Contrabass__BKCtbss_SusNV_C#2_v1_rr1.wav": {
+  "group": "bass",
+  "approx": 49,
+  "vel": 1,
+  "duration": 6.5908,
+  "rms": -44.93,
+  "crest": -41.51,
+  "peak": -30.239999771118164,
+  "onset": 0.008,
+  "rise": 0.024,
+  "time": 1.352,
+  "peaks": [
+   416.0,
+   138.75,
+   277.25,
+   554.5,
+   970.5
+  ],
+  "tuning": 0.51
+ },
+ "Solo_Contrabass__BKCtbss_SusNV_C1_v1_rr1.wav": {
+  "group": "bass",
+  "approx": 36,
+  "vel": 1,
+  "duration": 8.2661,
+  "rms": -43.8,
+  "crest": -36.97,
+  "peak": -31.559999465942383,
+  "onset": 0.016,
+  "rise": 0.072,
+  "time": 2.344,
+  "peaks": [
+   65.25,
+   196.0,
+   130.75,
+   261.25,
+   456.75
+  ],
+  "tuning": -1.36
+ },
+ "Solo_Contrabass__BKCtbss_SusNV_D1_v1_rr1.wav": {
+  "group": "bass",
+  "approx": 38,
+  "vel": 1,
+  "duration": 14.4486,
+  "rms": -44.05,
+  "crest": -37.28,
+  "peak": -30.149999618530273,
+  "onset": 0.012,
+  "rise": 0.064,
+  "time": 5.868,
+  "peaks": [
+   73.5,
+   220.25,
+   146.75,
+   587.25,
+   440.5
+  ],
+  "tuning": 0.24
+ },
+ "Solo_Contrabass__BKCtbss_SusNV_E0_v1_rr1.wav": {
+  "group": "bass",
+  "approx": 28,
+  "vel": 1,
+  "duration": 16.1698,
+  "rms": -52.01,
+  "crest": -43.79,
+  "peak": -36.2400016784668,
+  "onset": 0.004,
+  "rise": 0.024,
+  "time": 12.28,
+  "peaks": [
+   123.5,
+   164.75,
+   206.0,
+   412.0,
+   82.5
+  ],
+  "tuning": 0.02
+ },
+ "Solo_Contrabass__BKCtbss_SusNV_E1_v1_rr1.wav": {
+  "group": "bass",
+  "approx": 40,
+  "vel": 1,
+  "duration": 16.012,
+  "rms": -52.36,
+  "crest": -46.14,
+  "peak": -37.70000076293945,
+  "onset": 0.072,
+  "rise": 0.236,
+  "time": 13.128,
+  "peaks": [
+   164.75,
+   412.0,
+   247.25,
+   329.75,
+   659.25
+  ],
+  "tuning": 0.02
+ },
+ "Solo_Contrabass__BKCtbss_SusNV_E2_v1_rr1.wav": {
+  "group": "bass",
+  "approx": 52,
+  "vel": 1,
+  "duration": 7.6897,
+  "rms": -43.27,
+  "crest": -40.03,
+  "peak": -31.170000076293945,
+  "onset": 0.008,
+  "rise": 0.04,
+  "time": 5.46,
+  "peaks": [
+   164.75,
+   494.25,
+   1153.5,
+   988.75,
+   329.5
+  ],
+  "tuning": -0.37
+ },
+ "Solo_Contrabass__BKCtbss_SusNV_F#0_v1_rr1.wav": {
+  "group": "bass",
+  "approx": 30,
+  "vel": 1,
+  "duration": 12.608,
+  "rms": -48.03,
+  "crest": -39.95,
+  "peak": -35.09000015258789,
+  "onset": 0.008,
+  "rise": 0.06,
+  "time": 2.88,
+  "peaks": [
+   92.5,
+   138.75,
+   185.0,
+   416.25,
+   462.5
+  ],
+  "tuning": -0.3
+ },
+ "Solo_Contrabass__BKCtbss_SusNV_F#1_v1_rr1.wav": {
+  "group": "bass",
+  "approx": 42,
+  "vel": 1,
+  "duration": 7.494,
+  "rms": -42.79,
+  "crest": -39.03,
+  "peak": -30.270000457763672,
+  "onset": 0.008,
+  "rise": 0.088,
+  "time": 0.612,
+  "peaks": [
+   92.5,
+   185.0,
+   277.5,
+   370.0,
+   832.5
+  ],
+  "tuning": 0.02
+ },
+ "Solo_Contrabass__BKCtbss_SusNV_G#1_v1_rr1.wav": {
+  "group": "bass",
+  "approx": 44,
+  "vel": 1,
+  "duration": 7.6078,
+  "rms": -33.34,
+  "crest": -28.56,
+  "peak": -23.649999618530273,
+  "onset": 0.076,
+  "rise": 0.216,
+  "time": 2.996,
+  "peaks": [
+   103.75,
+   207.5,
+   415.25
+  ],
+  "tuning": -0.61
+ },
+ "Solo_Contrabass__BKCtbss_SusNV_G#2_v1_rr1.wav": {
+  "group": "bass",
+  "approx": 56,
+  "vel": 1,
+  "duration": 9.2399,
+  "rms": -39.84,
+  "crest": -33.05,
+  "peak": -26.559999465942383,
+  "onset": 0.028,
+  "rise": 0.28,
+  "time": 5.804,
+  "peaks": [
+   207.5,
+   415.25,
+   622.75,
+   1038.25,
+   1869.0
+  ],
+  "tuning": -0.88
+ },
+ "Solo_Contrabass__BKCtbss_SusNV_G0_v1_rr1.wav": {
+  "group": "bass",
+  "approx": 31,
+  "vel": 1,
+  "duration": 10.6656,
+  "rms": -49.02,
+  "crest": -43.21,
+  "peak": -32.91999816894531,
+  "onset": 0.004,
+  "rise": 0.004,
+  "time": 0.136,
+  "peaks": [
+   98.0,
+   196.0,
+   147.0,
+   343.0,
+   100.25
+  ],
+  "tuning": 1.04
+ },
+ "TB_hit_C4_v4_rr1.wav__TB_hit_C4_v4_rr1.wav": {
+  "group": "bells",
+  "approx": 72,
+  "vel": 1,
+  "duration": 19.1444,
+  "rms": -30.76,
+  "crest": -22.32,
+  "peak": -9.489999771118164,
+  "onset": 0.0,
+  "rise": 0.0,
+  "time": 0.044,
+  "peaks": [
+   775.75,
+   524.75,
+   1069.5,
+   1402.0,
+   1769.5
+  ],
+  "tuning": 18.78
+ },
+ "TB_hit_C5_v4_rr1.wav__TB_hit_C5_v4_rr1.wav": {
+  "group": "bells",
+  "approx": 84,
+  "vel": 1,
+  "duration": 42.1747,
+  "rms": -23.12,
+  "crest": -14.2,
+  "peak": -4.949999809265137,
+  "onset": 0.0,
+  "rise": 0.0,
+  "time": 0.028,
+  "peaks": [
+   1051.0,
+   645.75,
+   2091.5,
+   1536.75,
+   332.5
+  ],
+  "tuning": 7.0
+ },
+ "TB_hit_F5_v3_rr1.wav__TB_hit_F5_v3_rr1.wav": {
+  "group": "bells",
+  "approx": 89,
+  "vel": 1,
+  "duration": 13.2479,
+  "rms": -40.35,
+  "crest": -31.24,
+  "peak": -22.1200008392334,
+  "onset": 0.0,
+  "rise": 0.0,
+  "time": 0.008,
+  "peaks": [
+   865.75,
+   1402.25,
+   447.0,
+   2038.25
+  ],
+  "tuning": 6.54
+ },
+ "TB_hit_G4_v4_rr1.wav__TB_hit_G4_v4_rr1.wav": {
+  "group": "bells",
+  "approx": 79,
+  "vel": 1,
+  "duration": 16.2884,
+  "rms": -25.91,
+  "crest": -14.31,
+  "peak": -6.820000171661377,
+  "onset": 0.0,
+  "rise": 0.0,
+  "time": 0.004,
+  "peaks": [
+   1155.5,
+   785.75,
+   1583.5,
+   480.5,
+   246.75
+  ],
+  "tuning": 7.22
+ },
+ "Upright_Piano__Player_dyn1_rr1_008.wav": {
+  "group": "keys",
+  "approx": 37,
+  "vel": 1,
+  "duration": 20.6734,
+  "rms": -39.68,
+  "crest": -28.57,
+  "peak": -22.850000381469727,
+  "onset": 0.004,
+  "rise": 0.008,
+  "time": 0.068,
+  "peaks": [
+   137.25,
+   206.5,
+   345.25,
+   275.75,
+   415.5
+  ],
+  "tuning": -12.48
+ },
+ "Upright_Piano__Player_dyn1_rr1_010.wav": {
+  "group": "keys",
+  "approx": 41,
+  "vel": 1,
+  "duration": 21.8061,
+  "rms": -44.71,
+  "crest": -33.68,
+  "peak": -27.18000030517578,
+  "onset": 0.004,
+  "rise": 0.008,
+  "time": 0.008,
+  "peaks": [
+   349.0,
+   261.5,
+   436.5,
+   174.0,
+   524.25
+  ],
+  "tuning": -1.72
+ },
+ "Upright_Piano__Player_dyn1_rr1_012.wav": {
+  "group": "keys",
+  "approx": 45,
+  "vel": 1,
+  "duration": 14.6245,
+  "rms": -42.16,
+  "crest": -34.89,
+  "peak": -30.989999771118164,
+  "onset": 0.004,
+  "rise": 0.008,
+  "time": 0.02,
+  "peaks": [
+   109.0,
+   329.25,
+   219.0
+  ],
+  "tuning": -12.64
+ },
+ "Upright_Piano__Player_dyn1_rr1_014.wav": {
+  "group": "keys",
+  "approx": 49,
+  "vel": 1,
+  "duration": 8.5799,
+  "rms": -42.17,
+  "crest": -30.21,
+  "peak": -25.420000076293945,
+  "onset": 0.004,
+  "rise": 0.008,
+  "time": 0.06,
+  "peaks": [
+   415.5,
+   277.0,
+   554.75,
+   138.5,
+   694.25
+  ],
+  "tuning": -0.1
+ },
+ "Upright_Piano__Player_dyn1_rr1_016.wav": {
+  "group": "keys",
+  "approx": 53,
+  "vel": 1,
+  "duration": 13.4021,
+  "rms": -48.33,
+  "crest": -37.67,
+  "peak": -31.459999084472656,
+  "onset": 0.004,
+  "rise": 0.008,
+  "time": 0.016,
+  "peaks": [
+   348.75,
+   174.5,
+   523.25,
+   699.25
+  ],
+  "tuning": -1.87
+ },
+ "Upright_Piano__Player_dyn1_rr1_018.wav": {
+  "group": "keys",
+  "approx": 57,
+  "vel": 1,
+  "duration": 11.3434,
+  "rms": -54.43,
+  "crest": -41.94,
+  "peak": -34.310001373291016,
+  "onset": 0.0,
+  "rise": 0.008,
+  "time": 0.008,
+  "peaks": [
+   440.0,
+   219.75,
+   222.5,
+   661.25,
+   217.25
+  ],
+  "tuning": -0.13
+ },
+ "Upright_Piano__Player_dyn1_rr1_020.wav": {
+  "group": "keys",
+  "approx": 61,
+  "vel": 1,
+  "duration": 11.8421,
+  "rms": -51.13,
+  "crest": -44.25,
+  "peak": -34.709999084472656,
+  "onset": 0.004,
+  "rise": 0.004,
+  "time": 0.008,
+  "peaks": [
+   277.75,
+   555.5,
+   833.75,
+   1394.25
+  ],
+  "tuning": 2.34
+ },
+ "Upright_Piano__Player_dyn1_rr1_022.wav": {
+  "group": "keys",
+  "approx": 65,
+  "vel": 1,
+  "duration": 15.5938,
+  "rms": -45.0,
+  "crest": -35.06,
+  "peak": -30.389999389648438,
+  "onset": 0.004,
+  "rise": 0.004,
+  "time": 0.044,
+  "peaks": [
+   349.25,
+   699.25
+  ],
+  "tuning": 0.9
+ },
+ "Upright_Piano__Player_dyn1_rr1_024.wav": {
+  "group": "keys",
+  "approx": 69,
+  "vel": 1,
+  "duration": 8.3986,
+  "rms": -50.8,
+  "crest": -39.17,
+  "peak": -33.45000076293945,
+  "onset": 0.0,
+  "rise": 0.004,
+  "time": 0.044,
+  "peaks": [
+   440.75,
+   882.25,
+   300.0,
+   100.0,
+   1325.0
+  ],
+  "tuning": 2.14
+ },
+ "Upright_Piano__Player_dyn1_rr1_026.wav": {
+  "group": "keys",
+  "approx": 73,
+  "vel": 1,
+  "duration": 13.4444,
+  "rms": -47.74,
+  "crest": -36.03,
+  "peak": -30.530000686645508,
+  "onset": 0.004,
+  "rise": 0.004,
+  "time": 0.02,
+  "peaks": [
+   555.75,
+   1113.75
+  ],
+  "tuning": 4.49
+ },
+ "Upright_Piano__Player_dyn1_rr1_028.wav": {
+  "group": "keys",
+  "approx": 77,
+  "vel": 1,
+  "duration": 7.3113,
+  "rms": -62.01,
+  "crest": -45.15,
+  "peak": -37.16999816894531,
+  "onset": 0.0,
+  "rise": 0.004,
+  "time": 0.012,
+  "peaks": [
+   699.0,
+   52.5,
+   62.0,
+   100.0,
+   30.0
+  ],
+  "tuning": 2.15
+ },
+ "Upright_Piano__Player_dyn1_rr1_030.wav": {
+  "group": "keys",
+  "approx": 81,
+  "vel": 1,
+  "duration": 11.7912,
+  "rms": -61.95,
+  "crest": -45.97,
+  "peak": -36.33000183105469,
+  "onset": 0.0,
+  "rise": 0.004,
+  "time": 0.004,
+  "peaks": [
+   883.5,
+   880.75,
+   100.0,
+   1772.25,
+   299.75
+  ],
+  "tuning": 6.39
+ },
+ "Upright_Piano__Player_dyn1_rr1_032.wav": {
+  "group": "keys",
+  "approx": 85,
+  "vel": 1,
+  "duration": 6.5964,
+  "rms": -70.79,
+  "crest": -52.24,
+  "peak": -42.970001220703125,
+  "onset": 0.0,
+  "rise": 0.004,
+  "time": 0.008,
+  "peaks": [
+   1117.25,
+   100.0,
+   300.0,
+   57.75,
+   65.25
+  ],
+  "tuning": 13.53
+ },
+ "Upright_Piano__Player_dyn1_rr1_034.wav": {
+  "group": "keys",
+  "approx": 89,
+  "vel": 1,
+  "duration": 4.9237,
+  "rms": -67.94,
+  "crest": -51.59,
+  "peak": -43.91999816894531,
+  "onset": 0.0,
+  "rise": 0.0,
+  "time": 0.008,
+  "peaks": [
+   1409.0,
+   1406.0,
+   100.0,
+   299.75,
+   1403.75
+  ],
+  "tuning": 13.69
+ },
+ "Upright_Piano__Player_dyn1_rr1_036.wav": {
+  "group": "keys",
+  "approx": 93,
+  "vel": 1,
+  "duration": 4.9262,
+  "rms": -71.18,
+  "crest": -53.65,
+  "peak": -44.58000183105469,
+  "onset": 0.0,
+  "rise": 0.0,
+  "time": 0.02,
+  "peaks": [
+   100.0,
+   1777.5,
+   63.5,
+   51.5,
+   60.75
+  ],
+  "tuning": 16.37
+ },
+ "Upright_Piano__Player_dyn1_rr1_038.wav": {
+  "group": "keys",
+  "approx": 97,
+  "vel": 1,
+  "duration": 3.4566,
+  "rms": -64.4,
+  "crest": -46.73,
+  "peak": -36.15999984741211,
+  "onset": 0.004,
+  "rise": 0.004,
+  "time": 0.02,
+  "peaks": [
+   100.0,
+   299.75,
+   200.0,
+   29.0,
+   270.25
+  ],
+  "tuning": 11.86
+ },
+ "Viola_Section__ViolaEns_susvib_A3_v1_1.wav": {
+  "group": "alto",
+  "approx": 69,
+  "vel": 1,
+  "duration": 9.4154,
+  "rms": -37.62,
+  "crest": -34.03,
+  "peak": -28.1299991607666,
+  "onset": 0.168,
+  "rise": 0.328,
+  "time": 0.924,
+  "peaks": [
+   440.5,
+   881.0,
+   1761.5,
+   1320.75,
+   437.25
+  ],
+  "tuning": 1.36
+ },
+ "Viola_Section__ViolaEns_susvib_B2_v1_1.wav": {
+  "group": "alto",
+  "approx": 59,
+  "vel": 1,
+  "duration": 10.8143,
+  "rms": -42.83,
+  "crest": -36.39,
+  "peak": -25.260000228881836,
+  "onset": 0.092,
+  "rise": 0.316,
+  "time": 3.748,
+  "peaks": [
+   493.5,
+   246.75,
+   987.5,
+   740.75,
+   983.5
+  ],
+  "tuning": -1.05
+ },
+ "Viola_Section__ViolaEns_susvib_B4_v1_1.wav": {
+  "group": "alto",
+  "approx": 83,
+  "vel": 1,
+  "duration": 8.3261,
+  "rms": -46.3,
+  "crest": -35.71,
+  "peak": -28.3799991607666,
+  "onset": 0.14,
+  "rise": 0.76,
+  "time": 3.896,
+  "peaks": [
+   989.25,
+   1971.25,
+   1975.75,
+   1979.0,
+   1967.0
+  ],
+  "tuning": 0.21
+ },
+ "Viola_Section__ViolaEns_susvib_C2_v1_1.wav": {
+  "group": "alto",
+  "approx": 48,
+  "vel": 1,
+  "duration": 9.9861,
+  "rms": -40.71,
+  "crest": -33.12,
+  "peak": -26.8700008392334,
+  "onset": 0.184,
+  "rise": 0.592,
+  "time": 3.188,
+  "peaks": [
+   392.5,
+   262.0,
+   523.5,
+   785.25,
+   257.5
+  ],
+  "tuning": 0.49
+ },
+ "Viola_Section__ViolaEns_susvib_C4_v1_1.wav": {
+  "group": "alto",
+  "approx": 72,
+  "vel": 1,
+  "duration": 8.6531,
+  "rms": -38.26,
+  "crest": -33.05,
+  "peak": -23.56999969482422,
+  "onset": 0.252,
+  "rise": 0.704,
+  "time": 2.052,
+  "peaks": [
+   521.25,
+   1570.75,
+   523.5,
+   1566.75,
+   2086.75
+  ],
+  "tuning": -3.63
+ },
+ "Viola_Section__ViolaEns_susvib_D2_v1_1.wav": {
+  "group": "alto",
+  "approx": 50,
+  "vel": 1,
+  "duration": 8.9186,
+  "rms": -40.77,
+  "crest": -29.48,
+  "peak": -23.540000915527344,
+  "onset": 0.12,
+  "rise": 0.544,
+  "time": 3.832,
+  "peaks": [
+   293.25,
+   439.5,
+   442.5,
+   586.5,
+   445.75
+  ],
+  "tuning": -1.74
+ },
+ "Viola_Section__ViolaEns_susvib_D3_v1_1.wav": {
+  "group": "alto",
+  "approx": 62,
+  "vel": 1,
+  "duration": 10.5427,
+  "rms": -41.44,
+  "crest": -34.64,
+  "peak": -26.1200008392334,
+  "onset": 0.356,
+  "rise": 0.6,
+  "time": 2.728,
+  "peaks": [
+   292.75,
+   586.25,
+   590.75,
+   583.25,
+   296.5
+  ],
+  "tuning": -5.19
+ },
+ "Viola_Section__ViolaEns_susvib_D5_v1_1.wav": {
+  "group": "alto",
+  "approx": 86,
+  "vel": 1,
+  "duration": 7.8902,
+  "rms": -41.47,
+  "crest": -33.59,
+  "peak": -26.639999389648438,
+  "onset": 0.24,
+  "rise": 0.36,
+  "time": 1.268,
+  "peaks": [
+   1167.75,
+   1172.0,
+   1164.75,
+   2358.75,
+   1162.5
+  ],
+  "tuning": -4.09
+ },
+ "Viola_Section__ViolaEns_susvib_E2_v1_1.wav": {
+  "group": "alto",
+  "approx": 52,
+  "vel": 1,
+  "duration": 9.5238,
+  "rms": -41.15,
+  "crest": -34.26,
+  "peak": -26.3799991607666,
+  "onset": 0.36,
+  "rise": 0.872,
+  "time": 3.44,
+  "peaks": [
+   823.5,
+   329.5,
+   494.25,
+   827.5,
+   334.0
+  ],
+  "tuning": 1.04
+ },
+ "Viola_Section__ViolaEns_susvib_E4_v1_1.wav": {
+  "group": "alto",
+  "approx": 76,
+  "vel": 1,
+  "duration": 7.7261,
+  "rms": -41.46,
+  "crest": -34.41,
+  "peak": -26.3799991607666,
+  "onset": 0.104,
+  "rise": 0.752,
+  "time": 2.048,
+  "peaks": [
+   659.25,
+   656.0,
+   661.5,
+   1985.25,
+   1306.75
+  ],
+  "tuning": -1.39
+ },
+ "Viola_Section__ViolaEns_susvib_F3_v1_1.wav": {
+  "group": "alto",
+  "approx": 65,
+  "vel": 1,
+  "duration": 9.402,
+  "rms": -40.37,
+  "crest": -34.12,
+  "peak": -25.209999084472656,
+  "onset": 0.256,
+  "rise": 0.608,
+  "time": 3.424,
+  "peaks": [
+   348.75,
+   698.0,
+   1399.5,
+   1395.0,
+   1403.25
+  ],
+  "tuning": -1.56
+ },
+ "Viola_Section__ViolaEns_susvib_G2_v1_1.wav": {
+  "group": "alto",
+  "approx": 55,
+  "vel": 1,
+  "duration": 7.5646,
+  "rms": -43.06,
+  "crest": -30.44,
+  "peak": -21.729999542236328,
+  "onset": 0.228,
+  "rise": 1.32,
+  "time": 3.628,
+  "peaks": [
+   587.5,
+   389.75,
+   584.5,
+   392.75,
+   196.5
+  ],
+  "tuning": -3.45
+ },
+ "Viola_Section__ViolaEns_susvib_G4_v1_1.wav": {
+  "group": "alto",
+  "approx": 79,
+  "vel": 1,
+  "duration": 9.609,
+  "rms": -35.24,
+  "crest": -28.16,
+  "peak": -18.149999618530273,
+  "onset": 0.252,
+  "rise": 0.912,
+  "time": 3.008,
+  "peaks": [
+   786.5,
+   782.25,
+   2343.75,
+   1572.0,
+   1577.0
+  ],
+  "tuning": 3.34
+ },
+ "Violin_Section__VlnEns_susVib_A2_v1.wav": {
+  "group": "vln",
+  "approx": 57,
+  "vel": 1,
+  "duration": 11.2198,
+  "rms": -41.16,
+  "crest": -30.55,
+  "peak": -22.84000015258789,
+  "onset": 0.6,
+  "rise": 1.336,
+  "time": 4.324,
+  "peaks": [
+   438.75,
+   436.0,
+   441.75,
+   661.25,
+   1097.25
+  ],
+  "tuning": -1.52
+ },
+ "Violin_Section__VlnEns_susVib_A2_v2.wav": {
+  "group": "vln",
+  "approx": 57,
+  "vel": 2,
+  "duration": 12.65,
+  "rms": -32.92,
+  "crest": -25.56,
+  "peak": -17.56999969482422,
+  "onset": 0.096,
+  "rise": 0.304,
+  "time": 2.62,
+  "peaks": [
+   438.5,
+   434.25,
+   658.0,
+   877.25,
+   1315.25
+  ],
+  "tuning": -5.63
+ },
+ "Violin_Section__VlnEns_susVib_A3_v1.wav": {
+  "group": "vln",
+  "approx": 69,
+  "vel": 1,
+  "duration": 10.7158,
+  "rms": -40.82,
+  "crest": -29.4,
+  "peak": -19.3700008392334,
+  "onset": 0.252,
+  "rise": 1.136,
+  "time": 7.328,
+  "peaks": [
+   439.0,
+   875.75,
+   435.75,
+   878.0,
+   881.25
+  ],
+  "tuning": -3.51
+ },
+ "Violin_Section__VlnEns_susVib_A3_v2.wav": {
+  "group": "vln",
+  "approx": 69,
+  "vel": 2,
+  "duration": 9.4765,
+  "rms": -31.45,
+  "crest": -23.47,
+  "peak": -15.369999885559082,
+  "onset": 0.06,
+  "rise": 0.292,
+  "time": 6.98,
+  "peaks": [
+   439.0,
+   441.75,
+   436.5,
+   879.5,
+   444.75
+  ],
+  "tuning": -2.95
+ },
+ "Violin_Section__VlnEns_susVib_B2_v1.wav": {
+  "group": "vln",
+  "approx": 59,
+  "vel": 1,
+  "duration": 13.1197,
+  "rms": -46.74,
+  "crest": -35.13,
+  "peak": -23.6299991607666,
+  "onset": 0.344,
+  "rise": 1.824,
+  "time": 11.184,
+  "peaks": [
+   494.0,
+   987.75,
+   491.25,
+   740.75,
+   743.25
+  ],
+  "tuning": -0.61
+ },
+ "Violin_Section__VlnEns_susVib_B2_v2.wav": {
+  "group": "vln",
+  "approx": 59,
+  "vel": 2,
+  "duration": 13.4543,
+  "rms": -33.34,
+  "crest": -26.44,
+  "peak": -15.5600004196167,
+  "onset": 0.052,
+  "rise": 0.536,
+  "time": 5.396,
+  "peaks": [
+   494.5,
+   492.0,
+   994.5,
+   498.25,
+   984.25
+  ],
+  "tuning": 0.75
+ },
+ "Violin_Section__VlnEns_susVib_B4_v1.wav": {
+  "group": "vln",
+  "approx": 83,
+  "vel": 1,
+  "duration": 11.6605,
+  "rms": -46.75,
+  "crest": -33.82,
+  "peak": -25.329999923706055,
+  "onset": 0.328,
+  "rise": 1.116,
+  "time": 3.704,
+  "peaks": [
+   990.5,
+   988.25,
+   1979.75,
+   1975.25,
+   1985.0
+  ],
+  "tuning": 1.6
+ },
+ "Violin_Section__VlnEns_susVib_B4_v2.wav": {
+  "group": "vln",
+  "approx": 83,
+  "vel": 2,
+  "duration": 10.9053,
+  "rms": -32.8,
+  "crest": -20.5,
+  "peak": -12.75,
+  "onset": 0.104,
+  "rise": 0.4,
+  "time": 4.484,
+  "peaks": [
+   984.75,
+   978.5,
+   2981.75,
+   976.0,
+   992.25
+  ],
+  "tuning": -1.4
+ },
+ "Violin_Section__VlnEns_susVib_C4_v1.wav": {
+  "group": "vln",
+  "approx": 72,
+  "vel": 1,
+  "duration": 11.6966,
+  "rms": -35.44,
+  "crest": -27.48,
+  "peak": -18.190000534057617,
+  "onset": 0.264,
+  "rise": 0.696,
+  "time": 8.416,
+  "peaks": [
+   524.25,
+   520.25,
+   528.5,
+   1044.75,
+   532.5
+  ],
+  "tuning": 2.31
+ },
+ "Violin_Section__VlnEns_susVib_C4_v2.wav": {
+  "group": "vln",
+  "approx": 72,
+  "vel": 2,
+  "duration": 11.4369,
+  "rms": -26.13,
+  "crest": -20.43,
+  "peak": -11.510000228881836,
+  "onset": 0.044,
+  "rise": 0.088,
+  "time": 9.904,
+  "peaks": [
+   524.0,
+   521.25,
+   518.75,
+   527.25,
+   1047.75
+  ],
+  "tuning": 1.26
+ },
+ "Violin_Section__VlnEns_susVib_D3_v1.wav": {
+  "group": "vln",
+  "approx": 62,
+  "vel": 1,
+  "duration": 11.688,
+  "rms": -43.89,
+  "crest": -32.22,
+  "peak": -21.739999771118164,
+  "onset": 0.34,
+  "rise": 1.656,
+  "time": 7.22,
+  "peaks": [
+   293.25,
+   588.5,
+   295.5,
+   583.75,
+   879.0
+  ],
+  "tuning": -0.64
+ },
+ "Violin_Section__VlnEns_susVib_D3_v2.wav": {
+  "group": "vln",
+  "approx": 62,
+  "vel": 2,
+  "duration": 13.9335,
+  "rms": -34.33,
+  "crest": -27.88,
+  "peak": -17.739999771118164,
+  "onset": 0.104,
+  "rise": 0.212,
+  "time": 10.388,
+  "peaks": [
+   589.0,
+   581.5,
+   594.0,
+   294.75,
+   586.5
+  ],
+  "tuning": 0.99
+ },
+ "Violin_Section__VlnEns_susVib_D5_v1.wav": {
+  "group": "vln",
+  "approx": 86,
+  "vel": 1,
+  "duration": 11.9972,
+  "rms": -39.07,
+  "crest": -28.14,
+  "peak": -19.610000610351562,
+  "onset": 0.38,
+  "rise": 0.868,
+  "time": 6.376,
+  "peaks": [
+   2352.75,
+   2345.75,
+   1183.75,
+   1186.5,
+   1178.0
+  ],
+  "tuning": 1.97
+ },
+ "Violin_Section__VlnEns_susVib_D5_v2.wav": {
+  "group": "vln",
+  "approx": 86,
+  "vel": 2,
+  "duration": 11.2031,
+  "rms": -28.77,
+  "crest": -21.78,
+  "peak": -12.180000305175781,
+  "onset": 0.152,
+  "rise": 0.512,
+  "time": 4.484,
+  "peaks": [
+   2360.0,
+   1148.5,
+   1183.75,
+   2368.75,
+   1186.5
+  ],
+  "tuning": -0.07
+ },
+ "Violin_Section__VlnEns_susVib_E4_v1.wav": {
+  "group": "vln",
+  "approx": 76,
+  "vel": 1,
+  "duration": 13.1264,
+  "rms": -43.7,
+  "crest": -32.65,
+  "peak": -21.639999389648438,
+  "onset": 0.372,
+  "rise": 1.336,
+  "time": 7.208,
+  "peaks": [
+   661.5,
+   1975.75,
+   659.25,
+   1320.25,
+   1316.0
+  ],
+  "tuning": 1.05
+ },
+ "Violin_Section__VlnEns_susVib_E4_v2.wav": {
+  "group": "vln",
+  "approx": 76,
+  "vel": 2,
+  "duration": 9.6518,
+  "rms": -33.47,
+  "crest": -27.8,
+  "peak": -16.649999618530273,
+  "onset": 0.084,
+  "rise": 0.168,
+  "time": 1.856,
+  "peaks": [
+   656.5,
+   1308.25,
+   661.0,
+   651.5,
+   1303.0
+  ],
+  "tuning": -3.48
+ },
+ "Violin_Section__VlnEns_susVib_F#3_v1.wav": {
+  "group": "vln",
+  "approx": 66,
+  "vel": 1,
+  "duration": 8.9885,
+  "rms": -39.67,
+  "crest": -33.53,
+  "peak": -23.549999237060547,
+  "onset": 0.444,
+  "rise": 0.824,
+  "time": 2.644,
+  "peaks": [
+   370.0,
+   739.5,
+   1105.5,
+   1109.75,
+   744.0
+  ],
+  "tuning": -0.12
+ },
+ "Violin_Section__VlnEns_susVib_F#3_v2.wav": {
+  "group": "vln",
+  "approx": 66,
+  "vel": 2,
+  "duration": 9.7549,
+  "rms": -33.76,
+  "crest": -26.85,
+  "peak": -15.40999984741211,
+  "onset": 0.132,
+  "rise": 0.468,
+  "time": 7.7,
+  "peaks": [
+   370.5,
+   1111.75,
+   741.25,
+   2227.75,
+   1116.5
+  ],
+  "tuning": 0.28
+ },
+ "Violin_Section__VlnEns_susVib_G2_v1.wav": {
+  "group": "vln",
+  "approx": 55,
+  "vel": 1,
+  "duration": 13.2748,
+  "rms": -45.94,
+  "crest": -36.36,
+  "peak": -25.65999984741211,
+  "onset": 0.168,
+  "rise": 0.652,
+  "time": 4.812,
+  "peaks": [
+   391.5,
+   585.75,
+   977.75,
+   783.0,
+   395.75
+  ],
+  "tuning": -2.67
+ },
+ "Violin_Section__VlnEns_susVib_G2_v2.wav": {
+  "group": "vln",
+  "approx": 55,
+  "vel": 2,
+  "duration": 15.2,
+  "rms": -35.11,
+  "crest": -27.91,
+  "peak": -17.799999237060547,
+  "onset": 0.056,
+  "rise": 0.476,
+  "time": 5.84,
+  "peaks": [
+   587.0,
+   978.25,
+   391.25,
+   782.5,
+   981.75
+  ],
+  "tuning": -1.24
+ },
+ "Violin_Section__VlnEns_susVib_G4_v1.wav": {
+  "group": "vln",
+  "approx": 79,
+  "vel": 1,
+  "duration": 13.2097,
+  "rms": -41.84,
+  "crest": -30.29,
+  "peak": -18.309999465942383,
+  "onset": 0.392,
+  "rise": 1.328,
+  "time": 4.864,
+  "peaks": [
+   785.0,
+   2346.5,
+   3138.75,
+   1562.5,
+   782.25
+  ],
+  "tuning": -1.74
+ },
+ "Violin_Section__VlnEns_susVib_G4_v2.wav": {
+  "group": "vln",
+  "approx": 79,
+  "vel": 2,
+  "duration": 12.1887,
+  "rms": -31.4,
+  "crest": -22.93,
+  "peak": -12.890000343322754,
+  "onset": 0.132,
+  "rise": 0.596,
+  "time": 4.184,
+  "peaks": [
+   779.0,
+   783.5,
+   785.75,
+   1562.75,
+   2340.5
+  ],
+  "tuning": -0.55
+ },
+ "gongHit_p.wav__gongHit_p.wav": {
+  "group": "gonghit",
+  "approx": null,
+  "vel": 1,
+  "duration": 29.4219,
+  "rms": -34.75,
+  "crest": -31.49,
+  "peak": -26.540000915527344,
+  "onset": 0.004,
+  "rise": 0.008,
+  "time": 0.32
+ },
+ "susCymb1-cresc-Long_v1.wav__susCymb1-cresc-Long_v1.wav": {
+  "group": "cymbal",
+  "approx": null,
+  "vel": 1,
+  "duration": 16.9572,
+  "rms": -45.95,
+  "crest": -20.76,
+  "peak": -10.220000267028809,
+  "onset": 0.244,
+  "rise": 4.568,
+  "time": 7.196
+ },
+ "susCymb1-cresc-Median_v1.wav__susCymb1-cresc-Median_v1.wav": {
+  "group": "cymbal",
+  "approx": null,
+  "vel": 1,
+  "duration": 12.9913,
+  "rms": -34.55,
+  "crest": -21.12,
+  "peak": -9.800000190734863,
+  "onset": 0.676,
+  "rise": 1.68,
+  "time": 3.584
+ },
+ "susCymb1-cresc-Short_v1.wav__susCymb1-cresc-Short_v1.wav": {
+  "group": "cymbal",
+  "approx": null,
+  "vel": 1,
+  "duration": 12.0267,
+  "rms": -25.43,
+  "crest": -18.53,
+  "peak": -8.460000038146973,
+  "onset": 0.328,
+  "rise": 0.888,
+  "time": 1.156
+ },
+ "Organ__NT5_Man3Quiet_122_rr1.wav": {
+  "group": "pipe",
+  "approx": 36,
+  "vel": 1,
+  "duration": 11.5507,
+  "rms": -53.73,
+  "crest": -44.59,
+  "peak": -33.939998626708984,
+  "onset": 0.056,
+  "rise": 0.324,
+  "time": 8.352,
+  "peaks": [
+   65.0,
+   195.25,
+   260.25,
+   331.5,
+   61.0
+  ],
+  "tuning": -8.45
+ },
+ "Organ__NT5_Man3Quiet_125_rr1.wav": {
+  "group": "pipe",
+  "approx": 39,
+  "vel": 1,
+  "duration": 11.633,
+  "rms": -44.03,
+  "crest": -40.71,
+  "peak": -28.950000762939453,
+  "onset": 0.004,
+  "rise": 0.104,
+  "time": 9.808,
+  "peaks": [
+   233.5,
+   235.75,
+   77.75
+  ],
+  "tuning": 2.61
+ },
+ "Organ__NT5_Man3Quiet_128_rr1.wav": {
+  "group": "pipe",
+  "approx": 42,
+  "vel": 1,
+  "duration": 12.1559,
+  "rms": -50.95,
+  "crest": -40.98,
+  "peak": -37.540000915527344,
+  "onset": 0.08,
+  "rise": 0.164,
+  "time": 0.316,
+  "peaks": [
+   92.25,
+   277.0,
+   461.5,
+   279.75,
+   286.75
+  ],
+  "tuning": -3.07
+ },
+ "Organ__NT5_Man3Quiet_131_rr1.wav": {
+  "group": "pipe",
+  "approx": 45,
+  "vel": 1,
+  "duration": 11.5718,
+  "rms": -31.95,
+  "crest": -30.1,
+  "peak": -26.3700008392334,
+  "onset": 0.124,
+  "rise": 0.216,
+  "time": 1.316,
+  "peaks": [
+   110.0,
+   330.0
+  ],
+  "tuning": -0.02
+ },
+ "Organ__NT5_Man3Quiet_134_rr1.wav": {
+  "group": "pipe",
+  "approx": 48,
+  "vel": 1,
+  "duration": 12.4861,
+  "rms": -32.53,
+  "crest": -28.59,
+  "peak": -25.030000686645508,
+  "onset": 0.064,
+  "rise": 0.136,
+  "time": 0.456,
+  "peaks": [
+   130.75,
+   392.25
+  ],
+  "tuning": -1.29
+ },
+ "Organ__NT5_Man3Quiet_137_rr1.wav": {
+  "group": "pipe",
+  "approx": 51,
+  "vel": 1,
+  "duration": 12.9774,
+  "rms": -38.5,
+  "crest": -34.58,
+  "peak": -24.610000610351562,
+  "onset": 0.088,
+  "rise": 0.124,
+  "time": 7.584,
+  "peaks": [
+   155.75,
+   467.25
+  ],
+  "tuning": 2.21
+ },
+ "Organ__NT5_Man3Quiet_140_rr1.wav": {
+  "group": "pipe",
+  "approx": 54,
+  "vel": 1,
+  "duration": 12.1309,
+  "rms": -26.52,
+  "crest": -24.68,
+  "peak": -22.170000076293945,
+  "onset": 0.06,
+  "rise": 0.108,
+  "time": 0.684,
+  "peaks": [
+   185.5,
+   556.75
+  ],
+  "tuning": 5.23
+ },
+ "Organ__NT5_Man3Quiet_143_rr1.wav": {
+  "group": "pipe",
+  "approx": 57,
+  "vel": 1,
+  "duration": 12.3652,
+  "rms": -42.91,
+  "crest": -38.91,
+  "peak": -29.889999389648438,
+  "onset": 0.048,
+  "rise": 0.092,
+  "time": 0.336,
+  "peaks": [
+   661.25,
+   220.5,
+   659.0
+  ],
+  "tuning": 3.64
+ },
+ "Organ__NT5_Man3Quiet_146_rr1.wav": {
+  "group": "pipe",
+  "approx": 60,
+  "vel": 1,
+  "duration": 12.1363,
+  "rms": -41.34,
+  "crest": -37.93,
+  "peak": -29.93000030517578,
+  "onset": 0.048,
+  "rise": 0.06,
+  "time": 10.448,
+  "peaks": [
+   262.0,
+   786.0
+  ],
+  "tuning": 2.48
+ },
+ "Organ__NT5_Man3Quiet_149_rr1.wav": {
+  "group": "pipe",
+  "approx": 63,
+  "vel": 1,
+  "duration": 12.7986,
+  "rms": -33.7,
+  "crest": -31.59,
+  "peak": -25.170000076293945,
+  "onset": 0.076,
+  "rise": 0.152,
+  "time": 10.236,
+  "peaks": [
+   311.25,
+   933.5
+  ],
+  "tuning": 0.26
+ },
+ "Organ__NT5_Man3Quiet_152_rr1.wav": {
+  "group": "pipe",
+  "approx": 66,
+  "vel": 1,
+  "duration": 12.2625,
+  "rms": -32.64,
+  "crest": -31.65,
+  "peak": -25.940000534057617,
+  "onset": 0.06,
+  "rise": 0.08,
+  "time": 7.616,
+  "peaks": [
+   370.0,
+   1110.0
+  ],
+  "tuning": 0.19
+ },
+ "Organ__NT5_Man3Quiet_155_rr1.wav": {
+  "group": "pipe",
+  "approx": 69,
+  "vel": 1,
+  "duration": 12.1376,
+  "rms": -41.24,
+  "crest": -34.83,
+  "peak": -27.440000534057617,
+  "onset": 0.052,
+  "rise": 0.076,
+  "time": 10.16,
+  "peaks": [
+   439.25,
+   1317.5
+  ],
+  "tuning": -3.13
+ },
+ "Organ__NT5_Man3Quiet_158_rr1.wav": {
+  "group": "pipe",
+  "approx": 72,
+  "vel": 1,
+  "duration": 12.1485,
+  "rms": -40.79,
+  "crest": -35.11,
+  "peak": -23.290000915527344,
+  "onset": 0.04,
+  "rise": 0.06,
+  "time": 10.264,
+  "peaks": [
+   522.25,
+   1566.5,
+   1044.25
+  ],
+  "tuning": -3.7
+ },
+ "Organ__NT5_Man3Quiet_161_rr1.wav": {
+  "group": "pipe",
+  "approx": 75,
+  "vel": 1,
+  "duration": 12.1874,
+  "rms": -34.62,
+  "crest": -32.57,
+  "peak": -17.950000762939453,
+  "onset": 0.048,
+  "rise": 0.072,
+  "time": 6.352,
+  "peaks": [
+   621.0,
+   1863.25
+  ],
+  "tuning": -3.2
+ },
+ "Organ__NT5_Man3Quiet_164_rr1.wav": {
+  "group": "pipe",
+  "approx": 78,
+  "vel": 1,
+  "duration": 12.0581,
+  "rms": -39.61,
+  "crest": -33.11,
+  "peak": -20.950000762939453,
+  "onset": 0.044,
+  "rise": 0.072,
+  "time": 10.092,
+  "peaks": [
+   739.75,
+   737.5,
+   2219.25,
+   742.0
+  ],
+  "tuning": -0.55
+ },
+ "Organ__NT5_Man3Quiet_167_rr1.wav": {
+  "group": "pipe",
+  "approx": 81,
+  "vel": 1,
+  "duration": 12.2918,
+  "rms": -37.35,
+  "crest": -34.3,
+  "peak": -18.030000686645508,
+  "onset": 0.044,
+  "rise": 0.088,
+  "time": 6.272,
+  "peaks": [
+   880.0
+  ],
+  "tuning": -0.11
+ },
+ "Organ__NT5_Man3Quiet_170_rr1.wav": {
+  "group": "pipe",
+  "approx": 84,
+  "vel": 1,
+  "duration": 12.2743,
+  "rms": -34.35,
+  "crest": -31.35,
+  "peak": -22.010000228881836,
+  "onset": 0.052,
+  "rise": 0.064,
+  "time": 5.508,
+  "peaks": [
+   1044.5
+  ],
+  "tuning": -3.37
+ },
+ "Organ__NT5_Man3Quiet_173_rr1.wav": {
+  "group": "pipe",
+  "approx": 87,
+  "vel": 1,
+  "duration": 12.0187,
+  "rms": -39.88,
+  "crest": -35.1,
+  "peak": -28.700000762939453,
+  "onset": 0.048,
+  "rise": 0.092,
+  "time": 0.188,
+  "peaks": [
+   1238.5,
+   1240.75,
+   1243.25
+  ],
+  "tuning": -7.93
+ },
+ "Organ__NT5_Man3Quiet_176_rr1.wav": {
+  "group": "pipe",
+  "approx": 90,
+  "vel": 1,
+  "duration": 11.7305,
+  "rms": -36.9,
+  "crest": -32.86,
+  "peak": -25.6200008392334,
+  "onset": 0.048,
+  "rise": 0.072,
+  "time": 0.204,
+  "peaks": [
+   1476.75,
+   2953.25
+  ],
+  "tuning": -3.86
+ },
+ "Organ__NT5_Man3Quiet_179_rr1.wav": {
+  "group": "pipe",
+  "approx": 93,
+  "vel": 1,
+  "duration": 11.4339,
+  "rms": -38.03,
+  "crest": -33.85,
+  "peak": -15.050000190734863,
+  "onset": 0.048,
+  "rise": 0.14,
+  "time": 6.536,
+  "peaks": [
+   1757.25,
+   1760.0,
+   1762.5,
+   1750.75,
+   1768.25
+  ],
+  "tuning": -2.53
+ },
+ "Organ__NT5_Man3Quiet_182_rr1.wav": {
+  "group": "pipe",
+  "approx": 96,
+  "vel": 1,
+  "duration": 11.995,
+  "rms": -45.09,
+  "crest": -40.38,
+  "peak": -32.130001068115234,
+  "onset": 0.044,
+  "rise": 0.06,
+  "time": 0.472,
+  "peaks": [
+   2091.25,
+   2093.5
+  ],
+  "tuning": -1.48
+ },
+ "Organ__NT5_PedalQuiet_064_rr1.wav": {
+  "group": "pedal",
+  "approx": 36,
+  "vel": 1,
+  "duration": 12.2586,
+  "rms": -30.35,
+  "crest": -24.43,
+  "peak": -19.700000762939453,
+  "onset": 0.104,
+  "rise": 0.38,
+  "time": 3.12,
+  "peaks": [
+   131.0,
+   197.25,
+   392.5,
+   328.75,
+   65.25
+  ],
+  "tuning": 2.04
+ },
+ "Organ__NT5_PedalQuiet_067_rr1.wav": {
+  "group": "pedal",
+  "approx": 39,
+  "vel": 1,
+  "duration": 11.9856,
+  "rms": -32.95,
+  "crest": -27.57,
+  "peak": -23.40999984741211,
+  "onset": 0.068,
+  "rise": 0.208,
+  "time": 0.488,
+  "peaks": [
+   234.5,
+   155.75,
+   466.5,
+   78.0,
+   390.0
+  ],
+  "tuning": 7.22
+ },
+ "Organ__NT5_PedalQuiet_070_rr1.wav": {
+  "group": "pedal",
+  "approx": 42,
+  "vel": 1,
+  "duration": 11.8415,
+  "rms": -24.77,
+  "crest": -20.5,
+  "peak": -16.780000686645508,
+  "onset": 0.096,
+  "rise": 0.18,
+  "time": 2.396,
+  "peaks": [
+   184.5,
+   92.75,
+   278.5
+  ],
+  "tuning": -2.38
+ },
+ "Organ__NT5_PedalQuiet_073_rr1.wav": {
+  "group": "pedal",
+  "approx": 45,
+  "vel": 1,
+  "duration": 11.6834,
+  "rms": -29.21,
+  "crest": -21.43,
+  "peak": -17.510000228881836,
+  "onset": 0.06,
+  "rise": 0.724,
+  "time": 3.6,
+  "peaks": [
+   219.5,
+   109.75,
+   330.75,
+   658.0
+  ],
+  "tuning": -2.71
+ },
+ "Organ__NT5_PedalQuiet_076_rr1.wav": {
+  "group": "pedal",
+  "approx": 48,
+  "vel": 1,
+  "duration": 12.1336,
+  "rms": -28.5,
+  "crest": -26.03,
+  "peak": -21.3700008392334,
+  "onset": 0.068,
+  "rise": 0.152,
+  "time": 1.88,
+  "peaks": [
+   130.5,
+   261.5,
+   392.5,
+   523.25
+  ],
+  "tuning": -3.36
+ },
+ "Organ__NT5_PedalQuiet_079_rr1.wav": {
+  "group": "pedal",
+  "approx": 51,
+  "vel": 1,
+  "duration": 12.0878,
+  "rms": -33.51,
+  "crest": -28.78,
+  "peak": -21.030000686645508,
+  "onset": 0.068,
+  "rise": 0.156,
+  "time": 3.608,
+  "peaks": [
+   310.5,
+   155.0,
+   467.0
+  ],
+  "tuning": -1.89
+ },
+ "Organ__NT5_PedalQuiet_082_rr1.wav": {
+  "group": "pedal",
+  "approx": 54,
+  "vel": 1,
+  "duration": 11.8873,
+  "rms": -31.87,
+  "crest": -27.99,
+  "peak": -20.989999771118164,
+  "onset": 0.06,
+  "rise": 0.112,
+  "time": 10.004,
+  "peaks": [
+   370.0,
+   185.25,
+   555.75
+  ],
+  "tuning": 0.61
+ },
+ "Organ__NT5_PedalQuiet_085_rr1.wav": {
+  "group": "pedal",
+  "approx": 57,
+  "vel": 1,
+  "duration": 12.0432,
+  "rms": -32.14,
+  "crest": -28.37,
+  "peak": -21.510000228881836,
+  "onset": 0.06,
+  "rise": 0.076,
+  "time": 10.256,
+  "peaks": [
+   219.75,
+   439.75,
+   659.5,
+   879.25
+  ],
+  "tuning": -1.91
+ },
+ "Organ__NT5_PedalQuiet_088_rr1.wav": {
+  "group": "pedal",
+  "approx": 60,
+  "vel": 1,
+  "duration": 12.2437,
+  "rms": -28.16,
+  "crest": -24.34,
+  "peak": -17.649999618530273,
+  "onset": 0.064,
+  "rise": 0.096,
+  "time": 0.412,
+  "peaks": [
+   261.25,
+   522.75,
+   783.75
+  ],
+  "tuning": -1.71
+ },
+ "Organ__NT5_PedalQuiet_091_rr1.wav": {
+  "group": "pedal",
+  "approx": 63,
+  "vel": 1,
+  "duration": 11.9012,
+  "rms": -28.02,
+  "crest": -24.09,
+  "peak": -18.360000610351562,
+  "onset": 0.068,
+  "rise": 0.128,
+  "time": 1.156,
+  "peaks": [
+   311.25,
+   624.0,
+   933.5
+  ],
+  "tuning": 1.31
+ },
+ "Organ__NT5_PedalQuiet_094_rr1.wav": {
+  "group": "pedal",
+  "approx": 66,
+  "vel": 1,
+  "duration": 11.9666,
+  "rms": -36.51,
+  "crest": -30.09,
+  "peak": -23.559999465942383,
+  "onset": 0.068,
+  "rise": 0.088,
+  "time": 5.532,
+  "peaks": [
+   740.75,
+   370.0,
+   1111.25,
+   738.5
+  ],
+  "tuning": 0.5
+ },
+ "Organ__Rode_Blower.wav": {
+  "group": "air",
+  "approx": null,
+  "vel": 1,
+  "duration": 37.1716,
+  "rms": -81.48,
+  "crest": -57.45,
+  "peak": -33.08000183105469,
+  "onset": 0.02,
+  "rise": 3.78,
+  "time": 34.78
+ },
+ "Organ__Rode_Man3Open_01.wav": {
+  "group": "pipe",
+  "approx": 36,
+  "vel": 2,
+  "duration": 12.6454,
+  "rms": -31.08,
+  "crest": -24.68,
+  "peak": -16.489999771118164,
+  "onset": 0.056,
+  "rise": 0.14,
+  "time": 7.44,
+  "peaks": [
+   130.75,
+   459.5,
+   226.0,
+   261.25,
+   196.75
+  ],
+  "tuning": 2.21
+ },
+ "Organ__Rode_Man3Open_04.wav": {
+  "group": "pipe",
+  "approx": 39,
+  "vel": 2,
+  "duration": 12.5077,
+  "rms": -30.78,
+  "crest": -25.04,
+  "peak": -17.18000030517578,
+  "onset": 0.048,
+  "rise": 0.08,
+  "time": 5.504,
+  "peaks": [
+   310.75,
+   234.25,
+   156.5,
+   313.25,
+   783.0
+  ],
+  "tuning": 4.43
+ },
+ "Organ__Rode_Man3Open_07.wav": {
+  "group": "pipe",
+  "approx": 42,
+  "vel": 2,
+  "duration": 12.6645,
+  "rms": -31.72,
+  "crest": -24.55,
+  "peak": -16.989999771118164,
+  "onset": 0.056,
+  "rise": 0.116,
+  "time": 2.788,
+  "peaks": [
+   741.75,
+   463.5,
+   185.25,
+   511.0,
+   370.0
+  ],
+  "tuning": 2.92
+ },
+ "Organ__Rode_Man3Open_10.wav": {
+  "group": "pipe",
+  "approx": 45,
+  "vel": 2,
+  "duration": 12.5153,
+  "rms": -32.8,
+  "crest": -29.14,
+  "peak": -19.579999923706055,
+  "onset": 0.052,
+  "rise": 0.128,
+  "time": 1.56,
+  "peaks": [
+   438.25,
+   1101.25,
+   220.0,
+   881.0,
+   495.25
+  ],
+  "tuning": -2.74
+ },
+ "Organ__Rode_Man3Open_13.wav": {
+  "group": "pipe",
+  "approx": 48,
+  "vel": 2,
+  "duration": 12.2979,
+  "rms": -33.37,
+  "crest": -27.1,
+  "peak": -17.610000610351562,
+  "onset": 0.06,
+  "rise": 0.108,
+  "time": 8.552,
+  "peaks": [
+   393.25,
+   522.75,
+   460.25,
+   261.75,
+   786.5
+  ],
+  "tuning": 1.97
+ },
+ "Organ__Rode_Man3Open_16.wav": {
+  "group": "pipe",
+  "approx": 51,
+  "vel": 2,
+  "duration": 12.4199,
+  "rms": -32.72,
+  "crest": -28.23,
+  "peak": -19.5,
+  "onset": 0.052,
+  "rise": 0.1,
+  "time": 2.016,
+  "peaks": [
+   467.5,
+   312.0,
+   622.75,
+   155.25,
+   936.75
+  ],
+  "tuning": 3.04
+ },
+ "Organ__Rode_Man3Open_19.wav": {
+  "group": "pipe",
+  "approx": 54,
+  "vel": 2,
+  "duration": 12.4562,
+  "rms": -33.25,
+  "crest": -29.14,
+  "peak": -18.020000457763672,
+  "onset": 0.052,
+  "rise": 0.104,
+  "time": 1.776,
+  "peaks": [
+   370.0,
+   185.25,
+   837.5,
+   372.25,
+   740.0
+  ],
+  "tuning": 3.55
+ },
+ "Organ__Rode_Man3Open_22.wav": {
+  "group": "pipe",
+  "approx": 57,
+  "vel": 2,
+  "duration": 12.2705,
+  "rms": -36.43,
+  "crest": -32.33,
+  "peak": -19.100000381469727,
+  "onset": 0.044,
+  "rise": 0.076,
+  "time": 2.752,
+  "peaks": [
+   219.75,
+   439.25,
+   1757.5,
+   773.0,
+   1320.0
+  ],
+  "tuning": -0.5
+ },
+ "Organ__Rode_Man3Open_25.wav": {
+  "group": "pipe",
+  "approx": 60,
+  "vel": 2,
+  "duration": 12.3617,
+  "rms": -32.03,
+  "crest": -27.38,
+  "peak": -18.549999237060547,
+  "onset": 0.06,
+  "rise": 0.124,
+  "time": 2.24,
+  "peaks": [
+   260.75,
+   1046.0,
+   522.25,
+   1833.5,
+   2090.75
+  ],
+  "tuning": -2.77
+ },
+ "Organ__Rode_Man3Open_28.wav": {
+  "group": "pipe",
+  "approx": 63,
+  "vel": 2,
+  "duration": 12.2402,
+  "rms": -36.22,
+  "crest": -30.82,
+  "peak": -22.270000457763672,
+  "onset": 0.048,
+  "rise": 0.084,
+  "time": 8.04,
+  "peaks": [
+   310.75,
+   621.75,
+   1861.0,
+   777.5,
+   3721.75
+  ],
+  "tuning": -1.6
+ },
+ "Organ__Rode_Man3Open_31.wav": {
+  "group": "pipe",
+  "approx": 66,
+  "vel": 2,
+  "duration": 12.2884,
+  "rms": -35.93,
+  "crest": -32.19,
+  "peak": -21.56999969482422,
+  "onset": 0.044,
+  "rise": 0.08,
+  "time": 2.164,
+  "peaks": [
+   370.5,
+   1477.5,
+   741.25,
+   925.25,
+   555.25
+  ],
+  "tuning": 0.55
+ },
+ "Organ__Rode_Man3Open_34.wav": {
+  "group": "pipe",
+  "approx": 69,
+  "vel": 2,
+  "duration": 12.4068,
+  "rms": -35.21,
+  "crest": -31.43,
+  "peak": -22.059999465942383,
+  "onset": 0.048,
+  "rise": 0.096,
+  "time": 3.72,
+  "peaks": [
+   439.25,
+   878.5,
+   883.5,
+   441.75,
+   1757.25
+  ],
+  "tuning": -1.0
+ },
+ "Organ__Rode_Man3Open_37.wav": {
+  "group": "pipe",
+  "approx": 72,
+  "vel": 2,
+  "duration": 12.4017,
+  "rms": -34.47,
+  "crest": -31.63,
+  "peak": -21.18000030517578,
+  "onset": 0.056,
+  "rise": 0.084,
+  "time": 5.904,
+  "peaks": [
+   1044.75,
+   522.5,
+   785.0,
+   1568.0,
+   261.75
+  ],
+  "tuning": -1.85
+ },
+ "Organ__Rode_Man3Open_40.wav": {
+  "group": "pipe",
+  "approx": 75,
+  "vel": 2,
+  "duration": 12.1246,
+  "rms": -38.43,
+  "crest": -33.17,
+  "peak": -23.15999984741211,
+  "onset": 0.056,
+  "rise": 0.096,
+  "time": 3.928,
+  "peaks": [
+   620.75,
+   1242.75,
+   624.0,
+   4968.5,
+   1865.0
+  ],
+  "tuning": -2.27
+ },
+ "Organ__Rode_Man3Open_43.wav": {
+  "group": "pipe",
+  "approx": 78,
+  "vel": 2,
+  "duration": 12.0167,
+  "rms": -39.64,
+  "crest": -36.65,
+  "peak": -24.739999771118164,
+  "onset": 0.044,
+  "rise": 0.064,
+  "time": 0.8,
+  "peaks": [
+   740.0,
+   1479.25,
+   1482.5,
+   370.0,
+   2223.75
+  ],
+  "tuning": 0.08
+ },
+ "Organ__Rode_Man3Open_46.wav": {
+  "group": "pipe",
+  "approx": 81,
+  "vel": 2,
+  "duration": 12.0699,
+  "rms": -41.81,
+  "crest": -37.19,
+  "peak": -26.56999969482422,
+  "onset": 0.048,
+  "rise": 0.116,
+  "time": 2.612,
+  "peaks": [
+   880.75,
+   1761.75,
+   1758.75,
+   2645.5,
+   3511.75
+  ],
+  "tuning": 1.37
+ },
+ "Organ__Rode_Man3Open_49.wav": {
+  "group": "pipe",
+  "approx": 84,
+  "vel": 2,
+  "duration": 12.1064,
+  "rms": -40.39,
+  "crest": -37.45,
+  "peak": -24.5,
+  "onset": 0.048,
+  "rise": 0.084,
+  "time": 1.568,
+  "peaks": [
+   4183.75,
+   523.5,
+   2089.75,
+   1044.0,
+   2098.75
+  ],
+  "tuning": -0.76
+ },
+ "Organ__Rode_Man3Open_52.wav": {
+  "group": "pipe",
+  "approx": 87,
+  "vel": 2,
+  "duration": 12.0049,
+  "rms": -38.88,
+  "crest": -32.87,
+  "peak": -24.899999618530273,
+  "onset": 0.052,
+  "rise": 0.096,
+  "time": 2.704,
+  "peaks": [
+   1244.0,
+   1247.0,
+   2484.25,
+   1240.5,
+   4970.5
+  ],
+  "tuning": -0.66
+ },
+ "Organ__Rode_Man3Open_55.wav": {
+  "group": "pipe",
+  "approx": 90,
+  "vel": 2,
+  "duration": 12.0261,
+  "rms": -39.57,
+  "crest": -35.21,
+  "peak": -25.950000762939453,
+  "onset": 0.048,
+  "rise": 0.148,
+  "time": 1.548,
+  "peaks": [
+   1478.5,
+   1476.0,
+   1481.0,
+   740.25,
+   4438.75
+  ],
+  "tuning": -1.24
+ },
+ "Organ__Rode_Man3Open_58.wav": {
+  "group": "pipe",
+  "approx": 93,
+  "vel": 2,
+  "duration": 12.153,
+  "rms": -43.81,
+  "crest": -39.44,
+  "peak": -29.270000457763672,
+  "onset": 0.036,
+  "rise": 0.056,
+  "time": 2.4,
+  "peaks": [
+   3514.25,
+   7038.75,
+   1755.75,
+   3516.75,
+   1760.5
+  ],
+  "tuning": -2.05
+ },
+ "Organ__Rode_Man3Open_61.wav": {
+  "group": "pipe",
+  "approx": 96,
+  "vel": 2,
+  "duration": 11.9005,
+  "rms": -41.77,
+  "crest": -37.58,
+  "peak": -28.989999771118164,
+  "onset": 0.048,
+  "rise": 0.08,
+  "time": 6.736,
+  "peaks": [
+   2088.25,
+   4168.75,
+   6254.5,
+   2084.75,
+   2093.5
+  ],
+  "tuning": -4.47
+ },
+ "Organ__Rode_Pedal_01.wav": {
+  "group": "pedal",
+  "approx": 36,
+  "vel": 2,
+  "duration": 13.7732,
+  "rms": -19.48,
+  "crest": -12.65,
+  "peak": -5.099999904632568,
+  "onset": 0.072,
+  "rise": 0.2,
+  "time": 5.244,
+  "peaks": [
+   261.5,
+   131.0,
+   65.5,
+   293.25,
+   163.0
+  ],
+  "tuning": -1.51
+ },
+ "Organ__Rode_Pedal_04.wav": {
+  "group": "pedal",
+  "approx": 39,
+  "vel": 2,
+  "duration": 12.8957,
+  "rms": -18.87,
+  "crest": -12.69,
+  "peak": -4.369999885559082,
+  "onset": 0.08,
+  "rise": 0.16,
+  "time": 7.652,
+  "peaks": [
+   311.0,
+   77.5,
+   155.5,
+   387.75,
+   622.25
+  ],
+  "tuning": -2.9
+ },
+ "Organ__Rode_Pedal_07.wav": {
+  "group": "pedal",
+  "approx": 42,
+  "vel": 2,
+  "duration": 12.7659,
+  "rms": -19.43,
+  "crest": -13.31,
+  "peak": -5.550000190734863,
+  "onset": 0.088,
+  "rise": 0.184,
+  "time": 7.444,
+  "peaks": [
+   138.5,
+   92.5,
+   46.25,
+   299.75,
+   185.25
+  ],
+  "tuning": -0.08
+ },
+ "Organ__Rode_Pedal_10.wav": {
+  "group": "pedal",
+  "approx": 45,
+  "vel": 2,
+  "duration": 12.8044,
+  "rms": -22.64,
+  "crest": -16.39,
+  "peak": -9.09000015258789,
+  "onset": 0.056,
+  "rise": 0.14,
+  "time": 7.068,
+  "peaks": [
+   219.25,
+   110.25,
+   660.5,
+   330.0,
+   164.75
+  ],
+  "tuning": -1.83
+ },
+ "Organ__Rode_Pedal_13.wav": {
+  "group": "pedal",
+  "approx": 48,
+  "vel": 2,
+  "duration": 12.7044,
+  "rms": -23.69,
+  "crest": -16.1,
+  "peak": -7.940000057220459,
+  "onset": 0.06,
+  "rise": 0.128,
+  "time": 7.288,
+  "peaks": [
+   327.0,
+   196.0,
+   522.0,
+   261.75,
+   392.5
+  ],
+  "tuning": -1.64
+ },
+ "Organ__Rode_Pedal_16.wav": {
+  "group": "pedal",
+  "approx": 51,
+  "vel": 2,
+  "duration": 12.6959,
+  "rms": -23.61,
+  "crest": -18.82,
+  "peak": -7.570000171661377,
+  "onset": 0.06,
+  "rise": 0.112,
+  "time": 7.048,
+  "peaks": [
+   466.25,
+   154.25,
+   628.75,
+   77.25,
+   707.5
+  ],
+  "tuning": -0.36
+ },
+ "Organ__Rode_Pedal_19.wav": {
+  "group": "pedal",
+  "approx": 54,
+  "vel": 2,
+  "duration": 12.8296,
+  "rms": -24.89,
+  "crest": -18.49,
+  "peak": -9.760000228881836,
+  "onset": 0.06,
+  "rise": 0.116,
+  "time": 6.252,
+  "peaks": [
+   462.75,
+   555.25,
+   185.25,
+   277.75,
+   647.75
+  ],
+  "tuning": 0.82
+ },
+ "Organ__Rode_Pedal_22.wav": {
+  "group": "pedal",
+  "approx": 57,
+  "vel": 2,
+  "duration": 12.6788,
+  "rms": -23.13,
+  "crest": -18.2,
+  "peak": -9.220000267028809,
+  "onset": 0.06,
+  "rise": 0.136,
+  "time": 2.016,
+  "peaks": [
+   219.25,
+   438.25,
+   551.25,
+   384.0,
+   1102.25
+  ],
+  "tuning": -3.12
+ },
+ "Organ__Rode_Pedal_25.wav": {
+  "group": "pedal",
+  "approx": 60,
+  "vel": 2,
+  "duration": 12.7102,
+  "rms": -26.64,
+  "crest": -22.8,
+  "peak": -12.130000114440918,
+  "onset": 0.048,
+  "rise": 0.096,
+  "time": 9.692,
+  "peaks": [
+   261.0,
+   130.75,
+   783.5,
+   521.75,
+   1045.0
+  ],
+  "tuning": -3.89
+ },
+ "Organ__Rode_Pedal_28.wav": {
+  "group": "pedal",
+  "approx": 63,
+  "vel": 2,
+  "duration": 12.4395,
+  "rms": -25.6,
+  "crest": -20.61,
+  "peak": -11.5600004196167,
+  "onset": 0.056,
+  "rise": 0.152,
+  "time": 1.936,
+  "peaks": [
+   310.5,
+   156.25,
+   934.5,
+   1090.25,
+   1242.25
+  ],
+  "tuning": -0.84
+ },
+ "Organ__Rode_Pedal_31.wav": {
+  "group": "pedal",
+  "approx": 66,
+  "vel": 2,
+  "duration": 12.6864,
+  "rms": -26.28,
+  "crest": -21.52,
+  "peak": -10.520000457763672,
+  "onset": 0.056,
+  "rise": 0.136,
+  "time": 5.688,
+  "peaks": [
+   184.25,
+   552.75,
+   368.5,
+   1013.25,
+   740.75
+  ],
+  "tuning": -2.45
+ }
+}

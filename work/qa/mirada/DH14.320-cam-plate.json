@@ -1,0 +1,40 @@
+{
+  "size": [
+    2560,
+    1382
+  ],
+  "camera": "14 \u2022 Mallorca, una sola mirada",
+  "cameraFrame": [
+    [
+      4137.0439453125,
+      143.9609375
+    ],
+    [
+      4137.1279296875,
+      2420.0332565307617
+    ],
+    [
+      90.86245727539062,
+      2420.0020141601562
+    ],
+    [
+      90.76017761230469,
+      143.971923828125
+    ]
+  ],
+  "shot": {
+    "Edit frame": "2808",
+    "MM SS FF": "01:56:23",
+    "Calendar": "Interpretation",
+    "Sequence": "DH14",
+    "Sequence frame": "320",
+    "Film roll": "DH14",
+    "Roll frame": "320",
+    "Scene": "14_Gloria",
+    "Animation frame": "1419.56156",
+    "Shutter": "0.1774",
+    "Sample limit": "48",
+    "Other exposure": ""
+  },
+  "meshStats": "Scene Collection | 14 \u2022 Mallorca, una sola mirada | Verts:31,923,661 | Faces:27,964,394 | Tris:40,740,139 | Objects:1/7,132 | Duration: 00:05+11 (Frame 110/131) | Memory: 7.48 GiB | 4.5.17"
+}

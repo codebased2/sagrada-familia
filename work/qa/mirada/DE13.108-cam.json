@@ -1,0 +1,40 @@
+{
+  "size": [
+    2560,
+    1382
+  ],
+  "camera": "13d   Festa de la llum",
+  "cameraFrame": [
+    [
+      4137.1484375,
+      143.95654296875
+    ],
+    [
+      4137.14306640625,
+      2420.0018157958984
+    ],
+    [
+      90.88860321044922,
+      2419.988555908203
+    ],
+    [
+      90.87762451171875,
+      143.97119140625
+    ]
+  ],
+  "shot": {
+    "Edit frame": "2482",
+    "MM SS FF": "01:43:09",
+    "Calendar": "2026",
+    "Sequence": "DE13",
+    "Sequence frame": "108",
+    "Film roll": "DE13",
+    "Roll frame": "108",
+    "Scene": "EstanyR",
+    "Animation frame": "1307.24223",
+    "Shutter": "0.1117",
+    "Sample limit": "64",
+    "Other exposure": ""
+  },
+  "meshStats": "Scene Collection | 13d   Festa de la llum | Verts:29,994,379 | Faces:26,295,518 | Tris:37,235,745 | Objects:1/7,102 | Duration: 00:01+08 (Frame 30/32) | Memory: 7.27 GiB | 4.5.17"
+}

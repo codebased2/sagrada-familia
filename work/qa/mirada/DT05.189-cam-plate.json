@@ -1,0 +1,40 @@
+{
+  "size": [
+    2560,
+    1382
+  ],
+  "camera": "04\u201305  \u2022  Del carro als campanars",
+  "cameraFrame": [
+    [
+      4137.0498046875,
+      144.080078125
+    ],
+    [
+      4137.130859375,
+      2420.0228118896484
+    ],
+    [
+      90.95206451416016,
+      2420.006690979004
+    ],
+    [
+      90.91795349121094,
+      144.0390625
+    ]
+  ],
+  "shot": {
+    "Edit frame": "775",
+    "MM SS FF": "00:32:06",
+    "Calendar": "1930",
+    "Sequence": "DT05",
+    "Sequence frame": "189",
+    "Film roll": "FC05",
+    "Roll frame": "189",
+    "Scene": "RoserU",
+    "Animation frame": "511.79798",
+    "Shutter": "0.1892",
+    "Sample limit": "48",
+    "Other exposure": ""
+  },
+  "meshStats": "Scene Collection | 04\u201305  \u2022  Del carro als campanars | Verts:12,427,866 | Faces:10,756,306 | Tris:16,894,846 | Objects:1/5,115 | Duration: 00:10+17 (Frame 242/257) | Memory: 7.94 GiB | 4.5.17"
+}

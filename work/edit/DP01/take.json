@@ -1,0 +1,10 @@
+{
+ "scene": "01_Lloses",
+ "stem": "DP01",
+ "first": 1,
+ "last": 98,
+ "spp": 48,
+ "batch": 18,
+ "sha256": "0758775208910434edfbdcb0cd011c8c6cf46bc67b5825b6fd6e5859c44823a4",
+ "plan": "351a1aed060c5a40f958ad14370e84e5021dd05c3abf75615c5e0c35dccc3e2e"
+}

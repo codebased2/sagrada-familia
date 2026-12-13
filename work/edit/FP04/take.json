@@ -1,0 +1,10 @@
+{
+ "scene": "CarroU",
+ "stem": "FP04",
+ "first": 1,
+ "last": 54,
+ "spp": 48,
+ "batch": 10,
+ "sha256": "0ec8b4eaba486c43bc64fcbd237a1b67a3ad40fe8629300674e44c833a4678a1",
+ "plan": "424dc9b9aeddc269ee30b6344281e00750900a9ed057e3027a59a451f528bc19"
+}

@@ -1,0 +1,9 @@
+facade,tower,measured_tip_x,measured_tip_y,max_z,p99_z,n,note
+Nativity,Barnabas,33.566,-15.09,98.466,98.345,286,sampled upper envelope
+Nativity,Simon,33.547,-7.506,107.139,107.125,307,sampled upper envelope
+Nativity,Jude,33.59,7.532,107.114,107.049,295,sampled upper envelope
+Nativity,Matthias,33.63,14.297,99.522,99.432,2197,scaffold on tip
+Passion,James the Less,-35.837,14.253,102.084,102.021,387,sampled upper envelope
+Passion,Bartholomew,-35.313,7.491,113.773,112.346,394,few isolated returns above main cap
+Passion,Thomas,-35.399,-7.723,112.0,111.916,354,sampled upper envelope
+Passion,Philip,-35.95,-15.12,102.12,102.033,403,sampled upper envelope

@@ -1,0 +1,10 @@
+{
+ "scene": "10_Vitralls",
+ "stem": "DM10",
+ "first": 1,
+ "last": 145,
+ "spp": 40,
+ "batch": 20,
+ "sha256": "79cf1acda9589aa57e7409911f7598fa816b70f181a8513e8d604fece3f6c047",
+ "plan": "0f091c524c850b04c480d4c3fd183026b231c98050bf4707feb4ac1925e7240e"
+}

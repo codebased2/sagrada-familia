@@ -1,0 +1,197 @@
+facade,tower,z_m,cx_m,cy_m,x_radius_m,y_radius_m,inliers,sectors_of_12,median_residual_m,note
+Nativity,Barnabas,32.0,33.796,-14.823,4.083,3.771,187,11,0.203,partial
+Nativity,Barnabas,35.0,33.732,-14.35,4.001,4.018,186,9,0.35,partial
+Nativity,Barnabas,38.0,33.618,-14.642,3.59,3.723,138,11,0.274,partial
+Nativity,Barnabas,41.0,33.451,-14.829,3.639,3.801,133,11,0.128,partial
+Nativity,Barnabas,44.0,33.621,-15.062,3.807,3.677,156,11,0.045,sampled
+Nativity,Barnabas,47.0,33.7,-14.925,3.764,3.722,178,10,0.077,sampled
+Nativity,Barnabas,50.0,33.676,-14.86,3.705,3.788,236,11,0.073,sampled
+Nativity,Barnabas,53.0,33.611,-14.896,3.616,3.673,219,11,0.066,sampled
+Nativity,Barnabas,56.0,33.615,-14.969,3.533,3.516,223,12,0.06,sampled
+Nativity,Barnabas,59.0,33.638,-14.939,3.398,3.389,230,12,0.075,sampled
+Nativity,Barnabas,62.0,33.585,-14.879,3.228,3.304,259,12,0.08,sampled
+Nativity,Barnabas,65.0,33.579,-14.974,3.004,2.989,209,11,0.076,sampled
+Nativity,Barnabas,68.0,33.668,-15.011,2.694,2.709,200,12,0.117,sampled
+Nativity,Barnabas,71.0,33.615,-14.68,2.347,2.697,241,12,0.198,sampled
+Nativity,Barnabas,74.0,33.581,-14.969,2.308,2.189,161,12,0.105,sampled
+Nativity,Barnabas,77.0,33.604,-14.993,2.034,1.938,167,12,0.125,sampled
+Nativity,Barnabas,80.0,33.564,-14.965,1.722,1.677,145,12,0.082,sampled
+Nativity,Barnabas,83.0,33.559,-14.931,1.493,1.367,114,12,0.106,sampled
+Nativity,Barnabas,86.0,33.566,-14.883,1.11,1.096,77,11,0.161,finial
+Nativity,Barnabas,89.0,33.506,-14.915,1.276,1.224,79,12,0.105,finial
+Nativity,Barnabas,92.0,33.498,-14.796,0.946,0.895,61,11,0.116,finial
+Nativity,Barnabas,95.0,33.542,-14.975,1.067,0.986,29,7,0.185,finial
+Nativity,Simon,32.0,33.56,-7.484,4.406,3.693,35,6,0.181,partial
+Nativity,Simon,35.0,33.503,-7.521,4.372,3.619,128,8,0.421,partial
+Nativity,Simon,38.0,33.594,-7.448,4.085,3.752,86,9,0.15,partial
+Nativity,Simon,41.0,33.409,-7.313,3.826,3.799,101,9,0.232,partial
+Nativity,Simon,44.0,33.377,-7.427,3.751,3.313,101,11,0.288,sampled
+Nativity,Simon,47.0,33.52,-7.556,3.805,3.486,89,10,0.149,sampled
+Nativity,Simon,50.0,33.651,-7.482,3.886,3.714,132,10,0.088,sampled
+Nativity,Simon,53.0,33.655,-7.441,3.824,3.698,185,11,0.08,sampled
+Nativity,Simon,56.0,33.617,-7.354,3.752,3.653,193,12,0.107,sampled
+Nativity,Simon,59.0,33.595,-7.444,3.73,3.646,188,12,0.059,sampled
+Nativity,Simon,62.0,33.632,-7.433,3.589,3.619,219,12,0.082,sampled
+Nativity,Simon,65.0,33.629,-7.424,3.518,3.445,196,12,0.071,sampled
+Nativity,Simon,68.0,33.565,-7.411,3.353,3.324,181,12,0.069,sampled
+Nativity,Simon,71.0,33.577,-7.483,3.2,3.258,242,12,0.091,sampled
+Nativity,Simon,74.0,33.597,-7.388,2.972,2.924,258,12,0.106,sampled
+Nativity,Simon,77.0,33.496,-7.341,2.68,2.635,214,12,0.118,sampled
+Nativity,Simon,80.0,33.552,-7.401,2.424,2.372,222,12,0.12,sampled
+Nativity,Simon,83.0,33.633,-7.455,2.266,2.214,180,12,0.116,sampled
+Nativity,Simon,86.0,33.638,-7.453,2.011,1.995,167,12,0.103,sampled
+Nativity,Simon,89.0,33.571,-7.421,1.723,1.685,146,12,0.096,sampled
+Nativity,Simon,92.0,33.563,-7.383,1.446,1.366,116,12,0.123,sampled
+Nativity,Simon,95.0,33.554,-7.378,1.126,1.025,71,12,0.124,finial
+Nativity,Simon,98.0,33.56,-7.366,1.145,1.172,85,12,0.106,finial
+Nativity,Simon,101.0,33.553,-7.357,0.919,0.833,69,12,0.122,finial
+Nativity,Simon,104.0,33.564,-7.451,1.026,1.848,49,12,0.128,finial
+Nativity,Jude,32.0,33.436,7.732,4.461,3.835,56,9,0.17,partial
+Nativity,Jude,35.0,33.501,7.471,4.279,3.602,61,8,0.374,partial
+Nativity,Jude,38.0,33.722,7.682,3.987,3.693,57,8,0.157,partial
+Nativity,Jude,41.0,33.253,7.467,4.206,3.806,66,9,0.204,partial
+Nativity,Jude,44.0,32.902,7.654,4.284,3.623,56,10,0.369,sampled
+Nativity,Jude,47.0,33.107,7.814,4.197,3.712,81,9,0.304,sampled
+Nativity,Jude,50.0,33.439,7.582,4.236,3.601,83,11,0.449,sampled
+Nativity,Jude,53.0,33.537,7.543,4.065,3.728,87,12,0.148,sampled
+Nativity,Jude,56.0,33.629,7.633,3.785,3.739,109,12,0.086,sampled
+Nativity,Jude,59.0,33.606,7.671,3.766,3.714,125,11,0.093,sampled
+Nativity,Jude,62.0,33.66,7.66,3.632,3.618,147,12,0.082,sampled
+Nativity,Jude,65.0,33.598,7.707,3.624,3.555,149,10,0.076,sampled
+Nativity,Jude,68.0,33.559,7.72,3.459,3.426,157,10,0.095,sampled
+Nativity,Jude,71.0,33.603,8.142,3.367,3.704,187,10,0.135,sampled
+Nativity,Jude,74.0,33.252,8.15,3.581,3.392,126,11,0.492,partial
+Nativity,Jude,77.0,33.58,7.617,2.709,2.772,105,10,0.076,sampled
+Nativity,Jude,80.0,32.932,7.349,3.295,3.275,142,9,0.844,partial
+Nativity,Jude,83.0,33.425,7.083,3.099,3.079,157,9,0.252,sampled
+Nativity,Jude,86.0,33.414,7.576,2.896,2.876,139,11,0.478,sampled
+Nativity,Jude,89.0,33.154,7.198,2.693,2.673,237,10,0.978,partial
+Nativity,Jude,92.0,33.292,7.722,2.493,2.473,98,11,0.367,sampled
+Nativity,Jude,95.0,33.403,7.354,2.293,2.273,462,12,0.946,finial
+Nativity,Jude,98.0,33.72,7.653,2.159,2.139,257,12,0.494,finial
+Nativity,Jude,101.0,33.498,7.574,1.036,0.797,63,11,0.146,finial
+Nativity,Jude,104.0,33.519,7.54,1.003,1.801,60,12,0.181,finial
+Nativity,Matthias,32.0,33.61,14.35,4.41,3.584,118,10,0.342,partial
+Nativity,Matthias,35.0,33.742,14.35,3.915,3.516,91,11,0.236,partial
+Nativity,Matthias,38.0,33.522,14.35,3.824,3.42,67,9,0.326,partial
+Nativity,Matthias,41.0,33.414,14.471,3.629,3.557,71,10,0.256,partial
+Nativity,Matthias,44.0,33.609,14.438,3.832,3.68,81,11,0.128,sampled
+Nativity,Matthias,47.0,33.711,14.391,3.825,3.735,102,10,0.073,sampled
+Nativity,Matthias,50.0,33.696,14.379,3.794,3.653,93,10,0.099,sampled
+Nativity,Matthias,53.0,33.649,14.372,3.687,3.563,106,11,0.109,sampled
+Nativity,Matthias,56.0,33.683,14.469,3.565,3.409,104,12,0.092,sampled
+Nativity,Matthias,59.0,33.693,14.393,3.458,3.304,131,12,0.084,sampled
+Nativity,Matthias,62.0,33.647,14.396,3.302,3.164,109,12,0.076,sampled
+Nativity,Matthias,65.0,33.607,14.396,3.034,3.008,84,10,0.102,sampled
+Nativity,Matthias,68.0,33.73,14.482,2.753,2.703,70,10,0.115,scaffolding
+Nativity,Matthias,71.0,33.241,15.054,3.429,3.409,149,10,0.648,scaffolding
+Nativity,Matthias,74.0,33.081,14.359,3.271,3.251,117,9,0.463,scaffolding
+Nativity,Matthias,77.0,33.55,14.45,3.05,3.03,123,10,0.423,scaffolding
+Nativity,Matthias,80.0,32.844,14.894,2.829,2.809,158,8,0.892,scaffolding
+Nativity,Matthias,83.0,33.519,14.433,2.61,2.59,69,9,0.185,scaffolding
+Nativity,Matthias,86.0,32.702,15.172,2.392,2.372,136,8,1.171,scaffolding
+Nativity,Matthias,89.0,32.863,14.35,2.19,2.17,46,7,0.672,scaffolding
+Nativity,Matthias,92.0,32.853,14.851,2.106,2.086,124,10,1.495,scaffolding
+Nativity,Matthias,95.0,33.495,14.35,2.433,2.413,310,12,0.424,scaffolding
+Passion,James the Less,32.0,-35.909,14.364,5.17,3.83,116,8,0.073,partial
+Passion,James the Less,35.0,-35.969,14.35,5.142,3.826,123,7,0.057,partial
+Passion,James the Less,38.0,-35.993,14.35,4.986,3.633,131,7,0.189,partial
+Passion,James the Less,41.0,-35.671,14.435,5.086,3.644,126,7,0.314,partial
+Passion,James the Less,44.0,-36.053,14.404,4.867,3.682,103,9,0.153,sampled
+Passion,James the Less,47.0,-36.135,14.414,4.911,3.809,139,12,0.057,sampled
+Passion,James the Less,50.0,-36.149,14.35,4.881,3.769,185,10,0.054,sampled
+Passion,James the Less,53.0,-36.092,14.35,4.751,3.742,206,10,0.085,sampled
+Passion,James the Less,56.0,-36.078,14.383,4.673,3.586,214,10,0.076,sampled
+Passion,James the Less,59.0,-36.124,14.385,4.493,3.506,227,10,0.09,sampled
+Passion,James the Less,62.0,-36.099,14.35,4.299,3.313,233,12,0.081,sampled
+Passion,James the Less,65.0,-36.045,14.368,4.045,3.094,242,12,0.103,sampled
+Passion,James the Less,68.0,-36.134,14.412,3.714,2.906,229,12,0.104,sampled
+Passion,James the Less,71.0,-36.167,14.35,3.385,2.703,204,12,0.11,sampled
+Passion,James the Less,74.0,-36.059,14.35,3.122,2.551,236,12,0.146,sampled
+Passion,James the Less,77.0,-36.105,14.35,2.743,2.347,230,12,0.199,sampled
+Passion,James the Less,80.0,-36.073,14.35,2.481,2.105,204,12,0.233,sampled
+Passion,James the Less,83.0,-36.094,14.35,2.114,1.77,223,12,0.202,sampled
+Passion,James the Less,86.0,-36.024,14.35,1.785,1.496,129,12,0.141,sampled
+Passion,James the Less,89.0,-36.096,14.361,1.326,1.096,106,12,0.142,finial
+Passion,James the Less,92.0,-36.042,14.35,1.226,1.18,103,12,0.181,finial
+Passion,James the Less,95.0,-35.874,14.35,0.894,0.9,71,12,0.163,finial
+Passion,James the Less,98.0,-35.986,14.35,1.162,1.392,50,8,0.185,finial
+Passion,James the Less,101.0,-36.132,14.35,1.25,1.536,205,12,0.354,finial
+Passion,Bartholomew,32.0,-35.494,7.549,4.966,3.93,83,7,0.051,partial
+Passion,Bartholomew,35.0,-35.553,7.491,4.827,3.847,106,7,0.052,partial
+Passion,Bartholomew,38.0,-35.577,7.558,4.807,3.816,90,6,0.071,partial
+Passion,Bartholomew,41.0,-35.844,7.574,4.575,3.877,121,7,0.049,partial
+Passion,Bartholomew,44.0,-35.498,7.482,4.681,3.879,164,9,0.15,sampled
+Passion,Bartholomew,47.0,-35.202,7.565,4.875,3.684,150,10,0.264,sampled
+Passion,Bartholomew,50.0,-35.402,7.601,4.862,3.771,138,10,0.155,sampled
+Passion,Bartholomew,53.0,-35.492,7.605,4.902,3.943,155,11,0.093,sampled
+Passion,Bartholomew,56.0,-35.488,7.506,4.911,3.926,183,12,0.071,sampled
+Passion,Bartholomew,59.0,-35.448,7.535,4.862,3.83,224,12,0.093,sampled
+Passion,Bartholomew,62.0,-35.426,7.525,4.797,3.793,235,11,0.082,sampled
+Passion,Bartholomew,65.0,-35.47,7.529,4.681,3.709,265,11,0.089,sampled
+Passion,Bartholomew,68.0,-35.425,7.474,4.565,3.607,283,11,0.075,sampled
+Passion,Bartholomew,71.0,-35.405,7.48,4.417,3.446,318,11,0.084,sampled
+Passion,Bartholomew,74.0,-35.442,7.533,4.155,3.327,311,12,0.09,sampled
+Passion,Bartholomew,77.0,-35.441,7.463,3.93,3.084,252,11,0.083,sampled
+Passion,Bartholomew,80.0,-35.361,7.443,3.576,2.814,256,12,0.116,sampled
+Passion,Bartholomew,83.0,-35.351,7.494,3.201,2.484,210,12,0.182,sampled
+Passion,Bartholomew,86.0,-35.427,7.521,3.012,2.493,303,12,0.19,sampled
+Passion,Bartholomew,89.0,-35.432,7.48,2.558,2.153,226,12,0.228,sampled
+Passion,Bartholomew,92.0,-35.42,7.504,2.205,1.898,214,12,0.204,sampled
+Passion,Bartholomew,95.0,-35.454,7.494,1.912,1.582,213,12,0.197,sampled
+Passion,Bartholomew,98.0,-35.471,7.471,1.368,1.176,115,12,0.13,sampled
+Passion,Bartholomew,101.0,-35.47,7.51,1.262,1.16,69,12,0.207,finial
+Passion,Bartholomew,104.0,-35.306,7.491,1.066,1.119,108,12,0.177,finial
+Passion,Bartholomew,107.0,-35.488,7.478,1.105,0.635,53,12,0.177,finial
+Passion,Bartholomew,110.0,-35.625,7.459,1.051,1.571,191,12,0.345,finial
+Passion,Thomas,32.0,-35.159,-7.513,5.196,3.881,80,7,0.042,partial
+Passion,Thomas,35.0,-35.409,-7.462,4.943,3.761,114,9,0.053,partial
+Passion,Thomas,38.0,-35.465,-7.507,4.918,3.729,89,8,0.047,partial
+Passion,Thomas,41.0,-35.51,-7.567,4.895,3.845,118,9,0.069,partial
+Passion,Thomas,44.0,-35.408,-7.379,4.732,3.75,164,9,0.18,sampled
+Passion,Thomas,47.0,-35.275,-7.546,4.781,3.531,145,10,0.265,sampled
+Passion,Thomas,50.0,-35.399,-7.638,4.823,3.714,100,9,0.085,sampled
+Passion,Thomas,53.0,-35.484,-7.583,4.837,3.911,133,9,0.064,sampled
+Passion,Thomas,56.0,-35.45,-7.425,4.92,3.752,193,11,0.103,sampled
+Passion,Thomas,59.0,-35.411,-7.48,4.862,3.77,218,12,0.086,sampled
+Passion,Thomas,62.0,-35.391,-7.513,4.797,3.769,239,12,0.086,sampled
+Passion,Thomas,65.0,-35.466,-7.475,4.681,3.671,268,12,0.091,sampled
+Passion,Thomas,68.0,-35.432,-7.471,4.565,3.579,261,12,0.081,sampled
+Passion,Thomas,71.0,-35.379,-7.52,4.423,3.47,276,12,0.086,sampled
+Passion,Thomas,74.0,-35.446,-7.526,4.155,3.295,323,12,0.093,sampled
+Passion,Thomas,77.0,-35.451,-7.457,3.912,3.083,288,12,0.084,sampled
+Passion,Thomas,80.0,-35.296,-7.427,3.536,2.774,236,12,0.15,sampled
+Passion,Thomas,83.0,-35.373,-7.501,3.215,2.484,208,12,0.167,sampled
+Passion,Thomas,86.0,-35.463,-7.503,2.961,2.501,287,12,0.197,sampled
+Passion,Thomas,89.0,-35.433,-7.451,2.498,2.228,216,12,0.227,sampled
+Passion,Thomas,92.0,-35.447,-7.491,2.2,1.854,218,12,0.224,sampled
+Passion,Thomas,95.0,-35.437,-7.468,1.85,1.641,199,12,0.205,sampled
+Passion,Thomas,98.0,-35.426,-7.515,1.395,1.179,119,12,0.107,sampled
+Passion,Thomas,101.0,-35.457,-7.464,1.234,1.249,66,11,0.197,finial
+Passion,Thomas,104.0,-35.24,-7.455,1.177,0.974,113,12,0.164,finial
+Passion,Thomas,107.0,-35.523,-7.438,1.036,0.732,46,11,0.168,finial
+Passion,Thomas,110.0,-35.619,-7.603,1.151,1.557,176,12,0.347,finial
+Passion,Philip,32.0,-36.019,-14.953,4.949,3.868,177,11,0.076,partial
+Passion,Philip,35.0,-36.243,-14.981,4.789,3.764,184,11,0.103,partial
+Passion,Philip,38.0,-36.111,-14.845,4.753,3.68,208,10,0.241,partial
+Passion,Philip,41.0,-35.956,-14.881,4.769,3.778,167,11,0.239,partial
+Passion,Philip,44.0,-35.955,-15.046,4.859,3.771,168,12,0.124,sampled
+Passion,Philip,47.0,-36.117,-15.017,4.897,3.845,182,11,0.05,sampled
+Passion,Philip,50.0,-36.11,-14.96,4.894,3.795,250,10,0.066,sampled
+Passion,Philip,53.0,-36.062,-14.874,4.74,3.848,283,12,0.093,sampled
+Passion,Philip,56.0,-36.028,-14.95,4.665,3.667,293,12,0.076,sampled
+Passion,Philip,59.0,-36.102,-14.997,4.453,3.552,281,11,0.08,sampled
+Passion,Philip,62.0,-36.09,-14.959,4.264,3.366,269,11,0.081,sampled
+Passion,Philip,65.0,-36.018,-14.876,3.981,3.317,312,12,0.108,sampled
+Passion,Philip,68.0,-36.065,-14.988,3.733,2.978,260,11,0.095,sampled
+Passion,Philip,71.0,-36.188,-14.976,3.359,2.686,234,12,0.113,sampled
+Passion,Philip,74.0,-36.014,-14.799,3.107,2.695,260,12,0.172,sampled
+Passion,Philip,77.0,-36.034,-14.995,2.756,2.34,224,12,0.205,sampled
+Passion,Philip,80.0,-36.057,-15.003,2.496,2.023,206,12,0.236,sampled
+Passion,Philip,83.0,-36.052,-15.014,2.093,1.803,215,12,0.183,sampled
+Passion,Philip,86.0,-36.022,-15.028,1.772,1.446,132,12,0.162,sampled
+Passion,Philip,89.0,-36.082,-15.046,1.328,1.179,112,12,0.175,finial
+Passion,Philip,92.0,-36.073,-15.03,1.289,1.167,97,12,0.19,finial
+Passion,Philip,95.0,-35.949,-14.93,0.887,0.867,61,12,0.119,finial
+Passion,Philip,98.0,-35.967,-14.968,1.243,1.292,51,7,0.194,finial
+Passion,Philip,101.0,-36.207,-15.13,1.241,1.586,207,12,0.342,finial

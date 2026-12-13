@@ -1,0 +1,40 @@
+{
+  "size": [
+    2560,
+    1382
+  ],
+  "camera": "08   Bosc de pedra   \u2022   1978 \u2014 2009",
+  "cameraFrame": [
+    [
+      4137.09619140625,
+      144.00830078125
+    ],
+    [
+      4137.0966796875,
+      2419.9921951293945
+    ],
+    [
+      90.90364837646484,
+      2419.9933700561523
+    ],
+    [
+      90.90409851074219,
+      144.010009765625
+    ]
+  ],
+  "shot": {
+    "Edit frame": "1398",
+    "MM SS FF": "00:58:05",
+    "Calendar": "2008",
+    "Sequence": "DN08",
+    "Sequence frame": "265",
+    "Film roll": "DN08",
+    "Roll frame": "199",
+    "Scene": "NausT",
+    "Animation frame": "832.70573",
+    "Shutter": "0.2175",
+    "Sample limit": "48",
+    "Other exposure": ""
+  },
+  "meshStats": "Scene Collection | 08   Bosc de pedra   \u2022   1978 \u2014 2009 | Verts:17,649,780 | Faces:13,968,366 | Tris:23,226,432 | Objects:1/5,453 | Duration: 00:05+20 (Frame 129/140) | Memory: 5.47 GiB | 4.5.17"
+}
