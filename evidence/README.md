@@ -2,6 +2,8 @@
 
 [Back to the film](../README.md) · [Shot guide](../work/README.md) · [Blender files](../blender/README.md)
 
+[**Crew meshes and polygon counts**](geometry/README.md) · Inspect one worker, compare three poses and isolate the basilica from the rest of Barcelona.
+
 ## Follow a shot
 
 1. Pick a frame in the [twelve camera pairs](cameras.md). The film stills were exported without the year graphics. The Blender screenshots show the production sets.

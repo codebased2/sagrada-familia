@@ -1,0 +1,751 @@
+{
+  "blender": "4.5.17 LTS",
+  "basilica": {
+    "scene": "RamblesU",
+    "edit_frame": 2702,
+    "edit_time": "01:52:13",
+    "animation_frame": 1377.91388,
+    "objects": 2555,
+    "vertices": 12106904,
+    "faces": 9280470,
+    "triangles": 15641914,
+    "collections": {
+      "33   Cistells i espigues": {
+        "objects": 20,
+        "vertices": 59663,
+        "faces": 45952,
+        "triangles": 104766
+      },
+      "01   Absis": {
+        "objects": 19,
+        "vertices": 552454,
+        "faces": 453959,
+        "triangles": 954858
+      },
+      "02   Camp i jardí": {
+        "objects": 1,
+        "vertices": 152089,
+        "faces": 122153,
+        "triangles": 280600
+      },
+      "04   Cobertes": {
+        "objects": 8,
+        "vertices": 8754,
+        "faces": 6597,
+        "triangles": 14720
+      },
+      "01   Bernabé": {
+        "objects": 2,
+        "vertices": 226154,
+        "faces": 150355,
+        "triangles": 312416
+      },
+      "01   Simó": {
+        "objects": 2,
+        "vertices": 237100,
+        "faces": 159088,
+        "triangles": 331104
+      },
+      "01   Judes Tadeu": {
+        "objects": 2,
+        "vertices": 236522,
+        "faces": 158520,
+        "triangles": 329948
+      },
+      "01   Maties": {
+        "objects": 2,
+        "vertices": 226250,
+        "faces": 150429,
+        "triangles": 312592
+      },
+      "02   Portals": {
+        "objects": 5,
+        "vertices": 2076077,
+        "faces": 2641070,
+        "triangles": 3286587
+      },
+      "01   Jaume el Menor": {
+        "objects": 2,
+        "vertices": 177343,
+        "faces": 92591,
+        "triangles": 191780
+      },
+      "01   Bartomeu": {
+        "objects": 2,
+        "vertices": 188983,
+        "faces": 100437,
+        "triangles": 209172
+      },
+      "01   Tomàs": {
+        "objects": 2,
+        "vertices": 187010,
+        "faces": 99885,
+        "triangles": 208343
+      },
+      "01   Felip": {
+        "objects": 2,
+        "vertices": 177943,
+        "faces": 92757,
+        "triangles": 192048
+      },
+      "02   Portal i frontó": {
+        "objects": 4,
+        "vertices": 233197,
+        "faces": 180426,
+        "triangles": 408777
+      },
+      "07   Cobertera": {
+        "objects": 2,
+        "vertices": 25042,
+        "faces": 19156,
+        "triangles": 44336
+      },
+      "09   Sagristies": {
+        "objects": 31,
+        "vertices": 138338,
+        "faces": 108650,
+        "triangles": 228946
+      },
+      "11   Terrats i cobertes": {
+        "objects": 1,
+        "vertices": 85878,
+        "faces": 58051,
+        "triangles": 145532
+      },
+      "01   Mare de Déu": {
+        "objects": 582,
+        "vertices": 1156398,
+        "faces": 518522,
+        "triangles": 894476
+      },
+      "02   Jesucrist": {
+        "objects": 301,
+        "vertices": 642306,
+        "faces": 269573,
+        "triangles": 497536
+      },
+      "03   Mateu": {
+        "objects": 273,
+        "vertices": 407576,
+        "faces": 164664,
+        "triangles": 300744
+      },
+      "04   Joan": {
+        "objects": 273,
+        "vertices": 407576,
+        "faces": 164664,
+        "triangles": 300744
+      },
+      "05   Marc": {
+        "objects": 273,
+        "vertices": 407576,
+        "faces": 164664,
+        "triangles": 300744
+      },
+      "06   Lluc": {
+        "objects": 273,
+        "vertices": 407576,
+        "faces": 164664,
+        "triangles": 300744
+      },
+      "06   Passeres": {
+        "objects": 4,
+        "vertices": 1280,
+        "faces": 840,
+        "triangles": 2160
+      },
+      "15   Vèrtexs i llibres": {
+        "objects": 12,
+        "vertices": 200110,
+        "faces": 73964,
+        "triangles": 128486
+      },
+      "16   Ales": {
+        "objects": 8,
+        "vertices": 16752,
+        "faces": 7632,
+        "triangles": 16560
+      },
+      "14   Tetramorf": {
+        "objects": 4,
+        "vertices": 616323,
+        "faces": 1232848,
+        "triangles": 1232848
+      },
+      "21   Ceràmica i inscripcions": {
+        "objects": 56,
+        "vertices": 130044,
+        "faces": 62847,
+        "triangles": 119230
+      },
+      "20   Creu": {
+        "objects": 7,
+        "vertices": 1141494,
+        "faces": 806707,
+        "triangles": 1765712
+      },
+      "03   Nàrtex": {
+        "objects": 45,
+        "vertices": 59386,
+        "faces": 43895,
+        "triangles": 103184
+      },
+      "04   Portes i vitralls": {
+        "objects": 12,
+        "vertices": 102610,
+        "faces": 52226,
+        "triangles": 101528
+      },
+      "05   Set dons i nou cors": {
+        "objects": 26,
+        "vertices": 177568,
+        "faces": 123392,
+        "triangles": 294704
+      },
+      "02   Baptisteri i capelles": {
+        "objects": 91,
+        "vertices": 249334,
+        "faces": 197309,
+        "triangles": 438505
+      },
+      "30   Vista des de la plaça de Gaudí": {
+        "objects": 5,
+        "vertices": 130680,
+        "faces": 102635,
+        "triangles": 229290
+      },
+      "01   Andreu": {
+        "objects": 49,
+        "vertices": 204265,
+        "faces": 112803,
+        "triangles": 242550
+      },
+      "01   Pere": {
+        "objects": 53,
+        "vertices": 228408,
+        "faces": 132129,
+        "triangles": 286945
+      },
+      "01   Pau": {
+        "objects": 53,
+        "vertices": 227600,
+        "faces": 131903,
+        "triangles": 286589
+      },
+      "01   Jaume el Major": {
+        "objects": 48,
+        "vertices": 203245,
+        "faces": 112513,
+        "triangles": 242110
+      }
+    }
+  },
+  "crew": {
+    "scene": "CreuX",
+    "edit_frame": 2314,
+    "edit_time": "01:36:09",
+    "animation_frame": 1293.45863,
+    "vertices": 440743,
+    "faces": 731306,
+    "triangles": 779201,
+    "workers": {
+      "1": {
+        "vertices": 28783,
+        "faces": 48199,
+        "triangles": 51392
+      },
+      "2": {
+        "vertices": 29866,
+        "faces": 48809,
+        "triangles": 52002
+      },
+      "3": {
+        "vertices": 29007,
+        "faces": 48489,
+        "triangles": 51682
+      },
+      "4": {
+        "vertices": 29467,
+        "faces": 49194,
+        "triangles": 52387
+      },
+      "8": {
+        "vertices": 29866,
+        "faces": 48809,
+        "triangles": 52002
+      },
+      "10": {
+        "vertices": 29467,
+        "faces": 49194,
+        "triangles": 52387
+      },
+      "11": {
+        "vertices": 28869,
+        "faces": 48425,
+        "triangles": 51618
+      },
+      "13": {
+        "vertices": 28783,
+        "faces": 48199,
+        "triangles": 51392
+      },
+      "14": {
+        "vertices": 29866,
+        "faces": 48809,
+        "triangles": 52002
+      },
+      "16": {
+        "vertices": 29467,
+        "faces": 49194,
+        "triangles": 52387
+      },
+      "18": {
+        "vertices": 30093,
+        "faces": 49068,
+        "triangles": 52261
+      },
+      "20": {
+        "vertices": 29866,
+        "faces": 48809,
+        "triangles": 52002
+      },
+      "21": {
+        "vertices": 29007,
+        "faces": 48489,
+        "triangles": 51682
+      },
+      "22": {
+        "vertices": 29467,
+        "faces": 49194,
+        "triangles": 52387
+      },
+      "23": {
+        "vertices": 28869,
+        "faces": 48425,
+        "triangles": 51618
+      }
+    },
+    "parts": {
+      "Cinta • Muntador 01 • duck": {
+        "mesh": "Cinta • Muntador 01 • duck",
+        "worker": 1,
+        "vertices": 304,
+        "faces": 508,
+        "triangles": 508
+      },
+      "Muntador 01 • duck": {
+        "mesh": "Muntador 01 • duck",
+        "worker": 1,
+        "vertices": 14444,
+        "faces": 27867,
+        "triangles": 27867
+      },
+      "Protecció • Muntador 01 • duck": {
+        "mesh": "Protecció • Muntador 01 • duck",
+        "worker": 1,
+        "vertices": 3389,
+        "faces": 2949,
+        "triangles": 6142
+      },
+      "Retrat • Muntador 01 • duck": {
+        "mesh": "Retrat • middle-aged-man-head",
+        "worker": 1,
+        "vertices": 10646,
+        "faces": 16875,
+        "triangles": 16875
+      },
+      "Cinta • Muntador 02 • lift": {
+        "mesh": "Cinta • Muntador 02 • lift",
+        "worker": 2,
+        "vertices": 304,
+        "faces": 508,
+        "triangles": 508
+      },
+      "Muntador 02 • lift": {
+        "mesh": "Muntador 02 • lift",
+        "worker": 2,
+        "vertices": 14444,
+        "faces": 27867,
+        "triangles": 27867
+      },
+      "Protecció • Muntador 02 • lift": {
+        "mesh": "Protecció • Muntador 02 • lift",
+        "worker": 2,
+        "vertices": 3389,
+        "faces": 2949,
+        "triangles": 6142
+      },
+      "Retrat • Muntador 02 • lift": {
+        "mesh": "Retrat • bearded-man-head",
+        "worker": 2,
+        "vertices": 11729,
+        "faces": 17485,
+        "triangles": 17485
+      },
+      "Cinta • Muntador 03 • signal": {
+        "mesh": "Cinta • Muntador 03 • signal",
+        "worker": 3,
+        "vertices": 304,
+        "faces": 508,
+        "triangles": 508
+      },
+      "Muntador 03 • signal": {
+        "mesh": "Muntador 03 • signal",
+        "worker": 3,
+        "vertices": 14444,
+        "faces": 27867,
+        "triangles": 27867
+      },
+      "Protecció • Muntador 03 • signal": {
+        "mesh": "Protecció • Muntador 03 • signal",
+        "worker": 3,
+        "vertices": 3389,
+        "faces": 2949,
+        "triangles": 6142
+      },
+      "Retrat • Muntador 03 • signal": {
+        "mesh": "Retrat • young-man-head",
+        "worker": 3,
+        "vertices": 10870,
+        "faces": 17165,
+        "triangles": 17165
+      },
+      "Cinta • Muntador 04 • hammer": {
+        "mesh": "Cinta • Muntador 04 • hammer",
+        "worker": 4,
+        "vertices": 304,
+        "faces": 508,
+        "triangles": 508
+      },
+      "Muntador 04 • hammer": {
+        "mesh": "Muntador 04 • hammer",
+        "worker": 4,
+        "vertices": 14444,
+        "faces": 27867,
+        "triangles": 27867
+      },
+      "Protecció • Muntador 04 • hammer": {
+        "mesh": "Protecció • Muntador 04 • hammer",
+        "worker": 4,
+        "vertices": 3389,
+        "faces": 2949,
+        "triangles": 6142
+      },
+      "Retrat • Muntador 04 • hammer": {
+        "mesh": "Retrat • old-man-head",
+        "worker": 4,
+        "vertices": 11330,
+        "faces": 17870,
+        "triangles": 17870
+      },
+      "Cinta • Muntador 08 • lift": {
+        "mesh": "Cinta • Muntador 08 • lift",
+        "worker": 8,
+        "vertices": 304,
+        "faces": 508,
+        "triangles": 508
+      },
+      "Muntador 08 • lift": {
+        "mesh": "Muntador 08 • lift",
+        "worker": 8,
+        "vertices": 14444,
+        "faces": 27867,
+        "triangles": 27867
+      },
+      "Protecció • Muntador 08 • lift": {
+        "mesh": "Protecció • Muntador 08 • lift",
+        "worker": 8,
+        "vertices": 3389,
+        "faces": 2949,
+        "triangles": 6142
+      },
+      "Retrat • Muntador 08 • lift": {
+        "mesh": "Retrat • bearded-man-head",
+        "worker": 8,
+        "vertices": 11729,
+        "faces": 17485,
+        "triangles": 17485
+      },
+      "Cinta • Muntador 10 • duck": {
+        "mesh": "Cinta • Muntador 10 • duck",
+        "worker": 10,
+        "vertices": 304,
+        "faces": 508,
+        "triangles": 508
+      },
+      "Muntador 10 • duck": {
+        "mesh": "Muntador 10 • duck",
+        "worker": 10,
+        "vertices": 14444,
+        "faces": 27867,
+        "triangles": 27867
+      },
+      "Protecció • Muntador 10 • duck": {
+        "mesh": "Protecció • Muntador 10 • duck",
+        "worker": 10,
+        "vertices": 3389,
+        "faces": 2949,
+        "triangles": 6142
+      },
+      "Retrat • Muntador 10 • duck": {
+        "mesh": "Retrat • old-man-head",
+        "worker": 10,
+        "vertices": 11330,
+        "faces": 17870,
+        "triangles": 17870
+      },
+      "Cinta • Muntador 11 • carry": {
+        "mesh": "Cinta • Muntador 11 • carry",
+        "worker": 11,
+        "vertices": 304,
+        "faces": 508,
+        "triangles": 508
+      },
+      "Muntador 11 • carry": {
+        "mesh": "Muntador 11 • carry",
+        "worker": 11,
+        "vertices": 14444,
+        "faces": 27867,
+        "triangles": 27867
+      },
+      "Protecció • Muntador 11 • carry": {
+        "mesh": "Protecció • Muntador 11 • carry",
+        "worker": 11,
+        "vertices": 3389,
+        "faces": 2949,
+        "triangles": 6142
+      },
+      "Retrat • Muntador 11 • carry": {
+        "mesh": "Retrat • european-man-head",
+        "worker": 11,
+        "vertices": 10732,
+        "faces": 17101,
+        "triangles": 17101
+      },
+      "Cinta • Muntador 13 • lift": {
+        "mesh": "Cinta • Muntador 13 • lift",
+        "worker": 13,
+        "vertices": 304,
+        "faces": 508,
+        "triangles": 508
+      },
+      "Muntador 13 • lift": {
+        "mesh": "Muntador 13 • lift",
+        "worker": 13,
+        "vertices": 14444,
+        "faces": 27867,
+        "triangles": 27867
+      },
+      "Protecció • Muntador 13 • lift": {
+        "mesh": "Protecció • Muntador 13 • lift",
+        "worker": 13,
+        "vertices": 3389,
+        "faces": 2949,
+        "triangles": 6142
+      },
+      "Retrat • Muntador 13 • lift": {
+        "mesh": "Retrat • middle-aged-man-head",
+        "worker": 13,
+        "vertices": 10646,
+        "faces": 16875,
+        "triangles": 16875
+      },
+      "Cinta • Muntador 14 • hammer": {
+        "mesh": "Cinta • Muntador 14 • hammer",
+        "worker": 14,
+        "vertices": 304,
+        "faces": 508,
+        "triangles": 508
+      },
+      "Muntador 14 • hammer": {
+        "mesh": "Muntador 14 • hammer",
+        "worker": 14,
+        "vertices": 14444,
+        "faces": 27867,
+        "triangles": 27867
+      },
+      "Protecció • Muntador 14 • hammer": {
+        "mesh": "Protecció • Muntador 14 • hammer",
+        "worker": 14,
+        "vertices": 3389,
+        "faces": 2949,
+        "triangles": 6142
+      },
+      "Retrat • Muntador 14 • hammer": {
+        "mesh": "Retrat • bearded-man-head",
+        "worker": 14,
+        "vertices": 11729,
+        "faces": 17485,
+        "triangles": 17485
+      },
+      "Cinta • Muntador 16 • signal": {
+        "mesh": "Cinta • Muntador 16 • signal",
+        "worker": 16,
+        "vertices": 304,
+        "faces": 508,
+        "triangles": 508
+      },
+      "Muntador 16 • signal": {
+        "mesh": "Muntador 16 • signal",
+        "worker": 16,
+        "vertices": 14444,
+        "faces": 27867,
+        "triangles": 27867
+      },
+      "Protecció • Muntador 16 • signal": {
+        "mesh": "Protecció • Muntador 16 • signal",
+        "worker": 16,
+        "vertices": 3389,
+        "faces": 2949,
+        "triangles": 6142
+      },
+      "Retrat • Muntador 16 • signal": {
+        "mesh": "Retrat • old-man-head",
+        "worker": 16,
+        "vertices": 11330,
+        "faces": 17870,
+        "triangles": 17870
+      },
+      "Cinta • Muntador 18 • look": {
+        "mesh": "Cinta • Muntador 18 • look",
+        "worker": 18,
+        "vertices": 304,
+        "faces": 508,
+        "triangles": 508
+      },
+      "Muntador 18 • look": {
+        "mesh": "Muntador 18 • look",
+        "worker": 18,
+        "vertices": 14444,
+        "faces": 27867,
+        "triangles": 27867
+      },
+      "Protecció • Muntador 18 • look": {
+        "mesh": "Protecció • Muntador 18 • look",
+        "worker": 18,
+        "vertices": 3389,
+        "faces": 2949,
+        "triangles": 6142
+      },
+      "Retrat • Muntador 18 • look": {
+        "mesh": "Retrat • latin-american-man-head",
+        "worker": 18,
+        "vertices": 11956,
+        "faces": 17744,
+        "triangles": 17744
+      },
+      "Cinta • Muntador 20 • look": {
+        "mesh": "Cinta • Muntador 20 • look",
+        "worker": 20,
+        "vertices": 304,
+        "faces": 508,
+        "triangles": 508
+      },
+      "Muntador 20 • look": {
+        "mesh": "Muntador 20 • look",
+        "worker": 20,
+        "vertices": 14444,
+        "faces": 27867,
+        "triangles": 27867
+      },
+      "Protecció • Muntador 20 • look": {
+        "mesh": "Protecció • Muntador 20 • look",
+        "worker": 20,
+        "vertices": 3389,
+        "faces": 2949,
+        "triangles": 6142
+      },
+      "Retrat • Muntador 20 • look": {
+        "mesh": "Retrat • bearded-man-head",
+        "worker": 20,
+        "vertices": 11729,
+        "faces": 17485,
+        "triangles": 17485
+      },
+      "Cinta • Muntador 21 • hammer": {
+        "mesh": "Cinta • Muntador 21 • hammer",
+        "worker": 21,
+        "vertices": 304,
+        "faces": 508,
+        "triangles": 508
+      },
+      "Muntador 21 • hammer": {
+        "mesh": "Muntador 21 • hammer",
+        "worker": 21,
+        "vertices": 14444,
+        "faces": 27867,
+        "triangles": 27867
+      },
+      "Protecció • Muntador 21 • hammer": {
+        "mesh": "Protecció • Muntador 21 • hammer",
+        "worker": 21,
+        "vertices": 3389,
+        "faces": 2949,
+        "triangles": 6142
+      },
+      "Retrat • Muntador 21 • hammer": {
+        "mesh": "Retrat • young-man-head",
+        "worker": 21,
+        "vertices": 10870,
+        "faces": 17165,
+        "triangles": 17165
+      },
+      "Cinta • Muntador 22 • duck": {
+        "mesh": "Cinta • Muntador 22 • duck",
+        "worker": 22,
+        "vertices": 304,
+        "faces": 508,
+        "triangles": 508
+      },
+      "Muntador 22 • duck": {
+        "mesh": "Muntador 22 • duck",
+        "worker": 22,
+        "vertices": 14444,
+        "faces": 27867,
+        "triangles": 27867
+      },
+      "Protecció • Muntador 22 • duck": {
+        "mesh": "Protecció • Muntador 22 • duck",
+        "worker": 22,
+        "vertices": 3389,
+        "faces": 2949,
+        "triangles": 6142
+      },
+      "Retrat • Muntador 22 • duck": {
+        "mesh": "Retrat • old-man-head",
+        "worker": 22,
+        "vertices": 11330,
+        "faces": 17870,
+        "triangles": 17870
+      },
+      "Cinta • Muntador 23 • signal": {
+        "mesh": "Cinta • Muntador 23 • signal",
+        "worker": 23,
+        "vertices": 304,
+        "faces": 508,
+        "triangles": 508
+      },
+      "Muntador 23 • signal": {
+        "mesh": "Muntador 23 • signal",
+        "worker": 23,
+        "vertices": 14444,
+        "faces": 27867,
+        "triangles": 27867
+      },
+      "Protecció • Muntador 23 • signal": {
+        "mesh": "Protecció • Muntador 23 • signal",
+        "worker": 23,
+        "vertices": 3389,
+        "faces": 2949,
+        "triangles": 6142
+      },
+      "Retrat • Muntador 23 • signal": {
+        "mesh": "Retrat • european-man-head",
+        "worker": 23,
+        "vertices": 10732,
+        "faces": 17101,
+        "triangles": 17101
+      }
+    }
+  }
+}
