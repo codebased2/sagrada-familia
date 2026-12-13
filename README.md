@@ -1,4 +1,4 @@
-[![Sagrada Família · Casa de Llum · 1882–2026](gh_og_share_image.jpg)](https://drive.google.com/file/d/1bCx9wBAwwn1btqdrE0ou9vik3wVD8w1W/view)
+[![Sagrada Família · Casa de Llum · 1882–2026](docs/assets/cover.jpg)](https://drive.google.com/file/d/1bCx9wBAwwn1btqdrE0ou9vik3wVD8w1W/view)
 
 # Sagrada Família · Casa de Llum
 
