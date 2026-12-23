@@ -1,0 +1,105 @@
+start_s,end_s,chapter,heard
+0.028,11.788,c01,fx: light wind over the airfield grass
+0.280,7.880,c01,"fx: apron bus diesel: idle, then pulling away to the right"
+1.190,2.090,c01,fx: apron bus doors close: air hiss and two knocks
+3.080,11.440,c01,music: low strings hold a bare fifth G-D
+4.200,10.642,c01,"music: reed states the motif as a question: G4 D5 E5 C#5 D5, Bb4 A4 with a scoop up"
+11.132,12.032,c01,"music: dry pluck G2 (the wry reply: tonic, then the raised fourth)"
+11.622,12.522,c01,"music: dry pluck C#3 (the wry reply: tonic, then the raised fourth)"
+12.000,14.000,c01,music: reversed plucks swell into the cut: the clock rewinds to 1917
+14.036,23.556,c02,"fx: wind over long grass, gusting"
+14.360,31.640,c02,"music: far, thin drone on the open fifth"
+15.620,22.460,c02,"music: distant pipe plays the motif an octave up, free rhythm, grace note and mordent"
+24.020,31.820,c02,"fx: radial-engine biplane passes left to right, pitch dropping (air service begins)"
+32.000,50.000,c03,music: far drone moves G to Bb to A (darkening before the war)
+32.036,37.436,c03,fx: light wind
+32.540,38.660,c03,music: pipe answers itself and comes home to G5
+32.900,41.000,c03,"music: first slow pulse: a soft plucked G, far off"
+37.220,41.360,c03,music: a reed far behind it starts the motif and stops on C#
+40.916,48.316,c03,"fx: radial-engine biplane airliner passes right to left, lower and heavier (the 1939 building opens)"
+47.480,49.910,c03,music: pipe: E6 D6 and a C#6 that sags flat
+50.300,58.215,c04,"fx: distant formation of aircraft, very low, engines beating; gone soon after the raid"
+50.744,53.138,c04,"music: reed, close and dull: G4 D5, and it breaks off before the raid"
+54.615,57.615,c04,"fx: muffled detonation, far away (the raid of September 1944)"
+55.465,58.265,c04,"fx: muffled detonation, far away (the raid of September 1944)"
+56.615,59.415,c04,"fx: muffled detonation, far away (the raid of September 1944)"
+57.715,60.115,c04,"fx: muffled detonation, far away (the raid of September 1944)"
+60.500,64.475,c04,"music: reed, alone over the ruins: tries the motif again and loses it on C#"
+60.815,64.775,c04,fx: near-silence: a little wind over the ruins
+65.240,71.895,c05,fx: wind over cleared ground
+65.720,89.000,c05,music: flue pedal enters: G2 with its low octave
+65.720,89.000,c05,"music: low strings: Gm, Dm/F, A/E, Gm, Dm/F, A, Gm"
+66.920,88.640,c05,"music: slow pulse on the bass notes, steady as formwork"
+68.120,77.000,c05,"music: reed an octave lower, squared off: G3 D4 E4 C#4 D4, Bb3 A3 (no ornaments)"
+72.695,78.695,c05,fx: drum concrete mixer: one-cylinder motor and wet gravel turning (first concrete runway works)
+74.295,75.395,c05,fx: shovel scrapes and slaps down wet concrete
+75.595,76.695,c05,fx: shovel scrapes and slaps down wet concrete
+76.551,77.001,c05,fx: hand tamper thud on the slab (old terminal: work starts)
+77.095,78.195,c05,fx: shovel scrapes and slaps down wet concrete
+77.351,77.801,c05,fx: hand tamper thud on the slab (old terminal: work starts)
+78.151,78.601,c05,fx: hand tamper thud on the slab (old terminal: work starts)
+78.680,87.800,c05,music: low reed answers and reaches the tonic G3 for the first time
+79.351,85.751,c05,"fx: road roller, slow diesel, steel drum on gravel, left to centre"
+89.000,114.000,c06,music: flue pedal follows the bass
+89.000,114.000,c06,"music: strings, warmer: Gm, Bb, C, Dm, A/G, Gm"
+89.200,96.400,c06,"fx: older jet passes overhead left to right: whine, then crackling roar (international flights resume)"
+89.500,113.750,c06,music: pulse with an upbeat
+96.500,100.500,c06,"music: reed: head of the motif, mid register (after the jet)"
+101.500,108.000,c06,"music: reed: second strain, up to F5 and down through a turn to A4, as the halls go up"
+109.000,113.875,c06,music: reed climbs A4 Bb4 C#5 D5 E5 G5 as the second hall opens
+110.000,113.875,c06,music: pipe returns above it
+114.000,139.740,c07,music: brighter pulse with an upbeat
+114.000,140.000,c07,music: flue pedal
+114.000,140.000,c07,"music: full strings with the upper octave: Gm, C, Bb, A, Dm, C, A/G, Gm"
+115.560,124.920,c07,music: pipe doubles the question an octave above
+115.560,124.920,c07,"music: reed: the full question, G4 D5 E5 C#5 D5, Bb4 A4"
+117.974,123.774,c07,fx: vibrating roller compacts the new runway (work starts)
+124.274,125.374,c07,fx: concrete screed scraped level
+126.047,130.147,c07,"fx: a little water in the first new straight bed: drops, then a thin trickle"
+127.000,136.360,c07,"music: reed: the minor answer, down to G4"
+133.603,139.970,c07,"fx: modern jet arrives right to left, quieter, as runway 07/25 opens"
+140.000,174.825,c08,"music: running six-note river figure on plucked strings (the river itself, still in its old bed)"
+140.000,175.000,c08,music: flue pedal
+140.000,175.000,c08,music: strings sustain under the river figure
+140.982,147.582,c08,"fx: excavator digs: diesel under load, hydraulics, bucket through gravel"
+142.450,150.150,c08,music: reed: long doina-style phrase from D5 down to A4
+147.682,149.782,c08,fx: bucket of river gravel tipped out
+150.182,165.033,c08,"fx: the river works stall: no machines, wind over the idle site"
+154.000,160.300,c08,"music: reed: the question again, over the river figure"
+162.750,173.250,c08,"music: reed rises: G4 up to F5, settling on D5"
+165.333,171.533,c08,fx: the digging resumes on the eastern channel: excavator
+168.000,173.250,c08,music: pipe joins on D6
+169.533,174.533,c08,"fx: another excavator, further off"
+171.733,174.033,c08,fx: gravel tipped
+173.950,174.970,c08,"fx: gravel tipped, further off"
+175.000,199.750,c09,music: light pulse with an upbeat
+175.000,200.000,c09,music: flue pedal
+175.000,200.000,c09,"music: strings turn major: G, A/G, Em, A/C#, Dm, G/B, A/G, G"
+176.188,180.588,c09,"fx: tower crane hoist runs up, holds, brakes (north extension: work starts)"
+176.750,181.500,c09,"music: pipe, bright: D6 E6 D6 B5 A5 B5 D6 (B natural for the first time)"
+180.941,182.641,c09,"fx: steel lands on steel, clank and bounce: the first yellow column"
+182.141,185.141,c09,"fx: crane hoist again, shorter"
+182.750,190.500,c09,"music: reed: the question with B natural: G4 D5 E5 C#5 D5, B4 A4"
+185.441,187.141,c09,fx: steel section lands on steel: clank and bounce
+187.341,189.041,c09,fx: steel section lands on steel: clank and bounce
+190.041,191.741,c09,fx: steel section lands on steel: clank and bounce
+190.100,195.100,c09,fx: apron bus rolls in from the right and stops
+192.500,199.000,c09,music: reed: half-close on D5
+195.400,196.300,c09,fx: apron bus doors open: air hiss and knock (the extension opens)
+200.000,219.900,c10,"music: river figure returns, brighter"
+200.000,220.000,c10,music: flue pedal
+200.000,220.000,c10,"music: strings: G, A/G, Em, A/C#, Dm, then D major"
+200.300,206.012,c10,fx: no river work: wind
+201.800,209.200,c10,music: reed: B4 C#5 D5 E5 and back through a turn to A4
+206.612,212.212,c10,fx: river works resume: excavator on the last bend
+210.800,219.400,c10,"music: reed: up to G5, down, then E5 to a held F#5 (the last note to move)"
+212.412,214.812,c10,fx: gravel tipped
+216.400,219.970,c10,"fx: forecast: water enters the new course, drops, a trickle on the left, then a stream"
+220.000,231.640,c11,"music: river figure, settling"
+220.000,232.000,c11,music: flue pedal
+220.000,232.000,c11,"music: strings: G, A/G, Em, D/F#, A/C#, D"
+220.040,228.440,c11,"fx: forecast: the river runs in its new bed, full width, and settles back"
+220.800,232.000,c11,"music: reed gives the answer: G4 D5 E5 C#5 D5, then B4 A4 ..."
+221.935,226.935,c11,"fx: forecast: roller on the runway extension, far off"
+232.000,240.000,c11,"music: ... G4. Held resolution: reed on G4, G major in strings and pedal, pipe on D6"
+233.574,239.970,c11,"fx: forecast: a soft jet departure from the long runway: spool-up, roll, lift-off, climbing away"

@@ -1,0 +1,70 @@
+DRAFT. NOT PUBLISHED. For review only. Do not upload or schedule from this file.
+Chapter times come from timeline.csv; make_cues.py fails if they drift.
+Round 2 text, 22 December 2026: brought into line with the rebuilt model and the 35 subtitles.
+
+==================== TITLE (three options, each under 100 characters) ====================
+
+A. Moving a river to lengthen a runway: Cluj airport in 4 minutes, 1917 to a 2030 forecast
+B. What do you do with a river past the end of your runway? Cluj airport, 1917 to a 2030 forecast
+C. Cluj airport, 1917 to a 2030 forecast: a grass field, a bombing, and a river in the way
+(The river is not on the runway: it crosses the runway's extended line about 160 m past the east threshold, a little beyond the end of the paved area. Keep the hook as a question.)
+
+==================== DESCRIPTION ====================
+
+(Check 0:10 and 3:50 in the next line against the final render before this text is used.)
+Watch the bend of the river just past the east end of the runway at 0:10. By 3:50 it is gone: that last part is a forecast.
+
+Avram Iancu Cluj International Airport, Romania, has one runway, 2,040 m long. The Someșul Mic river crosses the line a longer runway would take, about 160 m past the east threshold. So the river is being moved. This four-minute 3D timelapse follows the site from a grass airfield in 1917 to the works under way in December 2026, and then shows what is planned.
+
+There is no narration. Turn on captions (CC) for the subtitles as text.
+
+Chapters
+00:00 Tonight
+00:14 A field by the Someș
+00:32 Cluj gets an airport
+00:50 War
+01:05 Rebuilt in concrete
+01:29 Two new terminals
+01:54 A new runway
+02:20 Moving the river
+02:55 The yellow arcade
+03:20 The last bend
+03:40 Room for a longer runway
+
+A question for you
+Do you know where the hangars and the 1939 airport building stood, or have a map or an air photograph of the field from before 1969? The film takes their shapes from old photographs, but every position is an estimate. And if you fly from Cluj: since June 2024, have you seen an aircraft parked on the stands right in front of the yellow arcade? Tell us in the comments what the film gets wrong.
+
+How to read the estimates and forecasts
+- The year at the top right is the film's clock. When its tag reads FORECAST (from 3:29), you are past December 2026: nothing after that has happened yet. The river works have had finish dates of 2015, 2022 and 2025 before the present one of 2027. Dates may change again.
+- "About" marks an estimate. The 160 m, and the 100 m of earth at the bend, are read from the official runway data, a map and satellite images of 2017 and 2025.
+- From photographs: the row of seven hangars (one air photograph of 1932), the first station of 1932, the 1939 building, the timber station used after the war, the road front of the 1969 terminal and its control tower (built 1964 to 1968), the roofs of the 2008 and 2009 halls, and the columns, mesh fins and lights of the 2024 arcade. The photographs were looked at and described; none is reproduced.
+- Still an estimate: every position before 1969 (no map or plan of the old field was found); the facades of the 2008 and 2009 halls at eye level; the scale and the number of columns of the arcade, of which no published photograph shows the whole front; the route of the new river channel, which follows a mapped outline and not a published plan; the state of the river works after August 2025, the date of the newest satellite image used; and how the approach lights are carried over the river.
+- "Illustrative" marks things drawn so that the picture is complete: the ruins and craters of 1944 and the loss of the hangars with the 1939 building, the order of every construction, the ring-road bridge, the unbuilt stretch of the new channel and the filling of the old loop.
+- The sources do not agree on who bombed the airfield in September 1944, so the film does not say.
+- The planned runway length is given as 3,400 m in recent statements. Other sources say 3,420 m or 3,500 m.
+- The passenger count under the clock runs from 2007 and shows each year's published total. Years with no figure show nothing. The 2026 figure is an estimate.
+- Wikipedia gives 2,100 m for the runway and 31 May 2024 for the extension. The film uses the official figures: 2,040 m of pavement (2,100 m is the declared take-off distance) and the inauguration on 5 June 2024.
+- The line of lights running east from the runway, over the river and into the fields, is real: 900 m of approach lights have stood there since the runway opened in 2013. The paved area past the east threshold is not a stopway.
+- Where aircraft park. From May 2008 jets stood in front of the two new halls: those were the airport's stands for larger jets until the first part of the east apron opened on 30 June 2014. The east apron then grew in three steps (2014, 2017, 2024). The film thins the jets at the halls out between 2014 and 2017 and shows none there afterwards; how quickly that really happened was not found, and their heading is an estimate. Where aircraft stood before 2008 is a guess.
+- Boarding at Cluj is mainly by apron bus. The official parking chart allows passengers to walk to four stands only, numbers 4, 5, 6 and 23, in front of the terminal. The film shows those four painted, lit and empty, as a local who flies from Cluj reports them. Whether any aircraft has used them since June 2024 was not found either way.
+- Aircraft, buses and people in the film are generic. No operator is shown and nothing carries lettering.
+
+Credits
+Map data © OpenStreetMap contributors, ODbL 1.0.
+Stand, light, runway and obstacle data: AIP Romania (ROMATSA), edition in force 26 November 2026, and AIP supplement 03/13.
+Contains modified Copernicus Sentinel data (2017, 2025) used to read positions.
+Landsat imagery (1985 to 2009) courtesy of the U.S. Geological Survey.
+Photographs consulted for the shapes of buildings, none reproduced: the airport's history exhibition as reported by Actual de Cluj (2016); features in Știri de Cluj (2021) and Ziua de Cluj (2021); the published photographs of the 2024 extension (designboom, 2025); Wikimedia Commons; one satellite view in Google Maps.
+Skies and textures from Poly Haven, CC0.
+Method after the krishnerkar/sagrada-familia project, no code copied.
+Modelled and rendered in Blender (Cycles).
+
+==================== NOTES FOR WHOEVER PUBLISHES (not part of the description) ====================
+
+- Check the two timestamps in the first line (0:10 and 3:50) against the final render. They were read from the round 1 preview, and the camera path changed in round 2: the opening flight now reaches the river about a quarter of a second later, and the eastward flight in the last bend starts later too.
+- Delete the bracketed "Check 0:10 and 3:50" line once that is done.
+- Upload en.vtt or new-en.srt as the English caption track. The burned-in subtitles and the track carry the same 35 cues.
+- Source links are in Field-Guide.md. The description carries none, on purpose.
+- The second question under "A question for you" and the two parking bullets depend on the owner's answer about the stands in front of the arcade (see Round2-changes.md). Reword them if the owner knows more.
+- Synthetic-media disclosure: decide from the platform's rules at upload time and from how the film was made. The film is a labelled 3D reconstruction with a labelled forecast.
+- Publish only on the owner's explicit instruction.

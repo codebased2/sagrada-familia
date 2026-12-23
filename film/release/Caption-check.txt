@@ -1,0 +1,139 @@
+Cluj airport film: caption check. Written by make_cues.py from ../timeline.csv and cues_src.json.
+Subtitles are a timed reading of the on-screen text. The film has no narration.
+Clock years from ../clock.py.
+
+35 cues, 147.3 s of text in 240 s of film (61%). Fastest cue 18.8 characters per second; limit under 19.
+First cue at 0.40 s. Last cue ends at 233.90 s; the final 6.10 s carry no text.
+
+ no  chap  into    start     end   clock years        cps  text
+  1  c01   0.40    0.400   4.400  2026.95 to 2026.95  14.5  What do you do when there's a river / parked on your runway?
+  2  c01   4.70    4.700   8.600  2026.95 to 2026.95  16.7  Cluj airport, Romania, December 2026. / The runway is 2,040 m long.
+  3  c01   8.90    8.900  11.800  2026.95 to 2026.95  15.2  To make it longer, / the river is being moved.
+  4  c02   0.60   14.600  19.000  1917.50 to 1921.17  16.6  December 1917. A military airfield / is laid out on the river's floodplain.
+  5  c02   5.40   19.400  23.600  1921.50 to 1925.00  10.0  It is a grass field, / with no paved runway.
+  6  c02  12.60   26.600  31.500  1927.50 to 1931.58  17.1  1928. A Bucharest air service is set up. / Hangars from a 1932 photo; sites estimated.
+  7  c03   0.30   32.300  36.500  1932.28 to 1936.17  16.4  1 April 1932. The field becomes / a civil airport, with a staff of six.
+  8  c03   4.90   36.900  40.600  1936.54 to 1938.09  16.2  By 1935 flights link Cluj with Bucharest, / Prague and Moscow.
+  9  c03  10.30   42.300  47.000  1938.67 to 1941.21  16.6  1939. A new airport building opens. / Form from photographs; position estimated.
+ 10  c04   0.20   50.200  54.200  1943.93 to 1944.63  17.8  From 1940 the city is part of Hungary. / The airfield is a military base.
+ 11  c04   4.50   54.500  58.700  1944.68 to 1945.41  16.0  September 1944. Bombing destroys / the airport and its 1939 building.
+ 12  c04   9.40   59.400  63.400  1945.53 to 1946.22  17.8  Who bombed it is not settled. / Ruins and craters shown are illustrative.
+ 13  c05   1.00   66.000  70.200  1947.12 to 1956.81  15.7  1948. Flights resume at a timber station. / Its site is an estimate.
+ 14  c05   7.40   72.400  76.400  1963.88 to 1965.52  15.5  1964 to 1965. The first concrete runway / is laid, 1,850 m long.
+ 15  c05  18.60   83.600  88.600  1968.47 to 1970.76  14.8  By 1970 a new terminal is open, / beside a control tower built 1964 to 1968.
+ 16  c06   0.30   89.300  94.100  1973.94 to 2000.70  16.7  From 1971 there are domestic flights only. / International flights return in 1996.
+ 17  c06  14.60  103.600 106.600  2008.12 to 2008.64  11.3  May 2008. The arrivals hall opens.
+ 18  c06  20.20  109.200 112.400  2009.09 to 2009.64  11.2  May 2009. The departures hall opens.
+ 19  c07   0.30  114.300 118.300  2010.22 to 2011.72  18.8  Jets park in front of the new halls. / No bigger stands exist until mid-2014.
+ 20  c07   4.60  118.600 123.000  2011.75 to 2012.19  16.6  September 2011. Work starts on a new runway / angled away from the old one.
+ 21  c07  11.40  125.400 130.000  2012.44 to 2012.90  15.7  2012 to 2013. Two streams are moved. / The river gets a new, straight bed.
+ 22  c07  21.40  135.400 139.750  2013.44 to 2013.87  16.1  October 2013. The 2,040 m runway opens. / The old one becomes a taxiway.
+ 23  c08   1.00  141.000 145.400  2014.06 to 2014.77  18.0  About 160 m past the east threshold, / the Someșul Mic crosses the runway's line.
+ 24  c08   6.00  146.000 150.000  2014.87 to 2015.52  16.2  So more of the river has to move: / north, into a straight new bed.
+ 25  c08  10.60  150.600 155.400  2015.69 to 2019.34  16.7  The finish date moves from 2015 to 2022. / In 2019 the land is still not acquired.
+ 26  c08  24.00  164.000 168.800  2021.12 to 2022.12  16.7  The new bed is dug east of the runway. / The year-by-year progress is an estimate.
+ 27  c09   0.50  175.500 180.000  2023.43 to 2023.65  16.0  June 2023. Work starts to extend the hall / about 18 m towards the runway.
+ 28  c09   7.00  182.000 186.800  2023.75 to 2024.00  16.5  Steel arches rise along the apron front. / The order of assembly is illustrative.
+ 29  c09  20.60  195.600 199.750  2024.44 to 2024.50  17.3  The extension opens in June 2024. / Boarding is still mainly by apron bus.
+ 30  c10   1.30  201.300 205.250  2024.85 to 2025.93  16.5  2025. No work on the river. / At the bend the earth is still uncut.
+ 31  c10   5.55  205.550 208.950  2026.01 to 2026.94  18.8  November 2026. Officials say the river / works are about 80% done.
+ 32  c10  14.80  214.800 219.750  2027.45 to 2027.88  16.6  Forecast, end of 2027: the river moves. / The unbuilt stretch shown is illustrative.
+ 33  c11   0.40  220.400 225.000  2027.96 to 2028.67  16.7  Forecast: the old riverbed is filled / and runway works take about three years.
+ 34  c11   5.30  225.300 229.500  2028.72 to 2029.37  14.5  Planned: larger aircraft and longer routes. / Dates may change.
+ 35  c11   9.80  229.800 233.900  2029.42 to 2030.05  16.3  Forecast: the runway grows east, / from 2,040 m to a planned 3,400 m.
+
+Dated events from ../screen_times.md and the cue on screen at that moment (or the nearest cue in the chapter):
+  c02   1.2 s  1917.96  airfield laid out, 15 Dec 1917 (Y_LAND)       cue 4 on screen
+  c02   1.5 s  1918.20  first hangar begun; build years are estimates cue 4 on screen
+  c02   2.4 s  1919.00  double hangar complete (estimate)             cue 4 on screen
+  c02   9.0 s  1924.50  track joining the hangar doors (Y_TRACK)      cue 5 on screen
+  c02  13.1 s  1927.90  hangar row of seven complete (estimate)       cue 6 on screen
+  c02  13.9 s  1928.59  first air service (Y_FIRST_SVC)               cue 6 on screen
+  c02  17.5 s  1931.60  barracks and block behind the row complete    cue 6 on screen
+  c03   0.1 s  1932.05  first station begun (Y_HUT)                   no cue; nearest is cue 7, starting 0.2 s later
+  c03   0.3 s  1932.25  civil airport, 1 Apr 1932; landing circle     cue 7 on screen
+  c03   0.5 s  1932.45  first station complete (Y_HUT)                cue 7 on screen
+  c03   4.2 s  1935.87  twin-engine airliners (Y_TWINS)               cue 7 on screen
+  c03   6.3 s  1937.30  1939 building: work starts (Y39_A)            cue 8 on screen
+  c03   8.3 s  1938.00  first electric light (Y_ELEC, estimate)       cue 8 on screen
+  c03  10.5 s  1938.75  1939 building: bare shell, scaffold           cue 9 on screen
+  c03  12.6 s  1939.45  1939 building opens, lit (Y39_OPEN)           cue 9 on screen
+  c04   4.6 s  1944.70  bombing: buildings lost (Y_BOMB)              cue 11 on screen
+  c04   4.7 s  1944.71  craters; landing circle gone (Y_BOMB)         cue 11 on screen
+  c05   0.2 s  1946.60  ruins cleared (Y_RUIN_END)                    no cue; nearest is cue 13, starting 0.8 s later
+  c05   2.0 s  1947.70  timber station begun (Y_PROV)                 cue 13 on screen
+  c05   2.8 s  1948.20  timber station complete (Y_PROV)              cue 13 on screen
+  c05   2.9 s  1948.30  flights resume (Y_RESUME)                     cue 13 on screen
+  c05   7.7 s  1964.00  concrete runway: work starts (Y_OLD_RWY)      cue 14 on screen
+  c05   8.9 s  1964.50  control tower: shaft begun (Y_TWR)            cue 14 on screen
+  c05  12.1 s  1965.80  1969 terminal: ground broken (Y_OLD_A)        no cue; nearest is cue 14, ended 0.7 s earlier
+  c05  12.3 s  1965.90  concrete runway and apron complete            no cue; nearest is cue 14, ended 0.9 s earlier
+  c05  17.5 s  1968.00  tower shaft complete (Y_TWR)                  no cue; nearest is cue 15, starting 1.1 s later
+  c05  18.2 s  1968.30  tower cab on                                  no cue; nearest is cue 15, starting 0.4 s later
+  c05  21.6 s  1969.70  1969 terminal opens; tower lit                cue 15 on screen
+  c05  22.3 s  1970.00  timber station gone; runway lights            cue 15 on screen
+  c06   1.5 s  1985.00  larger tower cab (Y_CAB2, estimate)           cue 16 on screen
+  c06   3.1 s  1996.70  international flights return (Y_JETS)         cue 16 on screen
+  c06   4.9 s  2000.30  old terminal additions begun (Y_OLDX)         cue 16 on screen
+  c06   5.2 s  2001.00  old terminal additions complete               no cue; nearest is cue 16, ended 0.1 s earlier
+  c06   6.9 s  2005.20  old runway lengthening begun (Y_OLD_EXT)      no cue; nearest is cue 16, ended 1.8 s earlier
+  c06   7.1 s  2005.80  apron enlarged; west apron poles              no cue; nearest is cue 16, ended 2.0 s earlier
+  c06   7.2 s  2006.00  ring road earthworks (Y_BYPASS)               no cue; nearest is cue 16, ended 2.1 s earlier
+  c06   7.4 s  2006.60  old runway 2,100 m (Y_OLD_EXT)                no cue; nearest is cue 16, ended 2.3 s earlier
+  c06  10.9 s  2007.48  new terminals: work starts (Y_NEW_A)          no cue; nearest is cue 17, starting 3.7 s later
+  c06  16.2 s  2008.39  arrivals hall opens; jets on stands 4-6       cue 17 on screen
+  c06  21.9 s  2009.37  departures hall opens (Y_HALL_2009)           cue 18 on screen
+  c06  24.4 s  2009.85  link between the halls complete (Y_LINK)      no cue; nearest is cue 18, ended 1.0 s earlier
+  c07   4.0 s  2011.69  new runway: work starts (Y_RWY)               cue 19 on screen
+  c07   5.1 s  2011.80  ring road open (Y_BYPASS)                     cue 20 on screen
+  c07  11.1 s  2012.40  streams and west river reach begun            no cue; nearest is cue 21, starting 0.3 s later
+  c07  24.9 s  2013.79  walking forbidden: three buses; Apron 4       cue 22 on screen
+  c07  25.0 s  2013.80  runway and approach lights (Y_RWY_LIGHTS)     cue 22 on screen
+  c07  25.2 s  2013.82  runway 07/25 opens, 26 Oct 2013               cue 22 on screen
+  c08   2.2 s  2014.25  stands 10, 11 and taxiway G built             cue 23 on screen
+  c08   3.7 s  2014.50  stands 10, 11 in use; front stands taper      cue 23 on screen
+  c08   4.3 s  2014.60  west river reach complete (Y_RIV_W)           cue 23 on screen
+  c08  12.0 s  2016.90  stands 13 to 18: work starts (Y_BLOCK)        cue 25 on screen
+  c08  12.9 s  2017.67  stands 13 to 18 in use; front stands empty    cue 25 on screen
+  c08  20.0 s  2020.30  pandemic year                                 no cue; nearest is cue 26, starting 4.0 s later
+  c08  23.4 s  2021.00  annex north of arrivals begun (estimate)      no cue; nearest is cue 26, starting 0.6 s later
+  c08  25.3 s  2021.40  east channel: digging starts                  cue 26 on screen
+  c08  27.8 s  2021.90  east channel: wide part open                  cue 26 on screen
+  c08  31.6 s  2022.70  taxiway H: work starts (estimate)             no cue; nearest is cue 26, ended 2.8 s earlier
+  c09   1.2 s  2023.46  north extension: work starts (Y_START)        cue 27 on screen
+  c09   2.0 s  2023.50  stands 19 to 22: work starts                  cue 27 on screen
+  c09   5.6 s  2023.68  first yellow column (Y_WAVE0)                 no cue; nearest is cue 27, ended 0.6 s earlier
+  c09   6.0 s  2023.70  glazed volume up; old north front hidden      no cue; nearest is cue 27, ended 1.0 s earlier
+  c09   8.3 s  2023.82  taxiways H and J in use (Y_TWY_H)             cue 28 on screen
+  c09  15.1 s  2024.16  stands 19 to 22 open (Y_APRON2_E)             no cue; nearest is cue 28, ended 3.3 s earlier
+  c09  19.8 s  2024.40  last yellow column (Y_WAVE1)                  no cue; nearest is cue 29, starting 0.8 s later
+  c09  20.4 s  2024.43  extension opens; stand 23, front poles        no cue; nearest is cue 29, starting 0.2 s later
+  c09  20.8 s  2024.45  buses at the arcade doors (Y_DOORS)           cue 29 on screen
+  c10   0.4 s  2024.60  fire station begun; car park asphalt          no cue; nearest is cue 30, starting 0.9 s later
+  c10   1.5 s  2024.90  east channel cut nears the ring road          cue 30 on screen
+  c10   1.9 s  2025.00  car park open (Y_PARK); 2025: river idle      cue 30 on screen
+  c10   2.2 s  2025.10  touchdown-zone lights (Y_ALSF2, estimate)     cue 30 on screen
+  c10   3.1 s  2025.33  fire station complete (Y_FIRE)                cue 30 on screen
+  c10   6.2 s  2026.20  river works resume (estimate of month)        cue 31 on screen
+  c10   9.0 s  2026.95  December 2026: forecast from here             no cue; nearest is cue 31, ended 0.1 s earlier
+  c10   9.6 s  2027.00  FORECAST ring-road bridge begun (Y_BRIDGE)    no cue; nearest is cue 31, ended 0.7 s earlier
+  c10  13.1 s  2027.30  FORECAST last earth at the bend cut           no cue; nearest is cue 32, starting 1.7 s later
+  c10  16.5 s  2027.60  FORECAST water enters the new bed             cue 32 on screen
+  c10  18.3 s  2027.75  FORECAST runway extension: work starts        cue 32 on screen
+  c11   0.0 s  2027.90  FORECAST river in its new course              no cue; nearest is cue 33, starting 0.4 s later
+  c11   2.0 s  2028.20  FORECAST old loop drained (Y_DRAIN)           cue 33 on screen
+  c11   5.8 s  2028.80  FORECAST old loop filled (Y_FILL)             cue 34 on screen
+  c11  16.8 s  2030.50  FORECAST 3,400 m runway (Y_EXT)               no cue; nearest is cue 35, ended 2.9 s earlier
+
+Chapters (YouTube form):
+00:00 Tonight
+00:14 A field by the Someș
+00:32 Cluj gets an airport
+00:50 War
+01:05 Rebuilt in concrete
+01:29 Two new terminals
+01:54 A new runway
+02:20 Moving the river
+02:55 The yellow arcade
+03:20 The last bend
+03:40 Room for a longer runway

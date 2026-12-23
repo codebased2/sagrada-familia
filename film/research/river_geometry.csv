@@ -1,0 +1,102 @@
+feature,seq,east_m,north_m,along_runway_axis_m,north_of_axis_m,basis,confidence
+somes_active_course_osm,0,5202,2423,-717,1084,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,1,5374,2301,-592,914,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,2,5586,2298,-391,845,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,3,5696,2268,-296,782,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,4,5748,2225,-259,725,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,5,5789,2127,-251,619,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,6,5921,2069,-144,523,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,7,5994,2068,-75,500,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,8,6129,2186,90,569,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,9,6284,2229,250,562,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,10,6376,2199,329,505,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,11,6490,2077,399,353,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,12,6548,2054,447,313,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,13,6811,2075,703,251,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,14,8000,2462,1954,248,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,15,8091,2412,2025,172,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,16,8258,2417,2184,125,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,17,8311,2382,2224,75,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,18,8386,2183,2234,-137,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,19,8473,2094,2289,-249,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,20,8483,2033,2279,-310,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,21,8448,1935,2215,-393,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,22,8452,1875,2200,-450,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,23,8496,1812,2222,-524,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,24,8532,1801,2253,-546,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,25,8790,1848,2513,-581,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,26,8834,1888,2567,-557,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,27,9021,1959,2767,-548,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,28,9126,1960,2866,-580,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,29,9309,1904,3023,-690,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,30,9398,1912,3110,-710,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,31,9614,2072,3366,-626,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+somes_active_course_osm,32,9709,2294,3525,-444,"OpenStreetMap-derived river line in project archive (somes.csv), extract date about 2025; ODbL",medium
+stream_zapodie_w168839809,0,8079,302,1356,-1829,"OpenStreetMap way w168839809 via project archive (approximate planar conversion, +/-10 m); ODbL",medium
+stream_zapodie_w168839809,1,8250,438,1559,-1753,"OpenStreetMap way w168839809 via project archive (approximate planar conversion, +/-10 m); ODbL",medium
+stream_zapodie_w168839809,2,8325,613,1686,-1609,"OpenStreetMap way w168839809 via project archive (approximate planar conversion, +/-10 m); ODbL",medium
+stream_zapodie_w168839809,3,8430,701,1813,-1559,"OpenStreetMap way w168839809 via project archive (approximate planar conversion, +/-10 m); ODbL",medium
+stream_zapodie_w168839809,4,8454,1250,2007,-1045,"OpenStreetMap way w168839809 via project archive (approximate planar conversion, +/-10 m); ODbL",medium
+stream_zapodie_w168839809,5,8516,1327,2090,-991,"OpenStreetMap way w168839809 via project archive (approximate planar conversion, +/-10 m); ODbL",medium
+stream_zapodie_w168839809,6,8552,1414,2151,-920,"OpenStreetMap way w168839809 via project archive (approximate planar conversion, +/-10 m); ODbL",medium
+stream_zapodie_w168839809,7,8903,1613,2547,-840,"OpenStreetMap way w168839809 via project archive (approximate planar conversion, +/-10 m); ODbL",medium
+stream_zapodie_w168839809,8,9121,1765,2802,-763,"OpenStreetMap way w168839809 via project archive (approximate planar conversion, +/-10 m); ODbL",medium
+stream_zapodie_w168839809,9,9261,1819,2952,-756,"OpenStreetMap way w168839809 via project archive (approximate planar conversion, +/-10 m); ODbL",medium
+stream_zapodie_w168839809,10,9325,1866,3027,-731,"OpenStreetMap way w168839809 via project archive (approximate planar conversion, +/-10 m); ODbL",medium
+stream_zapodie_w168839809,11,9340,1895,3050,-708,"OpenStreetMap way w168839809 via project archive (approximate planar conversion, +/-10 m); ODbL",medium
+stream_muratori_w491747116,0,5854,1175,-486,-306,"OpenStreetMap way w491747116 via project archive (approximate planar conversion, +/-10 m); ODbL",medium
+stream_muratori_w491747116,1,5885,1258,-432,-236,"OpenStreetMap way w491747116 via project archive (approximate planar conversion, +/-10 m); ODbL",medium
+stream_muratori_w491747116,2,5834,1333,-457,-149,"OpenStreetMap way w491747116 via project archive (approximate planar conversion, +/-10 m); ODbL",medium
+stream_muratori_w491747116,3,5739,1613,-459,146,"OpenStreetMap way w491747116 via project archive (approximate planar conversion, +/-10 m); ODbL",medium
+stream_muratori_w491747116,4,5750,1673,-431,200,"OpenStreetMap way w491747116 via project archive (approximate planar conversion, +/-10 m); ODbL",medium
+stream_muratori_w491747117,0,6005,303,-615,-1182,"OpenStreetMap way w491747117 via project archive (approximate planar conversion, +/-10 m); ODbL",medium
+stream_muratori_w491747117,1,5820,476,-737,-959,"OpenStreetMap way w491747117 via project archive (approximate planar conversion, +/-10 m); ODbL",medium
+stream_muratori_w491747117,2,5800,522,-742,-909,"OpenStreetMap way w491747117 via project archive (approximate planar conversion, +/-10 m); ODbL",medium
+stream_muratori_w491747117,3,5679,928,-730,-486,"OpenStreetMap way w491747117 via project archive (approximate planar conversion, +/-10 m); ODbL",medium
+stream_muratori_w491747117,4,5685,989,-705,-430,"OpenStreetMap way w491747117 via project archive (approximate planar conversion, +/-10 m); ODbL",medium
+stream_muratori_w491747117,5,5749,1043,-628,-398,"OpenStreetMap way w491747117 via project archive (approximate planar conversion, +/-10 m); ODbL",medium
+stream_becas_w491747179,0,5201,1460,-1019,169,"OpenStreetMap way w491747179 via project archive (approximate planar conversion, +/-10 m); ODbL",medium
+stream_becas_w491747179,1,5746,1671,-435,199,"OpenStreetMap way w491747179 via project archive (approximate planar conversion, +/-10 m); ODbL",medium
+stream_becas_w491747179,2,5794,1735,-369,245,"OpenStreetMap way w491747179 via project archive (approximate planar conversion, +/-10 m); ODbL",medium
+stream_becas_w491747179,3,6118,1843,-28,247,"OpenStreetMap way w491747179 via project archive (approximate planar conversion, +/-10 m); ODbL",medium
+stream_becas_w596974681,0,6118,1843,-28,247,"OpenStreetMap way w596974681 via project archive (approximate planar conversion, +/-10 m); ODbL",medium
+stream_becas_w596974681,1,6616,2015,499,256,"OpenStreetMap way w596974681 via project archive (approximate planar conversion, +/-10 m); ODbL",medium
+stream_becas_w596974681,2,6661,2059,556,283,"OpenStreetMap way w596974681 via project archive (approximate planar conversion, +/-10 m); ODbL",medium
+new_channel_2025_wide_section,0,8108,2508,2071,258,Read by eye from Sentinel-2 image of 28 Aug 2025 (10 m pixels); straight embanked channel about 40 m wide; ESTIMATE +/-30 m,medium-low
+new_channel_2025_wide_section,1,9100,2850,3120,274,Read by eye from Sentinel-2 image of 28 Aug 2025 (10 m pixels); straight embanked channel about 40 m wide; ESTIMATE +/-30 m,medium-low
+new_channel_2025_narrow_section,0,9167,2867,3189,269,Read by eye from Sentinel-2 image of 28 Aug 2025; narrower cut continuing to the Apahida ring road; junction with the river lies beyond the image edge; ESTIMATE +/-40 m,low
+new_channel_2025_narrow_section,1,9367,2942,3402,278,Read by eye from Sentinel-2 image of 28 Aug 2025; narrower cut continuing to the Apahida ring road; junction with the river lies beyond the image edge; ESTIMATE +/-40 m,low
+new_channel_2025_narrow_section,2,9550,2990,3591,267,Read by eye from Sentinel-2 image of 28 Aug 2025; narrower cut continuing to the Apahida ring road; junction with the river lies beyond the image edge; ESTIMATE +/-40 m,low
+new_channel_2025_narrow_section,3,9717,3025,3761,248,Read by eye from Sentinel-2 image of 28 Aug 2025; narrower cut continuing to the Apahida ring road; junction with the river lies beyond the image edge; ESTIMATE +/-40 m,low
+unexcavated_plug_2025,0,8030,2450,1978,227,Gap between the river bend and the west end of the new channel on the 28 Aug 2025 image; ESTIMATE,low
+unexcavated_plug_2025,1,8108,2508,2071,258,Gap between the river bend and the west end of the new channel on the 28 Aug 2025 image; ESTIMATE,low
+somes_course_1985_approx,0,5870,2100,-183,568,"Read by eye from Landsat 5 image of 15 Sep 1985 (30 m pixels); ROUGH ESTIMATE +/-100 m, use only for the general meander pattern",low
+somes_course_1985_approx,1,6300,2220,263,548,"Read by eye from Landsat 5 image of 15 Sep 1985 (30 m pixels); ROUGH ESTIMATE +/-100 m, use only for the general meander pattern",low
+somes_course_1985_approx,2,6570,2030,460,284,"Read by eye from Landsat 5 image of 15 Sep 1985 (30 m pixels); ROUGH ESTIMATE +/-100 m, use only for the general meander pattern",low
+somes_course_1985_approx,3,6770,2030,650,221,"Read by eye from Landsat 5 image of 15 Sep 1985 (30 m pixels); ROUGH ESTIMATE +/-100 m, use only for the general meander pattern",low
+somes_course_1985_approx,4,6870,2130,776,285,"Read by eye from Landsat 5 image of 15 Sep 1985 (30 m pixels); ROUGH ESTIMATE +/-100 m, use only for the general meander pattern",low
+somes_course_1985_approx,5,7100,2430,1088,498,"Read by eye from Landsat 5 image of 15 Sep 1985 (30 m pixels); ROUGH ESTIMATE +/-100 m, use only for the general meander pattern",low
+somes_course_1985_approx,6,7300,2700,1363,693,"Read by eye from Landsat 5 image of 15 Sep 1985 (30 m pixels); ROUGH ESTIMATE +/-100 m, use only for the general meander pattern",low
+somes_course_1985_approx,7,7470,2770,1546,706,"Read by eye from Landsat 5 image of 15 Sep 1985 (30 m pixels); ROUGH ESTIMATE +/-100 m, use only for the general meander pattern",low
+somes_course_1985_approx,8,7630,2530,1623,428,"Read by eye from Landsat 5 image of 15 Sep 1985 (30 m pixels); ROUGH ESTIMATE +/-100 m, use only for the general meander pattern",low
+somes_course_1985_approx,9,7770,2320,1691,185,"Read by eye from Landsat 5 image of 15 Sep 1985 (30 m pixels); ROUGH ESTIMATE +/-100 m, use only for the general meander pattern",low
+somes_course_1985_approx,10,7970,2420,1912,218,"Read by eye from Landsat 5 image of 15 Sep 1985 (30 m pixels); ROUGH ESTIMATE +/-100 m, use only for the general meander pattern",low
+somes_course_1985_approx,11,8170,2380,2090,117,"Read by eye from Landsat 5 image of 15 Sep 1985 (30 m pixels); ROUGH ESTIMATE +/-100 m, use only for the general meander pattern",low
+somes_course_1985_approx,12,8400,2170,2243,-154,"Read by eye from Landsat 5 image of 15 Sep 1985 (30 m pixels); ROUGH ESTIMATE +/-100 m, use only for the general meander pattern",low
+somes_course_1985_approx,13,8500,1930,2263,-413,"Read by eye from Landsat 5 image of 15 Sep 1985 (30 m pixels); ROUGH ESTIMATE +/-100 m, use only for the general meander pattern",low
+somes_course_1985_approx,14,8630,1820,2352,-558,"Read by eye from Landsat 5 image of 15 Sep 1985 (30 m pixels); ROUGH ESTIMATE +/-100 m, use only for the general meander pattern",low
+somes_course_1985_approx,15,8900,1930,2643,-538,"Read by eye from Landsat 5 image of 15 Sep 1985 (30 m pixels); ROUGH ESTIMATE +/-100 m, use only for the general meander pattern",low
+somes_course_1985_approx,16,9300,1920,3020,-672,"Read by eye from Landsat 5 image of 15 Sep 1985 (30 m pixels); ROUGH ESTIMATE +/-100 m, use only for the general meander pattern",low
+somes_course_1985_approx,17,9600,2100,3361,-595,"Read by eye from Landsat 5 image of 15 Sep 1985 (30 m pixels); ROUGH ESTIMATE +/-100 m, use only for the general meander pattern",low
+somes_course_1985_approx,18,9730,2300,3547,-445,"Read by eye from Landsat 5 image of 15 Sep 1985 (30 m pixels); ROUGH ESTIMATE +/-100 m, use only for the general meander pattern",low
+somes_course_1985_approx,19,9970,2600,3868,-235,"Read by eye from Landsat 5 image of 15 Sep 1985 (30 m pixels); ROUGH ESTIMATE +/-100 m, use only for the general meander pattern",low
+runway_0725_centreline,0,6221,1617,0,0,"West end, displaced threshold 07 (240 m in, AIP SUP 03/13), east end (OSM way 243437827 and AIP threshold coordinates)",high
+runway_0725_centreline,1,6449,1692,240,0,"West end, displaced threshold 07 (240 m in, AIP SUP 03/13), east end (OSM way 243437827 and AIP threshold coordinates)",high
+runway_0725_centreline,2,8153,2251,2033,0,"West end, displaced threshold 07 (240 m in, AIP SUP 03/13), east end (OSM way 243437827 and AIP threshold coordinates)",high
+runway_0725_stopway_east_end,0,8277,2298,2166,6,"OSM way 1236142185 (stopway 25, about 140 m)",medium
+runway_extension_end_3400m_FORECAST,0,9452,2677,3400,0,"Computed: 3,400 m from the west end along the present axis, assuming all growth is eastward; FORECAST/ESTIMATE",low
+old_runway_0826_as_of_2006_2013,0,6283,1504,23,-127,"Inferred from OSM taxiways D, E and F and Landsat images of 2007 and 2009; length about 2,100 m; ESTIMATE +/-30 m",medium
+old_runway_0826_as_of_2006_2013,1,8347,1888,2104,-405,"Inferred from OSM taxiways D, E and F and Landsat images of 2007 and 2009; length about 2,100 m; ESTIMATE +/-30 m",medium
+old_runway_0826_as_built_1965,0,6500,1500,228,-198,"Read from Landsat image of 15 Sep 1985 (30 m pixels); sources give 1,850 m; ESTIMATE +/-60 m",low
+old_runway_0826_as_built_1965,1,8267,1840,2013,-426,"Read from Landsat image of 15 Sep 1985 (30 m pixels); sources give 1,850 m; ESTIMATE +/-60 m",low
+ring_road_bridge_over_river,0,9783,2367,3618,-398,Read from Sentinel-2 image of 28 Aug 2025; ESTIMATE,low
